@@ -7,24 +7,112 @@ let TROUBLESHOOT_TOPICS = {};
 let SOURCES_REGISTRY = [];
 const STORAGE_KEY = `nutricook_smartpot2_cookbook_v1`;
 
+function parseGvizTable(rawText) {
+  const start = rawText.indexOf(`{`);
+  const end = rawText.lastIndexOf(`}`);
+  if (start === -1 || end === -1 || end <= start) return [];
+  const payload = JSON.parse(rawText.slice(start, end + 1));
+  const table = payload && payload.table;
+  if (!table || !Array.isArray(table.cols) || !Array.isArray(table.rows)) return [];
+  let headers = table.cols.map(function (c) { return String((c && c.label) || ``).trim(); });
+  let startRow = 0;
+  if (headers.every(function (h) { return !h; }) && table.rows.length > 0) {
+    headers = (table.rows[0].c || []).map(function (cell) {
+      return cell && cell.v != null ? String(cell.v).trim() : ``;
+    });
+    startRow = 1;
+  }
+  const records = [];
+  for (let i = startRow; i < table.rows.length; i++) {
+    const cells = (table.rows[i] && table.rows[i].c) || [];
+    const obj = {};
+    let hasValue = false;
+    for (let j = 0; j < headers.length; j++) {
+      const key = headers[j];
+      if (!key) continue;
+      const cell = cells[j];
+      const val = cell && cell.v != null ? String(cell.v).trim() : ``;
+      if (val) hasValue = true;
+      obj[key] = val;
+    }
+    if (hasValue) records.push(obj);
+  }
+  return records;
+}
+
+async function fetchSheetTab(sheetId, tabName) {
+  const url = `https://docs.google.com/spreadsheets/d/` + encodeURIComponent(sheetId)
+    + `/gviz/tq?tqx=out:json&sheet=` + encodeURIComponent(tabName);
+  const res = await fetch(url, { cache: `no-cache` });
+  if (!res.ok) return [];
+  const text = await res.text();
+  return parseGvizTable(text);
+}
+
+function mergeById(baseList, remoteList) {
+  const result = Array.isArray(baseList) ? baseList.slice() : [];
+  const indexById = new Map();
+  result.forEach(function (item, idx) {
+    if (item && item.id) indexById.set(item.id, idx);
+  });
+  (remoteList || []).forEach(function (item) {
+    if (!item || !item.id) return;
+    if (indexById.has(item.id)) {
+      result[indexById.get(item.id)] = item;
+    } else {
+      indexById.set(item.id, result.length);
+      result.push(item);
+    }
+  });
+  return result;
+}
+
 async function loadCookbookData() {
-  const [recipesRes, hardwareRes, sourcesRes] = await Promise.all([
+  const cfg = (typeof window !== `undefined` && window.__COOKBOOK_CONFIG__) || {};
+  const sheetId = typeof cfg.sheetId === `string` ? cfg.sheetId.trim() : ``;
+
+  const [recipesRes, hardwareRes, sourcesRes, sheetRecipesRows, sheetSourcesRows] = await Promise.all([
     fetch(`./data/recipes.json`, { cache: `no-cache` }),
     fetch(`./data/hardware.json`, { cache: `no-cache` }),
-    fetch(`./data/sources.json`, { cache: `no-cache` }).catch(function () { return null; })
+    fetch(`./data/sources.json`, { cache: `no-cache` }).catch(function () { return null; }),
+    sheetId ? fetchSheetTab(sheetId, `Recipes`).catch(function () { return []; }) : Promise.resolve([]),
+    sheetId ? fetchSheetTab(sheetId, `Sources`).catch(function () { return []; }) : Promise.resolve([])
   ]);
   if (!recipesRes.ok || !hardwareRes.ok) {
     throw new Error(`HTTP error loading cookbook data (${recipesRes.status}, ${hardwareRes.status})`);
   }
-  const recipesData = await recipesRes.json();
+  const baseRecipes = await recipesRes.json();
   const hardwareData = await hardwareRes.json();
-  const sourcesData = (sourcesRes && sourcesRes.ok) ? await sourcesRes.json() : [];
-  RECIPES = Array.isArray(recipesData) ? recipesData : [];
+  const baseSources = (sourcesRes && sourcesRes.ok) ? await sourcesRes.json() : [];
+
+  const remoteRecipes = [];
+  (sheetRecipesRows || []).forEach(function (row) {
+    if (!row || !row.recipe_json) return;
+    try {
+      const parsed = JSON.parse(row.recipe_json);
+      if (parsed && parsed.id && parsed.title) remoteRecipes.push(parsed);
+    } catch (err) {
+      console.warn(`Skipping invalid recipe_json row in Google Sheet:`, row.id || err);
+    }
+  });
+
+  const remoteSources = (sheetSourcesRows || []).filter(function (row) {
+    return row && row.id && row.label && row.url;
+  }).map(function (row) {
+    return {
+      id: row.id,
+      label: row.label,
+      url: row.url,
+      type: row.type || `recipe`
+    };
+  });
+
+  RECIPES = mergeById(Array.isArray(baseRecipes) ? baseRecipes : [], remoteRecipes);
   SMARTPOT_PRESETS = (hardwareData && Array.isArray(hardwareData.presets)) ? hardwareData.presets : [];
   TROUBLESHOOT_TOPICS = (hardwareData && hardwareData.troubleshootTopics && typeof hardwareData.troubleshootTopics === `object`)
     ? hardwareData.troubleshootTopics
     : {};
-  SOURCES_REGISTRY = Array.isArray(sourcesData) ? sourcesData : [];
+  SOURCES_REGISTRY = mergeById(Array.isArray(baseSources) ? baseSources : [], remoteSources);
 }
 
 // =========================================================================
