@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="tool">
+  <meta name="design-style" content="canopy">
+  <title>Nutricook Smart Pot 2 — Interactive Cookbook &amp; Workbench</title>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-grid">
+    <!-- MASTHEAD -->
+    <header class="masthead">
+      <div class="masthead-top">
+        <div class="masthead-copy">
+          <span class="kicker">Nutricook Smart Pot 2 · Culinary Workbench</span>
+          <h1>Smart Pot 2 Interactive Cookbook &amp; Kitchen Studio</h1>
+          <p>Browse every recipe from the source collection, scale servings live, adapt from thawed to frozen, swap ingredients, run phase timers, and send scaled groceries straight to your persistent market list.</p>
+        </div>
+        <div class="masthead-actions no-print">
+          <button type="button" class="btn btn-secondary" onclick="exportActiveRecipeTxt()">
+            <i data-lucide="download" aria-hidden="true"></i>
+            <span>Export Recipe (.txt)</span>
+          </button>
+          <button type="button" class="btn btn-primary" onclick="triggerPrintPdf()">
+            <i data-lucide="printer" aria-hidden="true"></i>
+            <span>Print / Save PDF</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- ALMANAC POT & NAVIGATION STRIP -->
+      <div class="almanac-bar no-print">
+        <div class="pot-selector-wrap">
+          <span class="mono-label">Inner Pot Size:</span>
+          <div class="pill-group" role="group" aria-label="Select Nutricook pot capacity">
+            <button type="button" id="pot-btn-6L" class="pill-btn is-active" onclick="setPotSize('6L')">6L (Min 1.5 cups)</button>
+            <button type="button" id="pot-btn-8L" class="pill-btn" onclick="setPotSize('8L')">8L (Min 2.0 cups)</button>
+          </div>
+        </div>
+
+        <nav class="nav-jump-list" aria-label="Cookbook sections">
+          <a href="#section-browser" class="nav-jump">Recipes (<span id="nav-recipe-count">27</span>)</a>
+          <a href="#section-workbench" class="nav-jump">Workbench</a>
+          <a href="#section-market" class="nav-jump">Market List (<span id="nav-market-count">0</span>)</a>
+          <a href="#section-reference" class="nav-jump">Control Panel &amp; Rules</a>
+        </nav>
+      </div>
+
+      <div id="global-status-banner" class="status-banner no-print" role="status" aria-live="polite">
+        <span id="global-status-text"></span>
+        <button type="button" class="btn btn-sm btn-secondary" onclick="hideStatusBanner()">Dismiss</button>
+      </div>
+    </header>
+
+    <!-- SECTION 1: RECIPE BROWSER -->
+    <section id="section-browser" class="section-block no-print" aria-labelledby="heading-browser">
+      <div class="section-head">
+        <div class="section-head-copy">
+          <span class="kicker">Step 1 · Choose a Dish</span>
+          <h2 id="heading-browser">Recipe Collection</h2>
+          <p>Select any dish to load its Smart Pot 2 preset, variation switcher, scaling engine, and step-by-step timer into the workbench below.</p>
+        </div>
+      </div>
+
+      <div class="browser-toolbar">
+        <div class="field-group">
+          <span class="field-label">Filter by Category</span>
+          <div id="category-filters" class="pill-group" role="group" aria-label="Recipe categories">
+            <button type="button" class="pill-btn is-active" onclick="setCategoryFilter('all')">All (<span id="cat-all-count">27</span>)</button>
+            <button type="button" class="pill-btn" onclick="setCategoryFilter('pasta-grains')">Pasta &amp; Grains</button>
+            <button type="button" class="pill-btn" onclick="setCategoryFilter('meats-stews')">Meats &amp; Stews</button>
+            <button type="button" class="pill-btn" onclick="setCategoryFilter('eggs-express')">Eggs &amp; Quick Meals</button>
+            <button type="button" class="pill-btn" onclick="setCategoryFilter('setup')">Setup &amp; Calibration</button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="recipe-search-input" class="field-label">Search Recipes or Ingredients</label>
+          <input id="recipe-search-input" type="search" class="input-control" placeholder="e.g. spaghetti, lentils, lamb, eggs" oninput="setSearchQuery(this.value)">
+        </div>
+      </div>
+
+      <div id="recipe-card-grid" class="card-grid" aria-live="polite"></div>
+    </section>
+
+    <!-- SECTION 2: NUTRICOOK SMART POT 2 WORKBENCH -->
+    <section id="section-workbench" class="section-block" aria-labelledby="heading-workbench">
+      <div class="section-head">
+        <div class="section-head-copy">
+          <span class="kicker">Step 2 · Cook with Precision</span>
+          <h2 id="heading-workbench">Nutricook Smart Pot 2 Workbench</h2>
+        </div>
+      </div>
+
+      <div class="workbench-shell">
+        <!-- Workbench Header + Preset Readout -->
+        <div class="workbench-header-grid">
+          <div style="display: grid; gap: var(--space-sm);">
+            <div style="display: flex; flex-wrap: wrap; gap: var(--space-sm); align-items: center;">
+              <span id="wb-category-badge" class="badge badge-ochre">Category</span>
+              <span id="wb-source-badge" class="mono-label">Source</span>
+            </div>
+            <h2 id="wb-recipe-title" style="font-size: var(--display-size); line-height: 1.1;">Recipe Title</h2>
+            <p id="wb-recipe-summary"></p>
+            <div id="wb-liquid-guard" class="liquid-guard-box is-safe" role="status"></div>
+          </div>
+
+          <aside class="preset-readout-panel" aria-label="Nutricook Smart Pot 2 configuration">
+            <div style="display: flex; justify-content: space-between; align-items: center; gap: var(--space-sm);">
+              <span class="kicker" style="color: var(--on-primary-container);">Smart Pot 2 Configuration</span>
+              <span id="wb-pot-badge" class="badge badge-leaf">6L Pot</span>
+            </div>
+            <div class="preset-specs-grid">
+              <div class="spec-tile">
+                <span class="mono-label">Program</span>
+                <span id="wb-spec-program" class="spec-val tabular">—</span>
+              </div>
+              <div class="spec-tile">
+                <span class="mono-label">Pressure / Mode</span>
+                <span id="wb-spec-mode" class="spec-val tabular">—</span>
+              </div>
+              <div class="spec-tile">
+                <span class="mono-label">Release Button</span>
+                <span id="wb-spec-valve" class="spec-val">—</span>
+              </div>
+              <div class="spec-tile">
+                <span class="mono-label">Cook Time</span>
+                <span id="wb-spec-time" class="spec-val tabular">—</span>
+              </div>
+              <div class="spec-tile">
+                <span class="mono-label">Release Method</span>
+                <span id="wb-spec-release" class="spec-val">—</span>
+              </div>
+              <div class="spec-tile">
+                <span class="mono-label">Max Fill Line</span>
+                <span id="wb-spec-fill" class="spec-val">—</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Workbench Interactive Controls: Variation, Thawed/Frozen, Live Serving Scale -->
+        <div class="controls-strip no-print">
+          <div class="field-group">
+            <span class="field-label">Recipe Variation</span>
+            <div id="wb-variation-pills" class="pill-group" role="group" aria-label="Recipe variation"></div>
+          </div>
+
+          <div class="field-group">
+            <span class="field-label">Ingredient State (Thawed vs From Frozen)</span>
+            <div class="pill-group" role="group" aria-label="Thawed or from frozen toggle">
+              <button type="button" id="state-btn-thawed" class="pill-btn is-active" onclick="setFrozenState(false)">Thawed / Fresh</button>
+              <button type="button" id="state-btn-frozen" class="pill-btn" onclick="setFrozenState(true)">From Frozen</button>
+            </div>
+            <span id="wb-frozen-note" class="mono-label" style="text-transform: none; letter-spacing: 0;"></span>
+          </div>
+
+          <div class="field-group">
+            <span class="field-label">Live Serving Scale (<span id="wb-people-display" class="tabular">1x · 4 People</span>)</span>
+            <div id="wb-scale-presets" class="pill-group" role="group" aria-label="Quick serving scale presets"></div>
+            <div class="scale-slider-row">
+              <div class="field-group">
+                <label for="wb-scale-slider" class="field-label">Fine-Tune Multiplier</label>
+                <input id="wb-scale-slider" type="range" class="range-slider" min="0.5" max="3" step="0.25" value="1" oninput="syncScaleFromSlider(this.value)">
+              </div>
+              <div class="field-group">
+                <label for="wb-scale-number" class="field-label">Scale ×</label>
+                <input id="wb-scale-number" type="number" class="input-control tabular" min="0.5" max="3" step="0.25" value="1" oninput="syncScaleFromNumber(this.value)">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Two-Column Workbench Body -->
+        <div class="workbench-columns">
+          <!-- Left: Scaled Ingredients + Swaps + Send to Market List -->
+          <div class="panel-surface">
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-sm);">
+              <div>
+                <span class="kicker">Scaled &amp; Customized</span>
+                <h3 id="wb-ingredients-heading">Ingredients for 4 People (1x)</h3>
+              </div>
+              <button type="button" id="wb-reset-swaps-btn" class="btn btn-sm btn-secondary no-print" onclick="resetIngredientSwaps()" style="display: none;">Reset Swaps</button>
+            </div>
+
+            <div id="wb-ingredients-list" class="ingredient-list"></div>
+
+            <div class="no-print" style="display: flex; flex-wrap: wrap; gap: var(--space-sm); padding-top: var(--space-sm);">
+              <button type="button" class="btn btn-primary" style="flex: 1;" onclick="sendAllIngredientsToMarket()">
+                <i data-lucide="shopping-basket" aria-hidden="true"></i>
+                <span>Send Scaled &amp; Swapped to Market List</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: Cycle Strip + Timer + Step-by-Step + Mid-Cook Troubleshooting -->
+          <div style="display: grid; gap: var(--space-lg);">
+            <!-- Canopy Almanac Cycle Strip -->
+            <div class="season-strip no-print" aria-label="Pressure cooking workflow phases">
+              <span class="mono-label">Cook Cycle Phases</span>
+              <div id="wb-cycle-cells" class="season-cells"></div>
+            </div>
+
+            <!-- Integrated Timer Widget -->
+            <div class="timer-widget no-print" aria-label="Integrated multi-cooker timer">
+              <div class="timer-top">
+                <div>
+                  <span class="mono-label">Active Phase Timer · <span id="timer-phase-label">Ready</span></span>
+                  <div id="timer-display" class="timer-readout tabular">06:00</div>
+                </div>
+                <div class="pill-group">
+                  <button type="button" id="timer-start-btn" class="btn btn-primary btn-sm" onclick="toggleTimer()">
+                    <i data-lucide="play" aria-hidden="true"></i>
+                    <span id="timer-start-label">Start</span>
+                  </button>
+                  <button type="button" class="btn btn-secondary btn-sm" onclick="resetTimer()">Reset</button>
+                  <button type="button" id="timer-sound-btn" class="btn btn-secondary btn-sm" onclick="toggleTimerSound()" aria-pressed="true">Chime: On</button>
+                </div>
+              </div>
+
+              <div class="progress-track" aria-hidden="true">
+                <div id="timer-progress-fill" class="progress-fill" style="width: 0%;"></div>
+              </div>
+
+              <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-sm);">
+                <div id="timer-preset-pills" class="pill-group"></div>
+                <div class="pill-group">
+                  <button type="button" class="btn btn-sm btn-secondary" onclick="adjustTimerSeconds(-60)">-1m</button>
+                  <button type="button" class="btn btn-sm btn-secondary" onclick="adjustTimerSeconds(60)">+1m</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step-by-Step Interactive Instructions -->
+            <div class="panel-surface">
+              <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-sm);">
+                <div>
+                  <span class="kicker">Guided Execution</span>
+                  <h3>Step-by-Step Instructions</h3>
+                </div>
+                <span id="wb-steps-progress" class="badge badge-leaf tabular">0 of 0 done</span>
+              </div>
+
+              <div id="wb-steps-list" class="steps-list"></div>
+            </div>
+
+            <!-- In-Recipe Mid-Cook Troubleshooting -->
+            <div class="troubleshoot-box no-print" aria-labelledby="heading-midcook">
+              <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-sm);">
+                <div>
+                  <span class="kicker">Mid-Cook Rescue</span>
+                  <h3 id="heading-midcook">In-Recipe Troubleshooting</h3>
+                </div>
+                <span class="mono-label">Instant Fix Guide</span>
+              </div>
+
+              <div id="troubleshoot-tabs" class="pill-group" role="group" aria-label="Troubleshooting topics">
+                <button type="button" class="pill-btn is-active" aria-pressed="true" onclick="setTroubleshootTopic('burn')">Burn / OverHeat</button>
+                <button type="button" class="pill-btn" aria-pressed="false" onclick="setTroubleshootTopic('deglaze')">Deglaze &amp; Layering</button>
+                <button type="button" class="pill-btn" aria-pressed="false" onclick="setTroubleshootTopic('seal')">Sealing Ring &amp; Valve</button>
+                <button type="button" class="pill-btn" aria-pressed="false" onclick="setTroubleshootTopic('release')">NR vs QR vs Pulse</button>
+              </div>
+
+              <div id="troubleshoot-content" class="troubleshoot-content" role="region" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: PERSISTENT MARKET & PANTRY LIST -->
+    <section id="section-market" class="section-block" aria-labelledby="heading-market">
+      <div class="section-head">
+        <div class="section-head-copy">
+          <span class="kicker">Step 3 · Grocery &amp; Pantry Prep</span>
+          <h2 id="heading-market">Persistent Market &amp; Pantry List</h2>
+          <p>Automatically remembers your checked items, scaled quantities, and active ingredient swaps across sessions.</p>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: var(--space-sm); align-items: center;">
+          <span id="market-counter-badge" class="badge badge-leaf tabular">0 remaining · 0 total</span>
+        </div>
+      </div>
+
+      <div class="market-shell">
+        <div class="market-add-form no-print">
+          <div class="field-group">
+            <label for="market-custom-name" class="field-label">Add Custom Pantry Item</label>
+            <input id="market-custom-name" type="text" class="input-control" placeholder="e.g. Fresh Parmesan wedge">
+          </div>
+          <div class="field-group">
+            <label for="market-custom-qty" class="field-label">Amount / Unit</label>
+            <input id="market-custom-qty" type="text" class="input-control" placeholder="e.g. 150 g">
+          </div>
+          <button type="button" class="btn btn-primary" onclick="addCustomMarketItem()">Add Item</button>
+        </div>
+
+        <div id="market-list-container"></div>
+
+        <div class="no-print" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-sm); padding-top: var(--space-sm); border-top: var(--border-soft);">
+          <div class="pill-group">
+            <button type="button" class="btn btn-sm btn-secondary" onclick="clearCheckedMarketItems()">Clear Checked</button>
+            <button type="button" id="market-reset-btn" class="btn btn-sm btn-danger" onclick="resetMarketList(this)">Reset All Items</button>
+          </div>
+          <div class="pill-group">
+            <button type="button" class="btn btn-sm btn-secondary" onclick="exportMarketListTxt()">
+              <i data-lucide="file-text" aria-hidden="true"></i>
+              <span>Download List (.txt)</span>
+            </button>
+            <button type="button" class="btn btn-sm btn-ochre" onclick="triggerPrintPdf()">
+              <i data-lucide="printer" aria-hidden="true"></i>
+              <span>Print / PDF View</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: NUTRICOOK SMART POT 2 CONTROL PANEL & GOLDEN RULES -->
+    <section id="section-reference" class="section-block no-print" aria-labelledby="heading-reference">
+      <div class="section-head">
+        <div class="section-head-copy">
+          <span class="kicker">Step 4 · Hardware Reference</span>
+          <h2 id="heading-reference">Smart Pot 2 Control Panel &amp; Golden Rules</h2>
+          <p>Click any preset button on the Smart Pot 2 console to inspect its exact Low/Med/High times, pressure level, release button state, and venting rules.</p>
+        </div>
+      </div>
+
+      <div class="control-explorer-grid">
+        <!-- Interactive Smart Pot 2 Faceplate -->
+        <div class="smartpot-faceplate">
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span class="mono-label">Smart Pot 2 Console · NC-SP208K</span>
+            <span class="badge badge-ochre">70–80 kPa High / 40–50 kPa Low</span>
+          </div>
+
+          <!-- Compact SVG Lid & Valve Diagram -->
+          <svg viewBox="0 0 420 112" style="width: 100%; height: auto; background: var(--surface-elevated); border-radius: var(--rounded); border: var(--border-soft);" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nutricook Smart Pot 2 lid valve diagram">
+            <rect x="14" y="16" width="184" height="80" rx="8" fill="var(--surface-container-low)" stroke="var(--outline-variant)" stroke-width="1.5"/>
+            <text x="26" y="38" fill="var(--tertiary)" font-family="Geist Mono, monospace" font-size="10" font-weight="600">PRESSURE RELEASE BUTTON</text>
+            <text x="26" y="58" fill="var(--on-surface)" font-family="Nunito Sans, sans-serif" font-size="12" font-weight="700">UP = Sealing (Pressure Mode)</text>
+            <text x="26" y="78" fill="var(--on-surface-variant)" font-family="Nunito Sans, sans-serif" font-size="12" font-weight="600">DOWN (Click) = Venting / Slow Cook</text>
+
+            <rect x="214" y="16" width="192" height="80" rx="8" fill="var(--surface-container-low)" stroke="var(--outline-variant)" stroke-width="1.5"/>
+            <text x="226" y="38" fill="var(--primary)" font-family="Geist Mono, monospace" font-size="10" font-weight="600">FLOAT VALVE INDICATOR</text>
+            <circle cx="238" cy="56" r="6" fill="var(--tertiary)"/>
+            <text x="252" y="60" fill="var(--on-surface)" font-family="Nunito Sans, sans-serif" font-size="12" font-weight="700">Popped UP = Locked &amp; Pressurized</text>
+            <circle cx="238" cy="76" r="6" fill="var(--primary)"/>
+            <text x="252" y="80" fill="var(--on-surface-variant)" font-family="Nunito Sans, sans-serif" font-size="12" font-weight="600">Dropped DOWN = Safe to Open</text>
+          </svg>
+
+          <div>
+            <span class="mono-label" style="display: block; margin-bottom: var(--space-xs);">Pressure Programs (Button UP · Sealing)</span>
+            <div id="preset-pressure-grid" class="preset-matrix"></div>
+          </div>
+
+          <div>
+            <span class="mono-label" style="display: block; margin-bottom: var(--space-xs);">Non-Pressure Programs (Venting or Open Lid)</span>
+            <div id="preset-nonpressure-grid" class="preset-matrix"></div>
+          </div>
+        </div>
+
+        <!-- Preset Specification Readout + Golden Rules -->
+        <div style="display: grid; gap: var(--space-lg);">
+          <div id="preset-detail-card" class="card is-leaf-highlight"></div>
+
+          <div class="panel-surface">
+            <span class="kicker">Mandatory Safety &amp; Thermodynamics</span>
+            <h3>5 Golden Rules for Pressure Cooking</h3>
+            <ol style="margin: 0; padding-left: 1.25rem; display: grid; gap: var(--space-sm);">
+              <li><strong>Minimum Thin Liquid:</strong> Supply at least <strong>1 cup (3L)</strong>, <strong>1.5 cups / 350 ml (6L)</strong>, or <strong>2 cups / 475 ml (8L)</strong> of water, stock, or broth. Thick tomato or cream sauces do not generate steam.</li>
+              <li><strong>Respect Fill Lines:</strong> Never fill past the <strong>2/3 (or 4/5) MAX</strong> mark. For foaming or expanding foods (rice, pasta, beans, oatmeal, split peas), stay at or below the <strong>1/2 (or 2/5)</strong> line.</li>
+              <li><strong>Dry the Exterior Base:</strong> Wipe the outside bottom of the 304 stainless steel inner pot completely dry before setting it on the heating element.</li>
+              <li><strong>Deglaze &amp; Layer Without Stirring:</strong> After Sauté, dissolve all stuck caramelized bits (<em>fond</em>) with broth/water and a wooden or silicone spatula. Place thin liquid on the bottom and thick sauces/starches on top without stirring.</li>
+              <li><strong>Never Force the Lid:</strong> Wait until the float valve drops down naturally or after venting. Open the lid away from your face to avoid steam scalds; never use the lid during Sauté.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <!-- Error Codes & Diagnostic Reference Table -->
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Display / Symptom</th>
+              <th>Root Cause</th>
+              <th>Immediate Fix</th>
+              <th>Prevention</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>burn</strong> (Over-temp)</td>
+              <td>Insufficient thin liquid; thick tomato/starch sauce or un-scraped bits scorching on pot base.</td>
+              <td>Press <strong>CANCEL</strong>, release pressure via QR/Pulse, open, scrape bottom clean, add ½ cup thin stock, layer without stirring, restart.</td>
+              <td>Always deglaze thoroughly after Sauté and use Non-Stir Layering for tomato sauce &amp; pasta.</td>
+            </tr>
+            <tr>
+              <td><strong>Lid</strong> (Lid error)</td>
+              <td>Lid is not locked properly for a pressure program, or lid was placed on pot during Sauté.</td>
+              <td>Re-seat lid and lock clockwise until chime sounds; remove lid completely when using Sauté.</td>
+              <td>Keep lid off during Sauté to avoid hazardous pressure build-up.</td>
+            </tr>
+            <tr>
+              <td><strong>Float Valve Won't Rise</strong></td>
+              <td>Silicone sealing ring misaligned/missing; release button in Venting; insufficient thin liquid.</td>
+              <td>Press <strong>CANCEL</strong>, verify button is UP (Sealing), inspect silicone ring inside rack, verify 1.5–2 cups thin liquid.</td>
+              <td>Inspect sealing ring &amp; anti-block shield before every cook; replace ring every 12–18 months.</td>
+            </tr>
+            <tr>
+              <td><strong>Foam / Liquid Spatter on QR</strong></td>
+              <td>Rapid depressurization of high-starch foods (pasta, beans, porridge, thick soup).</td>
+              <td>Immediately press/toggle valve back to <strong>Sealing</strong>, wait 5–10 min, then vent in short Pulse bursts.</td>
+              <td>Use Natural Pressure Release (NPR) for beans, soups, rice, and meats; Pulse for pasta.</td>
+            </tr>
+            <tr>
+              <td><strong>E1 / E2 / E5 / E6 / E8H / E8L</strong></td>
+              <td>Bottom or top temperature sensor open/short circuit, or high/low pressure switch fault.</td>
+              <td>Press <strong>CANCEL</strong> immediately, disconnect power cord, allow unit to cool, and contact Customer Service.</td>
+              <td>Never pour food or liquid directly into the outer cooker base; keep exterior bottom dry.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="sources-footer">
+      <span class="mono-label">Grounded Source Material</span>
+      <p>Recipes, scaling methods, presets, and safety protocols synthesized from: Nutricook Smart Pot 2 User Guide (NC-SP208K), Nutricook Smart Pot Prime &amp; EKO User Guides, Master Culinary &amp; Engineering Guide, Groupe SEB Nutricook IFU, Frieda Loves Bread, $5 Dinners, Paint The Kitchen Red, Addicted to Tahini, Green Healthy Cooking, Anna Cooking Concept, Simply Happy Foodie, and r/EatCheapAndHealthy.</p>
+    </footer>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

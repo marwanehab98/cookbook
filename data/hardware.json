@@ -1,0 +1,171 @@
+{
+  "presets": [
+    {
+      "id": "soup",
+      "name": "Soup",
+      "group": "pressure",
+      "pressure": "High (70-80 kPa)",
+      "valve": "UP · Sealing",
+      "low": "0:20 (No meat · QR)",
+      "med": "0:30 (With meat · NR)",
+      "high": "4:00 (Bone broth · NR)",
+      "range": "00:00 – 04:00",
+      "venting": "QR for clear veg soup; Natural Release for starchy or meat soups."
+    },
+    {
+      "id": "meat",
+      "name": "Meat",
+      "group": "pressure",
+      "pressure": "High (70-80 kPa)",
+      "valve": "UP · Sealing",
+      "low": "0:20 (Soft)",
+      "med": "0:35 (Very soft)",
+      "high": "0:45 (Fall-off-bone)",
+      "range": "00:00 – 04:00",
+      "venting": "Always use Natural Release (10–15 min) so juices stay inside meat."
+    },
+    {
+      "id": "bean",
+      "name": "Bean",
+      "group": "pressure",
+      "pressure": "High (70-80 kPa)",
+      "valve": "UP · Sealing",
+      "low": "0:25 (Firmer)",
+      "med": "0:30 (Soft)",
+      "high": "0:40 (Very soft)",
+      "range": "00:00 – 04:00",
+      "venting": "Always use Natural Release; submerge dry beans completely and stay under 1/2 fill."
+    },
+    {
+      "id": "rice",
+      "name": "Rice",
+      "group": "pressure",
+      "pressure": "Low (40-50 kPa)",
+      "valve": "UP · Sealing",
+      "low": "0:09 (Firmer)",
+      "med": "0:12 (Normal white)",
+      "high": "0:15 (Softer white)",
+      "range": "Not adjustable (auto)",
+      "venting": "Natural Release (Smart Pot 2) or 5m rest after QR; avoid long Keep Warm."
+    },
+    {
+      "id": "oatmeal",
+      "name": "Oatmeal",
+      "group": "pressure",
+      "pressure": "High (70-80 kPa)",
+      "valve": "UP · Sealing",
+      "low": "0:03 (Rolled/Quick)",
+      "med": "0:04 (Steel-cut)",
+      "high": "0:07 (Thick grains)",
+      "range": "00:00 – 04:00",
+      "venting": "Always use Natural Release when cooking expanding grains; stay under 1/2 fill."
+    },
+    {
+      "id": "steam",
+      "name": "Steam",
+      "group": "pressure",
+      "pressure": "High (70-80 kPa)",
+      "valve": "UP · Sealing",
+      "low": "0:03 (Vegetables)",
+      "med": "0:10 (Fish/Seafood)",
+      "high": "0:15 (Meat)",
+      "range": "00:00 – 04:00",
+      "venting": "Use steam rack above liquid; Quick Release immediately for veg & seafood."
+    },
+    {
+      "id": "pressure-cook",
+      "name": "Pressure Cook",
+      "group": "pressure",
+      "pressure": "Low or High (selectable)",
+      "valve": "UP · Sealing",
+      "low": "0:10 default",
+      "med": "Manual time",
+      "high": "Manual time",
+      "range": "00:00 – 04:00",
+      "venting": "Follow recipe: QR/Pulse for pasta & veg; NPR for meats, beans & broth."
+    },
+    {
+      "id": "saute",
+      "name": "Sauté",
+      "group": "nonpressure",
+      "pressure": "No Pressure (Open Heat)",
+      "valve": "NO LID ALLOWED",
+      "low": "0:10 (Simmer)",
+      "med": "0:10 (Brown/Sweat)",
+      "high": "0:10 (Sear)",
+      "range": "00:01 – 00:30 (30m max)",
+      "venting": "Never close or lock lid during Sauté; always deglaze fond before pressure cooking."
+    },
+    {
+      "id": "slow-cook",
+      "name": "Slow Cook",
+      "group": "nonpressure",
+      "pressure": "No Pressure (Simmer)",
+      "valve": "DOWN · Venting",
+      "low": "4:00 (Low temp)",
+      "med": "4:00 (Med temp)",
+      "high": "4:00 (High temp)",
+      "range": "00:10 – 20:00",
+      "venting": "Press release button DOWN to Venting if using the Smart Lid (or use a glass lid)."
+    },
+    {
+      "id": "yogurt",
+      "name": "Yogurt",
+      "group": "nonpressure",
+      "pressure": "No Pressure (Ferment)",
+      "valve": "DOWN · Venting",
+      "low": "24:00 (Tangy)",
+      "med": "08:00 (Standard)",
+      "high": "boil (Pasteurize 72°C+)",
+      "range": "00:10 – 99:30",
+      "venting": "Release button must be DOWN (Venting). Cool pasteurized milk below 43°C before adding culture."
+    },
+    {
+      "id": "sous-vide",
+      "name": "Sous Vide",
+      "group": "nonpressure",
+      "pressure": "No Pressure (Water Bath)",
+      "valve": "DOWN · Venting",
+      "low": "03:00 default",
+      "med": "Precision water bath",
+      "high": "Vacuum-sealed bags",
+      "range": "00:10 – 99:30",
+      "venting": "Keep pressure release button DOWN (Venting)."
+    }
+  ],
+  "troubleshootTopics": {
+    "burn": {
+      "title": "Mid-Cook \"Burn\" or \"OverHeat\" Notice",
+      "steps": [
+        "1. Press CANCEL immediately so the heating element stops scorching the bottom.",
+        "2. Release any built-up pressure using Quick Release or short Pulse bursts until the float valve drops down.",
+        "3. Open lid away from your face. Transfer upper food layers to a bowl and scrape every scorched bit off the stainless steel bottom.",
+        "4. Add ½ to 1 cup of thin liquid (water or broth) to the bottom, layer pasta/tomato sauce back on TOP without stirring, and restart Pressure Cook."
+      ]
+    },
+    "deglaze": {
+      "title": "Proper Deglazing & Non-Stir Layering",
+      "steps": [
+        "1. After browning meat or onions on Sauté, press CANCEL before adding cold liquids.",
+        "2. Pour in ½ cup thin aqueous liquid (broth, hot water, or wine) and scrape the bottom with a flat wooden or silicone spatula until smooth.",
+        "3. Keep thin broth/water on the bottom, submerge dry pasta/rice in the middle, and pour thick tomato sauce or paste directly on TOP in the center — DO NOT STIR."
+      ]
+    },
+    "seal": {
+      "title": "Sealing Ring Placement & Float Valve Stuck",
+      "steps": [
+        "1. Lid leaking steam around rim: Cancel cook, cool safely, and press the silicone sealing ring firmly around the inner stainless wire rack.",
+        "2. Float valve won't rise: Verify the release button is UP (Sealing) and at least 1.5 cups (6L) or 2 cups (8L) of thin water-based liquid is inside.",
+        "3. Lid won't open after cook: Never force it! Check that the float valve has dropped flush into the lid; if stuck from starchy residue, vent completely first, then tap gently with a long wooden spoon."
+      ]
+    },
+    "release": {
+      "title": "Natural Release vs Quick vs Pulse/Burst",
+      "steps": [
+        "• Natural Release (NPR): Leave cooker untouched 10–45 min. Mandatory for meats (prevents moisture loss), beans, soups, and oatmeal.",
+        "• Quick Release (QR): Press release button DOWN (click to Venting). Best for steamed vegetables, seafood, and eggs.",
+        "• Pulse / Burst Release: For pasta & mildly starchy dishes, toggle briefly between Venting and Sealing if foam starts sputtering."
+      ]
+    }
+  }
+}

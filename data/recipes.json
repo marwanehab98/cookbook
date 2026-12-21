@@ -1,0 +1,5267 @@
+[
+  {
+    "id": "one-pot-spaghetti",
+    "title": "One-Pot Meat Spaghetti",
+    "category": "pasta-grains",
+    "categoryLabel": "Pasta & Grains",
+    "source": "Frieda Loves Bread · $5 Dinners · r/EatCheapAndHealthy",
+    "summary": "Crisscrossed spaghetti pressure-cooked right in seasoned broth with layered marinara on top to prevent scorching.",
+    "baseServings": 4,
+    "fillRule": "1/2 Max (Pasta expands & foams)",
+    "variations": [
+      {
+        "id": "classic-browned",
+        "label": "Classic Browned Meat",
+        "program": "Pressure Cook",
+        "mode": "High (70-80 kPa)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 6,
+        "releaseMethod": "5m NPR + Pulse QR",
+        "releaseDetail": "Rest 5 min natural release, then vent in short Pulse bursts to prevent starchy spatter.",
+        "frozenAdjustMin": 0,
+        "frozenSummary": "From Frozen Beef: Run a 5-min High Pressure thaw cycle with 1 cup water & Quick Release first so you can break up and brown the beef on Sauté before layering pasta.",
+        "phases": [
+          {
+            "id": "saute",
+            "label": "Saute",
+            "type": "prep",
+            "timerMin": 5
+          },
+          {
+            "id": "deglaze",
+            "label": "Deglaze",
+            "type": "prep",
+            "timerMin": 2
+          },
+          {
+            "id": "layer",
+            "label": "Layer",
+            "type": "prep",
+            "timerMin": 2
+          },
+          {
+            "id": "cook",
+            "label": "Pressure",
+            "type": "peak",
+            "timerMin": 6
+          },
+          {
+            "id": "release",
+            "label": "Release",
+            "type": "peak",
+            "timerMin": 5
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Saute",
+            "text": "Select Sauté (Med/High) with no lid. Brown ground meat with minced onion and garlic powder until no longer pink (do not boil meat — browning builds flavor).",
+            "timerMin": 5,
+            "frozenText": "FROM FROZEN BEEF: Place frozen beef block with 1 cup water on bottom, lock lid, Pressure Cook High for 5 min + Quick Release to thaw enough to break apart, then switch to Sauté to brown."
+          },
+          {
+            "phase": "Deglaze",
+            "text": "Press CANCEL. Pour ½ cup of the stock/water into the hot pot and scrape every browned bit off the bottom with a wooden or silicone spatula to prevent a Burn notice.",
+            "timerMin": 2
+          },
+          {
+            "phase": "Layer",
+            "text": "Snap spaghetti in half and lay in alternating 90-degree criss-cross layers. Pour remaining water/stock and 1 tsp oil over pasta, press noodles gently below liquid.",
+            "timerMin": 2
+          },
+          {
+            "phase": "Layer",
+            "text": "Pour marinara sauce and browned meat directly into the CENTER on top. DO NOT STIR — keeping thick tomato sauce off the bottom lets thin liquid steam cleanly.",
+            "timerMin": 0
+          },
+          {
+            "phase": "Pressure",
+            "text": "Close lid, verify release button is UP (Sealing), select Pressure Cook High for 6 minutes (5 min for firmer al dente). Press START.",
+            "timerMin": 6
+          },
+          {
+            "phase": "Release",
+            "text": "Let sit 5 minutes Natural Release, then tap release button in short Pulse bursts (Sealing/Venting) until float valve drops. Open away from face and swirl to thicken.",
+            "timerMin": 5
+          }
+        ]
+      },
+      {
+        "id": "express-15",
+        "label": "15-Minute Express",
+        "program": "Pressure Cook",
+        "mode": "High (70-80 kPa)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 5,
+        "releaseMethod": "Pulse / Burst QR",
+        "releaseDetail": "Use short Pulse bursts right away so noodles stay hot and al dente.",
+        "frozenAdjustMin": 2,
+        "frozenSummary": "From Frozen: Use pre-cooked frozen meatballs or frozen precooked crumbles directly on top of marinara; add +2 min Pressure Cook time.",
+        "phases": [
+          {
+            "id": "layer",
+            "label": "Layer",
+            "type": "prep",
+            "timerMin": 3
+          },
+          {
+            "id": "cook",
+            "label": "Pressure",
+            "type": "peak",
+            "timerMin": 5
+          },
+          {
+            "id": "release",
+            "label": "Pulse QR",
+            "type": "peak",
+            "timerMin": 3
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Layer",
+            "text": "Skip sautéing. Pour thin stock/water and 1 tsp oil into the cold inner pot first so there is zero scorch residue on the bottom.",
+            "timerMin": 1
+          },
+          {
+            "phase": "Layer",
+            "text": "Snap spaghetti in half and arrange in alternating 90-degree criss-cross layers submerged in the broth.",
+            "timerMin": 2
+          },
+          {
+            "phase": "Layer",
+            "text": "Pour marinara sauce (and optional pre-cooked protein) in the center on top. DO NOT STIR.",
+            "timerMin": 0,
+            "frozenText": "FROM FROZEN: Place frozen pre-cooked meatballs or crumbles right on top of the marinara layer without stirring."
+          },
+          {
+            "phase": "Pressure",
+            "text": "Lock lid, confirm release button is UP (Sealing), and run Pressure Cook High for 5 minutes (7 minutes if using frozen pre-cooked protein).",
+            "timerMin": 5
+          },
+          {
+            "phase": "Release",
+            "text": "Vent immediately in short Pulse bursts to stop pasta cooking while avoiding foam spray. Stir vigorously and rest 2 minutes uncovered to thicken.",
+            "timerMin": 3
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "beef",
+        "name": "Lean ground beef",
+        "qty": 1,
+        "unit": "lb",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "beef",
+            "label": "Lean ground beef (default)",
+            "name": "Lean ground beef",
+            "mult": 1
+          },
+          {
+            "id": "turkey",
+            "label": "Ground turkey (lighter)",
+            "name": "Ground turkey",
+            "mult": 1
+          },
+          {
+            "id": "lentils",
+            "label": "Dry brown lentils (meatless)",
+            "name": "Dry brown lentils (rinsed)",
+            "mult": 0.75,
+            "unitOverride": "cup"
+          }
+        ]
+      },
+      {
+        "id": "spaghetti",
+        "name": "Spaghetti pasta (snapped in half)",
+        "qty": 16,
+        "unit": "oz",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "spaghetti",
+            "label": "Regular spaghetti (default)",
+            "name": "Spaghetti pasta (snapped in half)",
+            "mult": 1
+          },
+          {
+            "id": "gf-pasta",
+            "label": "Gluten-free spaghetti",
+            "name": "Gluten-free spaghetti (reduce cook by 1m)",
+            "mult": 1
+          },
+          {
+            "id": "penne",
+            "label": "Penne or rotini",
+            "name": "Penne or rotini pasta",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "marinara",
+        "name": "Marinara pasta sauce",
+        "qty": 26,
+        "unit": "oz",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "stock",
+        "name": "Beef stock or water (thin liquid base)",
+        "qty": 2.5,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 2.5,
+        "swaps": [
+          {
+            "id": "stock",
+            "label": "Beef stock (default)",
+            "name": "Beef stock (thin liquid base)",
+            "mult": 1
+          },
+          {
+            "id": "chicken-stock",
+            "label": "Chicken stock",
+            "name": "Chicken stock (thin liquid base)",
+            "mult": 1
+          },
+          {
+            "id": "water",
+            "label": "Hot water + 1 tsp bouillon",
+            "name": "Hot water (thin liquid base)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "oil",
+        "name": "Cooking oil (prevents pasta clumping)",
+        "qty": 1,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "onion",
+        "name": "Minced onion",
+        "qty": 1,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "garlic",
+        "name": "Garlic powder",
+        "qty": 1,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "parm",
+        "name": "Grated Parmesan (garnish)",
+        "qty": 0.5,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": []
+      }
+    ]
+  },
+  {
+    "id": "vermicelli-rice",
+    "title": "Lebanese Vermicelli Rice (Roz bil Sha'reya)",
+    "category": "pasta-grains",
+    "categoryLabel": "Pasta & Grains",
+    "source": "Addicted to Tahini · Research Report",
+    "summary": "Toasted golden vermicelli pasta simmered with fragrant soaked Basmati rice, olive oil, parsley, and toasted nuts.",
+    "baseServings": 4,
+    "fillRule": "1/2 Max (Rice expands)",
+    "variations": [
+      {
+        "id": "soaked-rice-mode",
+        "label": "Traditional Rice Mode (Soaked)",
+        "program": "Rice",
+        "mode": "Med (Low Pressure · 12m)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 12,
+        "releaseMethod": "Quick Release + 5m Rest",
+        "releaseDetail": "Quick release pressure, then keep lid closed 5 min (or 10 min if rice is firm).",
+        "frozenAdjustMin": 0,
+        "frozenSummary": "Pantry Dry Goods: Cooked vermicelli rice freezes well in airtight portions; reheat with 2 tbsp water.",
+        "phases": [
+          {
+            "id": "soak",
+            "label": "Rinse/Soak",
+            "type": "prep",
+            "timerMin": 30
+          },
+          {
+            "id": "toast",
+            "label": "Toast Pasta",
+            "type": "prep",
+            "timerMin": 4
+          },
+          {
+            "id": "cook",
+            "label": "Rice Mode",
+            "type": "peak",
+            "timerMin": 12
+          },
+          {
+            "id": "rest",
+            "label": "Steam Rest",
+            "type": "peak",
+            "timerMin": 5
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Rinse/Soak",
+            "text": "Rinse Basmati rice in cold water until water runs clear to remove excess starch, then soak for 30 minutes and drain well.",
+            "timerMin": 30
+          },
+          {
+            "phase": "Toast Pasta",
+            "text": "Select Sauté (Low/Med, no lid). Add extra virgin olive oil and vermicelli; stir frequently until dark golden brown.",
+            "timerMin": 4
+          },
+          {
+            "phase": "Toast Pasta",
+            "text": "Press CANCEL immediately so vermicelli does not burn. Stir in drained rice until sizzling stops, then stir in 1.5 cups water and salt.",
+            "timerMin": 1
+          },
+          {
+            "phase": "Rice Mode",
+            "text": "Lock lid, confirm release button is UP (Sealing), select Rice Mode (Med · 12 min, or Low Pressure 10 min). Note: Rice Mode time is preset.",
+            "timerMin": 12
+          },
+          {
+            "phase": "Steam Rest",
+            "text": "Perform a Quick Release, keep lid closed for 5 minutes to finish steaming, fluff with a fork, and garnish with parsley and toasted nuts.",
+            "timerMin": 5
+          }
+        ]
+      },
+      {
+        "id": "express-unsoaked",
+        "label": "Express Unsoaked (Weeknight)",
+        "program": "Pressure Cook",
+        "mode": "High (70-80 kPa)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 5,
+        "releaseMethod": "10m Natural Release",
+        "releaseDetail": "Use 10-min Natural Release so unsoaked rice absorbs moisture evenly without sticking.",
+        "frozenAdjustMin": 0,
+        "frozenSummary": "Dry pantry staples require no thawing; use 1.75–2 cups water when skipping the 30-min soak.",
+        "phases": [
+          {
+            "id": "toast",
+            "label": "Toast Pasta",
+            "type": "prep",
+            "timerMin": 4
+          },
+          {
+            "id": "cook",
+            "label": "Pressure",
+            "type": "peak",
+            "timerMin": 5
+          },
+          {
+            "id": "release",
+            "label": "10m NPR",
+            "type": "peak",
+            "timerMin": 10
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Toast Pasta",
+            "text": "Rinse Basmati rice thoroughly until clear (no 30-min soak needed). Toast vermicelli in olive oil on Sauté Low/Med until golden brown.",
+            "timerMin": 4
+          },
+          {
+            "phase": "Toast Pasta",
+            "text": "Press CANCEL. Add rinsed rice, salt, and 2 cups water (extra ½ cup compensates for skipping the soak and meets 8L minimum liquid).",
+            "timerMin": 1
+          },
+          {
+            "phase": "Pressure",
+            "text": "Lock lid, release button UP (Sealing), and run Pressure Cook High for 5 minutes.",
+            "timerMin": 5
+          },
+          {
+            "phase": "10m NPR",
+            "text": "Allow a 10-minute Natural Release, then press release button DOWN to Venting. Fluff and top with parsley and nuts.",
+            "timerMin": 10
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "basmati",
+        "name": "Basmati rice (rinsed)",
+        "qty": 2,
+        "unit": "cups",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "basmati",
+            "label": "Basmati rice (default)",
+            "name": "Basmati rice (rinsed)",
+            "mult": 1
+          },
+          {
+            "id": "jasmine",
+            "label": "Jasmine white rice",
+            "name": "Jasmine rice (rinsed)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "vermicelli",
+        "name": "Broken vermicelli pasta",
+        "qty": 0.5,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "vermicelli",
+            "label": "Wheat vermicelli (default)",
+            "name": "Broken vermicelli pasta",
+            "mult": 1
+          },
+          {
+            "id": "gf-vermicelli",
+            "label": "Gluten-free vermicelli",
+            "name": "Gluten-free vermicelli (toast gently)",
+            "mult": 1
+          },
+          {
+            "id": "orzo",
+            "label": "Orzo pasta",
+            "name": "Orzo pasta",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "olive-oil",
+        "name": "Extra virgin olive oil",
+        "qty": 2,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "olive-oil",
+            "label": "Extra virgin olive oil (default)",
+            "name": "Extra virgin olive oil",
+            "mult": 1
+          },
+          {
+            "id": "ghee",
+            "label": "Butter or ghee",
+            "name": "Unsalted butter or ghee",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "water",
+        "name": "Water (thin liquid base)",
+        "qty": 1.5,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 1.5,
+        "swaps": [
+          {
+            "id": "water",
+            "label": "Water (default)",
+            "name": "Water (thin liquid base)",
+            "mult": 1
+          },
+          {
+            "id": "broth",
+            "label": "Chicken or vegetable broth",
+            "name": "Chicken or vegetable broth (thin liquid base)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "salt",
+        "name": "Salt",
+        "qty": 0.5,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "parsley",
+        "name": "Finely diced fresh parsley (topping)",
+        "qty": 0.25,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "nuts",
+        "name": "Toasted pine nuts (topping)",
+        "qty": 0.5,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "nuts",
+            "label": "Pine nuts (default)",
+            "name": "Toasted pine nuts (topping)",
+            "mult": 1
+          },
+          {
+            "id": "almonds",
+            "label": "Slivered toasted almonds",
+            "name": "Toasted slivered almonds (topping)",
+            "mult": 1
+          },
+          {
+            "id": "cashews",
+            "label": "Toasted cashews",
+            "name": "Toasted cashews (topping)",
+            "mult": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "instant-pot-mujadara",
+    "title": "Mujadara — Spiced Lentils, Rice & Crispy Onions",
+    "category": "pasta-grains",
+    "categoryLabel": "Pasta & Grains",
+    "source": "Paint The Kitchen Red · Research Report",
+    "summary": "Budget-friendly Middle Eastern comfort dish combining brown lentils, rice, cumin, coriander, cinnamon, and deeply caramelized onions.",
+    "baseServings": 4,
+    "fillRule": "1/2 Max (Lentils & rice expand)",
+    "variations": [
+      {
+        "id": "classic-mujadara",
+        "label": "Classic Caramelized Onion",
+        "program": "Pressure Cook",
+        "mode": "High (70-80 kPa)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 10,
+        "releaseMethod": "10m Natural Release",
+        "releaseDetail": "Always use Natural Release for lentils & rice so they don't foam through the valve.",
+        "frozenAdjustMin": 0,
+        "frozenSummary": "Freezer Meal Tip: Cooked Mujadara freezes cleanly for up to 3 months; keep crispy onion topping separate.",
+        "phases": [
+          {
+            "id": "onions",
+            "label": "Caramelize",
+            "type": "prep",
+            "timerMin": 10
+          },
+          {
+            "id": "deglaze",
+            "label": "Deglaze",
+            "type": "prep",
+            "timerMin": 2
+          },
+          {
+            "id": "cook",
+            "label": "Pressure",
+            "type": "peak",
+            "timerMin": 10
+          },
+          {
+            "id": "release",
+            "label": "10m NPR",
+            "type": "peak",
+            "timerMin": 10
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Caramelize",
+            "text": "Select Sauté (Med/High). Cook thinly sliced onions in olive oil until deeply browned and crisp; reserve half on a paper towel for garnish.",
+            "timerMin": 10
+          },
+          {
+            "phase": "Deglaze",
+            "text": "Press CANCEL. Pour ½ cup broth/water into pot and scrape all caramelized onion bits off the bottom thoroughly.",
+            "timerMin": 2
+          },
+          {
+            "phase": "Pressure",
+            "text": "Stir in rinsed brown lentils, rinsed rice, cumin, coriander, cinnamon, salt, and remaining water/broth. Ensure pot is under the 1/2 fill line.",
+            "timerMin": 1
+          },
+          {
+            "phase": "Pressure",
+            "text": "Lock lid, verify button is UP (Sealing), select Pressure Cook High for 10 minutes (or Bean Low if preferring softer lentils).",
+            "timerMin": 10
+          },
+          {
+            "phase": "10m NPR",
+            "text": "Allow a 10-minute Natural Pressure Release before venting remaining steam. Fluff gently and top with reserved crispy onions.",
+            "timerMin": 10
+          }
+        ]
+      },
+      {
+        "id": "freezer-batch",
+        "label": "Freezer-Friendly Batch",
+        "program": "Bean",
+        "mode": "Low (25m preset -> adjust 12m)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 12,
+        "releaseMethod": "Full Natural Release",
+        "releaseDetail": "Full Natural Release prevents starchy lentil foam and lets grains firm up for freezing.",
+        "frozenAdjustMin": 0,
+        "frozenSummary": "Batch Scaling Check: Even at 2x scale, keep total lentils + rice + liquid strictly below the 1/2 inner pot mark.",
+        "phases": [
+          {
+            "id": "saute",
+            "label": "Aromatics",
+            "type": "prep",
+            "timerMin": 5
+          },
+          {
+            "id": "cook",
+            "label": "Pressure",
+            "type": "peak",
+            "timerMin": 12
+          },
+          {
+            "id": "release",
+            "label": "Natural",
+            "type": "peak",
+            "timerMin": 15
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Aromatics",
+            "text": "Sauté onions and spices briefly in olive oil (5 min), then press CANCEL and deglaze bottom cleanly with ½ cup water.",
+            "timerMin": 5
+          },
+          {
+            "phase": "Pressure",
+            "text": "Add brown lentils, rice, and remaining broth. Check inner pot markings to verify total volume does not exceed the 1/2 expansion line.",
+            "timerMin": 1
+          },
+          {
+            "phase": "Pressure",
+            "text": "Lock lid, button UP (Sealing), set Pressure Cook High for 12 minutes.",
+            "timerMin": 12
+          },
+          {
+            "phase": "Natural",
+            "text": "Let pressure drop naturally (15 min) until float valve sinks. Cool flat in meal-prep containers before freezing.",
+            "timerMin": 15
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "lentils",
+        "name": "Dry brown or green lentils (rinsed)",
+        "qty": 1,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "rice",
+        "name": "Basmati or long-grain white rice (rinsed)",
+        "qty": 1,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "rice",
+            "label": "White Basmati rice (default)",
+            "name": "Basmati white rice (rinsed)",
+            "mult": 1
+          },
+          {
+            "id": "brown-rice",
+            "label": "Brown rice (set cook to 20m)",
+            "name": "Brown Basmati rice (increase cook to 20m)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "onions",
+        "name": "Yellow onions (thinly sliced)",
+        "qty": 2,
+        "unit": "large",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "liquid",
+        "name": "Water or vegetable broth (thin liquid base)",
+        "qty": 3,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 3,
+        "swaps": [
+          {
+            "id": "liquid",
+            "label": "Vegetable broth (default)",
+            "name": "Vegetable broth (thin liquid base)",
+            "mult": 1
+          },
+          {
+            "id": "water",
+            "label": "Filtered water",
+            "name": "Water (thin liquid base)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "oil",
+        "name": "Olive oil",
+        "qty": 3,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "cumin",
+        "name": "Ground cumin",
+        "qty": 1.5,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "coriander",
+        "name": "Ground coriander",
+        "qty": 1,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "cinnamon",
+        "name": "Ground cinnamon",
+        "qty": 0.25,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "salt",
+        "name": "Salt",
+        "qty": 1.25,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      }
+    ]
+  },
+  {
+    "id": "chicken-and-rice",
+    "title": "One-Pot Chicken & Herb Rice",
+    "category": "eggs-express",
+    "categoryLabel": "Eggs & Quick Meals",
+    "source": "Green Healthy Cooking · NutriCook Cookbook",
+    "summary": "Juicy chicken and fluffy seasoned rice cooked in one stainless pot with aromatics, bell peppers, carrots, and bright lime-herb finish.",
+    "baseServings": 4,
+    "fillRule": "1/2 Max (Rice expands)",
+    "variations": [
+      {
+        "id": "breast-white-rice",
+        "label": "Chicken Breast + White Rice (30m)",
+        "program": "Pressure Cook",
+        "mode": "High (70-80 kPa)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 5,
+        "releaseMethod": "10m Natural Release",
+        "releaseDetail": "5 min High + 10 min NPR keeps breast juicy without drying; verify float valve stayed up for full cook.",
+        "frozenAdjustMin": 2,
+        "frozenSummary": "From Frozen Chicken Breasts: Ensure pieces are separated (not one frozen brick) and increase High Pressure to 7 min + 10 min NPR.",
+        "phases": [
+          {
+            "id": "saute",
+            "label": "Saute Veg",
+            "type": "prep",
+            "timerMin": 4
+          },
+          {
+            "id": "deglaze",
+            "label": "Deglaze",
+            "type": "prep",
+            "timerMin": 2
+          },
+          {
+            "id": "cook",
+            "label": "Pressure",
+            "type": "peak",
+            "timerMin": 5
+          },
+          {
+            "id": "release",
+            "label": "10m NPR",
+            "type": "peak",
+            "timerMin": 10
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Saute Veg",
+            "text": "Select Sauté (Med, no lid). Cook diced onion, garlic, carrot, celery, ginger, and bell peppers in olive oil until onion is translucent.",
+            "timerMin": 4
+          },
+          {
+            "phase": "Deglaze",
+            "text": "Press CANCEL! Tip from source: lift inner pot onto a heat-proof surface while adding rice, broth, and chicken so broth doesn't evaporate before sealing (prevents Burn warning). Deglaze bottom cleanly.",
+            "timerMin": 2
+          },
+          {
+            "phase": "Pressure",
+            "text": "Nestle seasoned chicken breasts on top of the rice and broth. Lock lid, confirm button UP (Sealing), set Pressure Cook High for 5 minutes.",
+            "timerMin": 5,
+            "frozenText": "FROM FROZEN BREASTS: Separate frozen breasts so they sit in a single layer above the rice/liquid and set Pressure Cook High for 7 minutes."
+          },
+          {
+            "phase": "10m NPR",
+            "text": "Wait 10 minutes Natural Release before venting. Check that float valve didn't drop prematurely; shred or slice chicken, fold in optional Parmesan, herbs & lime juice.",
+            "timerMin": 10
+          }
+        ]
+      },
+      {
+        "id": "thighs-brown-rice",
+        "label": "Chicken Thighs + Brown Rice",
+        "program": "Pressure Cook",
+        "mode": "High (70-80 kPa)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 22,
+        "releaseMethod": "10m Natural Release",
+        "releaseDetail": "22 min High Pressure cooks brown rice and rich chicken thighs simultaneously.",
+        "frozenAdjustMin": 3,
+        "frozenSummary": "From Frozen Thighs: Separate frozen thighs and set High Pressure to 25 min + 10 min NPR.",
+        "phases": [
+          {
+            "id": "saute",
+            "label": "Saute",
+            "type": "prep",
+            "timerMin": 5
+          },
+          {
+            "id": "cook",
+            "label": "Pressure",
+            "type": "peak",
+            "timerMin": 22
+          },
+          {
+            "id": "release",
+            "label": "10m NPR",
+            "type": "peak",
+            "timerMin": 10
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Saute",
+            "text": "Sauté onion, garlic, carrot, and bell pepper in olive oil until fragrant, then press CANCEL and deglaze bottom with ½ cup broth.",
+            "timerMin": 5
+          },
+          {
+            "phase": "Pressure",
+            "text": "Add rinsed brown rice, remaining broth, and chicken thighs on top. Lock lid, button UP (Sealing), set Pressure Cook High for 22 minutes.",
+            "timerMin": 22,
+            "frozenText": "FROM FROZEN THIGHS: Ensure frozen thighs are separated and set Pressure Cook High for 25 minutes."
+          },
+          {
+            "phase": "10m NPR",
+            "text": "Allow 10 minutes Natural Release, then open valve to Venting. Fold in herbs and lime juice before serving.",
+            "timerMin": 10
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "chicken",
+        "name": "Chicken breast (or thighs)",
+        "qty": 1,
+        "unit": "lb",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "chicken",
+            "label": "Boneless chicken breasts (default)",
+            "name": "Boneless skinless chicken breasts",
+            "mult": 1
+          },
+          {
+            "id": "thighs",
+            "label": "Boneless chicken thighs",
+            "name": "Boneless chicken thighs (richer)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "rice",
+        "name": "Long-grain white rice (rinsed)",
+        "qty": 1.5,
+        "unit": "cups",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "rice",
+            "label": "White rice (default)",
+            "name": "Long-grain white rice (rinsed)",
+            "mult": 1
+          },
+          {
+            "id": "brown-rice",
+            "label": "Brown rice (use Thighs/Brown Rice var.)",
+            "name": "Brown rice (rinsed · 22m cook)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "broth",
+        "name": "Chicken broth (thin liquid base)",
+        "qty": 2,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 2,
+        "swaps": [
+          {
+            "id": "broth",
+            "label": "Chicken broth (default)",
+            "name": "Chicken broth (thin liquid base)",
+            "mult": 1
+          },
+          {
+            "id": "water",
+            "label": "Water + bouillon",
+            "name": "Water (thin liquid base)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "veg-mix",
+        "name": "Diced onion, carrot, bell pepper & celery",
+        "qty": 2,
+        "unit": "cups",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "garlic",
+        "name": "Minced garlic cloves",
+        "qty": 2,
+        "unit": "cloves",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "oil",
+        "name": "Olive oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "finish",
+        "name": "Fresh herbs, Parmesan & lime juice (finish)",
+        "qty": 0.25,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": []
+      }
+    ]
+  },
+  {
+    "id": "classic-beef-stew",
+    "title": "Classic Two-Stage Braised Beef Stew",
+    "category": "meats-stews",
+    "categoryLabel": "Meats & Stews",
+    "source": "Master Culinary & Engineering Guide",
+    "summary": "Uses 115–120°C collagen hydrolysis (30m) plus a separate 10m vegetable phase so beef is fall-apart tender and potatoes keep their shape.",
+    "baseServings": 6,
+    "fillRule": "2/3 Max (Standard stew line)",
+    "variations": [
+      {
+        "id": "two-stage-classic",
+        "label": "Two-Stage Tender Veg & Beef",
+        "program": "Meat / Pressure Cook",
+        "mode": "High (70-80 kPa)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 40,
+        "releaseMethod": "15m NPR (Meat) -> QR (Veg)",
+        "releaseDetail": "Mandatory 15m Natural Release after beef phase retains meat moisture; Quick Release after 10m veg phase stops overcooking.",
+        "frozenAdjustMin": 10,
+        "frozenSummary": "From Frozen Beef Cubes: Skip batch searing; sauté onions/garlic, deglaze wine, add frozen beef cubes + broth, and cook Primary Phase for 40 min + 15m NPR.",
+        "phases": [
+          {
+            "id": "sear",
+            "label": "Sear Beef",
+            "type": "prep",
+            "timerMin": 8
+          },
+          {
+            "id": "deglaze",
+            "label": "Wine Deglaze",
+            "type": "prep",
+            "timerMin": 5
+          },
+          {
+            "id": "meat",
+            "label": "Meat 30m",
+            "type": "peak",
+            "timerMin": 30
+          },
+          {
+            "id": "npr",
+            "label": "15m NPR",
+            "type": "peak",
+            "timerMin": 15
+          },
+          {
+            "id": "veg",
+            "label": "Veg 10m",
+            "type": "peak",
+            "timerMin": 10
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Sear Beef",
+            "text": "Set Sauté High (no lid). Season beef chuck cubes with salt & pepper; sear in batches (3–4 min/batch) to avoid steaming, then transfer to a plate.",
+            "timerMin": 8,
+            "frozenText": "FROM FROZEN BEEF: Skip searing frozen meat; go straight to sautéing onions/garlic and deglazing with wine/broth."
+          },
+          {
+            "phase": "Wine Deglaze",
+            "text": "Sauté onions & garlic 2 min. Pour in dry red wine, scrape all fond off bottom with a flat spatula, and simmer 3 min to boil off alcohol vapor before sealing (safety rule).",
+            "timerMin": 5
+          },
+          {
+            "phase": "Meat 30m",
+            "text": "Return beef & juices, add beef broth, tomato paste (on top), Worcestershire, herbs & bay leaves. Do NOT add carrots or potatoes yet! Lock lid, button UP, Meat/Stew High for 30 min.",
+            "timerMin": 30,
+            "frozenText": "FROM FROZEN BEEF: Add frozen beef cubes with broth and aromatics (no potatoes/carrots yet). Lock lid and set Meat/Stew High for 40 minutes."
+          },
+          {
+            "phase": "15m NPR",
+            "text": "Rest untouched for a mandatory 15-minute Natural Release to preserve collagen moisture, then press button DOWN to Venting and open lid.",
+            "timerMin": 15
+          },
+          {
+            "phase": "Veg 10m",
+            "text": "Stir in cut carrots and potatoes. Lock lid, button UP (Sealing), Pressure Cook High for 10 minutes, then perform an immediate Quick Release.",
+            "timerMin": 10
+          },
+          {
+            "phase": "Veg 10m",
+            "text": "Remove herbs/bay leaves. Select Sauté Med and stir in cornstarch slurry for 2–3 minutes until gravy turns glossy.",
+            "timerMin": 3
+          }
+        ]
+      },
+      {
+        "id": "freezer-base",
+        "label": "Freezer-Friendly Beef Base",
+        "program": "Meat",
+        "mode": "Med (0:35 preset)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 35,
+        "releaseMethod": "15m Natural Release",
+        "releaseDetail": "Cook beef & sauce base only (omit potatoes which turn grainy when frozen); add fresh veg on reheat.",
+        "frozenAdjustMin": 8,
+        "frozenSummary": "To Cook Saved Base Later: Thaw or place frozen stew base + ½ cup broth in pot, add fresh carrots & potatoes, Pressure Cook High 10 min + QR.",
+        "phases": [
+          {
+            "id": "sear",
+            "label": "Sear",
+            "type": "prep",
+            "timerMin": 8
+          },
+          {
+            "id": "deglaze",
+            "label": "Deglaze",
+            "type": "prep",
+            "timerMin": 4
+          },
+          {
+            "id": "meat",
+            "label": "Meat 35m",
+            "type": "peak",
+            "timerMin": 35
+          },
+          {
+            "id": "npr",
+            "label": "15m NPR",
+            "type": "peak",
+            "timerMin": 15
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Sear",
+            "text": "Sear seasoned beef chuck cubes in batches on Sauté High, then transfer out.",
+            "timerMin": 8
+          },
+          {
+            "phase": "Deglaze",
+            "text": "Sauté onions & garlic 2 min, deglaze fond completely with red wine or beef broth, simmer 2–3 min.",
+            "timerMin": 4
+          },
+          {
+            "phase": "Meat 35m",
+            "text": "Return beef, add broth, tomato paste, Worcestershire, and herbs (omit potatoes & carrots for freezing). Lock lid, Meat Med 35 min.",
+            "timerMin": 35
+          },
+          {
+            "phase": "15m NPR",
+            "text": "Rest 15 min Natural Release, cool completely, and freeze flat. Add fresh potatoes/carrots when reheating for 10 min High Pressure.",
+            "timerMin": 15
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "beef-chuck",
+        "name": "Beef chuck or shank cubes",
+        "qty": 2.5,
+        "unit": "lbs",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "broth",
+        "name": "Beef broth (thin liquid base)",
+        "qty": 2.5,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 2.5,
+        "swaps": []
+      },
+      {
+        "id": "wine",
+        "name": "Dry red wine (deglazing liquid)",
+        "qty": 0.75,
+        "unit": "cup",
+        "isLiquid": true,
+        "liquidCups": 0.75,
+        "swaps": [
+          {
+            "id": "wine",
+            "label": "Dry red wine (default)",
+            "name": "Dry red wine (deglazing liquid)",
+            "mult": 1
+          },
+          {
+            "id": "no-wine",
+            "label": "Alcohol-free (extra beef broth)",
+            "name": "Extra beef broth + 1 tbsp balsamic",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "potatoes",
+        "name": "Yukon gold potatoes (chunked)",
+        "qty": 1.5,
+        "unit": "lbs",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "carrots",
+        "name": "Carrots (thick rounds)",
+        "qty": 4,
+        "unit": "medium",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "onion",
+        "name": "Onion & garlic cloves",
+        "qty": 1,
+        "unit": "large",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "tomato-paste",
+        "name": "Tomato paste",
+        "qty": 2,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "slurry",
+        "name": "Cornstarch + water slurry (thickener)",
+        "qty": 2,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      }
+    ]
+  },
+  {
+    "id": "cherry-citrus-lamb",
+    "title": "Cherry & Citrus-Braised Lamb Shanks",
+    "category": "meats-stews",
+    "categoryLabel": "Meats & Stews",
+    "source": "Anna Cooking Concept · Master Culinary Guide",
+    "summary": "Fall-off-the-bone lamb shanks braised in tart cherry and bright citrus juices under 70–80 kPa pressure in under an hour.",
+    "baseServings": 4,
+    "fillRule": "2/3 Max (Meat braise)",
+    "variations": [
+      {
+        "id": "signature-braise",
+        "label": "Signature Cherry-Citrus",
+        "program": "Meat",
+        "mode": "Med (0:35 preset)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 35,
+        "releaseMethod": "15m Natural Release",
+        "releaseDetail": "15-min Natural Release prevents juices from boiling out of muscle fibers.",
+        "frozenAdjustMin": 10,
+        "frozenSummary": "From Frozen Lamb Shanks: Place frozen shanks directly in pot with full 2 cups broth + citrus juice and increase Meat High Pressure to 45 min + 15m NPR.",
+        "phases": [
+          {
+            "id": "sear",
+            "label": "Sear Shanks",
+            "type": "prep",
+            "timerMin": 6
+          },
+          {
+            "id": "deglaze",
+            "label": "Deglaze",
+            "type": "prep",
+            "timerMin": 2
+          },
+          {
+            "id": "cook",
+            "label": "Meat 35m",
+            "type": "peak",
+            "timerMin": 35
+          },
+          {
+            "id": "release",
+            "label": "15m NPR",
+            "type": "peak",
+            "timerMin": 15
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Sear Shanks",
+            "text": "Set Sauté High (no lid). Brown seasoned lamb shanks in olive oil for 3 min per side to build fond, then set aside.",
+            "timerMin": 6,
+            "frozenText": "FROM FROZEN SHANKS: Skip searing; add olive oil & aromatics on Sauté for 2 min, then proceed to deglaze."
+          },
+          {
+            "phase": "Deglaze",
+            "text": "Press CANCEL. Pour ½ cup broth and citrus juice into pot and scrape all browned fond off the bottom cleanly.",
+            "timerMin": 2
+          },
+          {
+            "phase": "Meat 35m",
+            "text": "Return shanks, add remaining broth, pitted cherries, orange zest, garlic, and warm spices. Lock lid, button UP (Sealing), select Meat Med (35 min).",
+            "timerMin": 35,
+            "frozenText": "FROM FROZEN SHANKS: Place frozen shanks in the cherry-citrus liquid, lock lid, and set Meat High for 45 minutes."
+          },
+          {
+            "phase": "15m NPR",
+            "text": "Allow a 15-minute Natural Release, open safely, reduce sauce 3 min on Sauté if desired, and serve over Lebanese Vermicelli Rice.",
+            "timerMin": 15
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "shanks",
+        "name": "Lamb shanks",
+        "qty": 4,
+        "unit": "shanks",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "broth",
+        "name": "Beef or lamb broth (thin liquid base)",
+        "qty": 1.5,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 1.5,
+        "swaps": []
+      },
+      {
+        "id": "citrus",
+        "name": "Fresh orange & lemon juice + zest",
+        "qty": 0.75,
+        "unit": "cup",
+        "isLiquid": true,
+        "liquidCups": 0.75,
+        "swaps": []
+      },
+      {
+        "id": "cherries",
+        "name": "Tart or dark cherries (pitted)",
+        "qty": 1.5,
+        "unit": "cups",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "cherries",
+            "label": "Fresh or frozen pitted cherries",
+            "name": "Pitted cherries",
+            "mult": 1
+          },
+          {
+            "id": "dried-cherries",
+            "label": "Dried tart cherries",
+            "name": "Dried tart cherries",
+            "mult": 0.5
+          }
+        ]
+      },
+      {
+        "id": "garlic",
+        "name": "Garlic cloves & warm spice blend",
+        "qty": 4,
+        "unit": "cloves",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "oil",
+        "name": "Olive oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      }
+    ]
+  },
+  {
+    "id": "nutricook-egg-masala",
+    "title": "Nutricook Spiced Egg Masala",
+    "category": "eggs-express",
+    "categoryLabel": "Eggs & Quick Meals",
+    "source": "NUTRICOOK Source Excerpt · Smart Pot User Guide",
+    "summary": "Temper mustard seeds & curry leaves in coconut oil, simmer spiced onion-tomato masala, and fold in pressure-cooked quartered eggs.",
+    "baseServings": 3,
+    "fillRule": "2/3 Max (or Steam Rack)",
+    "variations": [
+      {
+        "id": "smartpot-egg-saute",
+        "label": "Smart Pot Egg Rack + Masala",
+        "program": "Pressure Cook / Sauté",
+        "mode": "Low/High + Sauté Med",
+        "valve": "UP for Eggs -> No Lid Sauté",
+        "cookMinutes": 5,
+        "releaseMethod": "Quick Release (Eggs)",
+        "releaseDetail": "Quick release eggs into an ice bath for easy peeling before folding into Sauté masala.",
+        "frozenAdjustMin": 0,
+        "frozenSummary": "Fresh Eggs Only: Do not pressure-cook frozen shell eggs.",
+        "phases": [
+          {
+            "id": "eggs",
+            "label": "Steam Eggs",
+            "type": "peak",
+            "timerMin": 5
+          },
+          {
+            "id": "temper",
+            "label": "Temper",
+            "type": "prep",
+            "timerMin": 3
+          },
+          {
+            "id": "masala",
+            "label": "Simmer",
+            "type": "prep",
+            "timerMin": 6
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Steam Eggs",
+            "text": "Place 1.5 cups water in inner pot (2 cups for 8L) and place eggs on steam rack. Lock lid, button UP, Pressure Cook High 5 min (Egg Normal/More) -> Quick Release -> ice bath, peel & quarter.",
+            "timerMin": 5
+          },
+          {
+            "phase": "Temper",
+            "text": "Discard water and dry pot. Select Sauté (no lid), heat coconut oil, splatter mustard seeds, add curry leaves and finely chopped onions until golden brown.",
+            "timerMin": 3
+          },
+          {
+            "phase": "Simmer",
+            "text": "Sauté ginger-garlic paste till raw aroma fades. Add chopped tomatoes, cover briefly (unsealed) or stir 5 min until soft. Stir in coriander, chilli, turmeric, pepper, salt & 3 tbsp water; fold in quartered eggs.",
+            "timerMin": 6
+          }
+        ]
+      },
+      {
+        "id": "saute-only-express",
+        "label": "10-Min Sauté (Pre-Boiled Eggs)",
+        "program": "Sauté",
+        "mode": "Med Temp (No Lid)",
+        "valve": "No Lid",
+        "cookMinutes": 10,
+        "releaseMethod": "None (Open Pot)",
+        "releaseDetail": "Open-lid Sauté cycle — never lock the lid while sautéing.",
+        "frozenAdjustMin": 0,
+        "frozenSummary": "Uses refrigerated pre-boiled eggs.",
+        "phases": [
+          {
+            "id": "temper",
+            "label": "Temper",
+            "type": "prep",
+            "timerMin": 3
+          },
+          {
+            "id": "simmer",
+            "label": "Masala",
+            "type": "peak",
+            "timerMin": 7
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Temper",
+            "text": "Set Sauté Med (no lid). Heat coconut oil, splatter mustard seeds with curry leaves, and sauté chopped onions until golden.",
+            "timerMin": 3
+          },
+          {
+            "phase": "Masala",
+            "text": "Cook ginger-garlic paste, chopped tomatoes (5 min), spices, and 3 tbsp water into a thick masala. Fold in quartered pre-boiled eggs and serve hot.",
+            "timerMin": 7
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "eggs",
+        "name": "Whole eggs",
+        "qty": 3,
+        "unit": "eggs",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "coconut-oil",
+        "name": "Coconut oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "coconut-oil",
+            "label": "Coconut oil (default)",
+            "name": "Coconut oil",
+            "mult": 1
+          },
+          {
+            "id": "ghee",
+            "label": "Ghee or neutral oil",
+            "name": "Ghee or vegetable oil",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "onions",
+        "name": "Finely chopped onions",
+        "qty": 2,
+        "unit": "medium",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "tomatoes",
+        "name": "Finely chopped tomatoes",
+        "qty": 2,
+        "unit": "medium",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "mustard",
+        "name": "Mustard seeds + curry leaves",
+        "qty": 0.5,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "ginger-garlic",
+        "name": "Ginger-garlic paste",
+        "qty": 0.5,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "spices",
+        "name": "Coriander (2 tbsp), chilli (1 tbsp), turmeric (¼ tsp), pepper",
+        "qty": 3.5,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "water",
+        "name": "Water (for egg steaming / masala)",
+        "qty": 2,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 2,
+        "swaps": []
+      }
+    ]
+  },
+  {
+    "id": "initial-water-test",
+    "title": "Smart Pot 2 Initial Water Test Run",
+    "category": "setup",
+    "categoryLabel": "Setup & Calibration",
+    "source": "Nutricook Smart Pot 2 User Guide",
+    "summary": "Official 15-minute calibration run for first-time Smart Pot 2 users to verify seal integrity, float valve rise, and Quick Release venting.",
+    "baseServings": 1,
+    "fillRule": "Water Test (3 cups / 750 ml)",
+    "variations": [
+      {
+        "id": "official-test",
+        "label": "Standard 5-Min Test Run",
+        "program": "Pressure Cook",
+        "mode": "High (default)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 5,
+        "releaseMethod": "Quick Release",
+        "releaseDetail": "Press release button DOWN (audible click to Venting) until float valve drops down into lid.",
+        "frozenAdjustMin": 0,
+        "frozenSummary": "Calibration uses room-temperature water only.",
+        "phases": [
+          {
+            "id": "prep",
+            "label": "Inspect",
+            "type": "prep",
+            "timerMin": 2
+          },
+          {
+            "id": "preheat",
+            "label": "Pressurize",
+            "type": "prep",
+            "timerMin": 6
+          },
+          {
+            "id": "cook",
+            "label": "5m Test",
+            "type": "peak",
+            "timerMin": 5
+          },
+          {
+            "id": "vent",
+            "label": "Quick Release",
+            "type": "peak",
+            "timerMin": 2
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Inspect",
+            "text": "Pour 3 cups (750 ml) water into inner pot. Wipe exterior bottom completely dry before placing inside cooker base.",
+            "timerMin": 2
+          },
+          {
+            "phase": "Pressurize",
+            "text": "Place lid on base rim and lock clockwise. Confirm pressure release button is UP (Sealing position).",
+            "timerMin": 1
+          },
+          {
+            "phase": "5m Test",
+            "text": "Select [Pressure Cook], adjust time to 00:05 using [-] button, optionally toggle [KEEP WARM] off, and press [START].",
+            "timerMin": 5
+          },
+          {
+            "phase": "Quick Release",
+            "text": "When countdown finishes, press release button DOWN to [Venting] (audible click). Wait until float valve drops down completely before opening lid.",
+            "timerMin": 2
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "test-water",
+        "name": "Clean tap water (3 cups = 750 ml)",
+        "qty": 3,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 3,
+        "swaps": []
+      }
+    ]
+  },
+  {
+    "id": "nutricook-pakora",
+    "title": "Nutricook Crisp Rava & Onion Pakora",
+    "category": "eggs-express",
+    "categoryLabel": "Eggs & Quick Meals",
+    "source": "NUTRICOOK Source Excerpt · Sauté Open-Pot",
+    "summary": "Spiced semolina (rava) and curd batter with green chillies, curry leaves, and onions fried crisp in open-pot Sauté mode (never under pressure!).",
+    "baseServings": 4,
+    "fillRule": "OPEN LID ONLY (Never fry under pressure)",
+    "variations": [
+      {
+        "id": "open-saute-fry",
+        "label": "Open-Lid Sauté Fry (No Lid)",
+        "program": "Sauté",
+        "mode": "Low / Med Temp (No Lid)",
+        "valve": "NO LID (Safety Rule)",
+        "cookMinutes": 8,
+        "releaseMethod": "Open Pot (Zero Pressure)",
+        "releaseDetail": "CRITICAL SAFETY RULE: Never place or lock the pressure lid when frying with oil.",
+        "frozenAdjustMin": 0,
+        "frozenSummary": "Fresh batter; rest 10 min before frying.",
+        "phases": [
+          {
+            "id": "rest",
+            "label": "Batter Rest",
+            "type": "prep",
+            "timerMin": 10
+          },
+          {
+            "id": "fry",
+            "label": "Open Sauté",
+            "type": "peak",
+            "timerMin": 8
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Batter Rest",
+            "text": "Mix rava/sooji with curd, ginger-garlic paste, jeera powder, chilli powder, salt, pinch of baking soda, and a little water; rest 10 minutes.",
+            "timerMin": 10
+          },
+          {
+            "phase": "Batter Rest",
+            "text": "Fold in curry leaves, fresh coriander leaves, finely chopped green chillies, and chopped onions.",
+            "timerMin": 1
+          },
+          {
+            "phase": "Open Sauté",
+            "text": "Set Sauté Low/Med with NO LID (never deep-fry under pressure!). Heat oil in inner pot, drop spoonfuls of batter, and fry 8 min until golden crisp.",
+            "timerMin": 8
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "rava",
+        "name": "Rava or Sooji (semolina)",
+        "qty": 200,
+        "unit": "g",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "curd",
+        "name": "Curd / plain yogurt",
+        "qty": 4,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "onion",
+        "name": "Finely chopped onion",
+        "qty": 1,
+        "unit": "medium",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "chillies",
+        "name": "Finely chopped green chillies",
+        "qty": 2,
+        "unit": "chillies",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "spices",
+        "name": "Ginger-garlic paste (1 tsp), jeera (¼ tsp), chilli (¼ tsp), baking soda (pinch)",
+        "qty": 1.5,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "herbs",
+        "name": "Curry leaves & coriander leaves",
+        "qty": 2,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "oil",
+        "name": "Cooking oil for open-pot frying (no lid)",
+        "qty": 1.5,
+        "unit": "cups",
+        "isLiquid": false,
+        "isOilSafetyExempt": true,
+        "swaps": []
+      }
+    ]
+  },
+  {
+    "id": "egyptian-koshari",
+    "title": "Egyptian Koshari",
+    "category": "pasta-grains",
+    "categoryLabel": "Pasta & Grains",
+    "source": "Happily Hafsa · Egyptian Pantry Research Report",
+    "summary": "Egypt's beloved comfort dish—brown lentils, rice, elbow macaroni, and tangy garlic-vinegar tomato sauce—layer-cooked in one pot.",
+    "baseServings": 6,
+    "fillRule": "1/2 Max (Lentils, rice & macaroni expand)",
+    "variations": [
+      {
+        "id": "one-pot-layered",
+        "label": "One-Pot Layered Koshari",
+        "program": "Pressure Cook",
+        "mode": "High (70-80 kPa)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 4,
+        "releaseMethod": "5m NPR + Venting",
+        "releaseDetail": "Allow a 5-minute Natural Pressure Release, then press Venting to clear remaining steam.",
+        "frozenAdjustMin": 0,
+        "frozenSummary": "Pantry dry goods require no thawing; cooked Koshari base freezes cleanly without crispy onions.",
+        "phases": [
+          {
+            "id": "onions",
+            "label": "Crisp Onions",
+            "type": "prep",
+            "timerMin": 10
+          },
+          {
+            "id": "layer",
+            "label": "Deglaze/Layer",
+            "type": "prep",
+            "timerMin": 2
+          },
+          {
+            "id": "cook",
+            "label": "Pressure",
+            "type": "peak",
+            "timerMin": 4
+          },
+          {
+            "id": "release",
+            "label": "5m NPR",
+            "type": "peak",
+            "timerMin": 5
+          },
+          {
+            "id": "sauce",
+            "label": "Tomato Sauce",
+            "type": "prep",
+            "timerMin": 3
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Crisp Onions",
+            "text": "Press SAUTE on High (no lid). Add 2 tbsp oil and thinly sliced onions. Fry, stirring frequently for 8–10 minutes until deep golden brown and crisp. Lift out onto kitchen paper and press CANCEL.",
+            "timerMin": 10
+          },
+          {
+            "phase": "Deglaze/Layer",
+            "text": "Pour in 100 ml of the water and scrape the inner pot base clean so nothing can scorch. Add rinsed lentils, rice, 1 tsp cumin, 1 tsp salt, and remaining water (850 ml thin liquid total). Scatter dry elbow macaroni evenly on top—do not stir the pasta down to the bottom.",
+            "timerMin": 2
+          },
+          {
+            "phase": "Pressure",
+            "text": "Lock the Smart Lid and ensure the pressure release button is UP (Sealing). Select PRESSURE COOK on High, adjust time to 00:04, and press START.",
+            "timerMin": 4
+          },
+          {
+            "phase": "5m NPR",
+            "text": "When the timer beeps, allow a 5-minute Natural Pressure Release, then press the release button to Venting to clear remaining steam. Open the lid and fluff gently with a silicone paddle.",
+            "timerMin": 5
+          },
+          {
+            "phase": "Tomato Sauce",
+            "text": "Transfer the cooked rice-lentil-pasta blend to a warm platter. Press SAUTE with remaining 1 tbsp oil, garlic, ½ tsp cumin, cayenne, crushed tomatoes, vinegar, and ½ tsp salt. Simmer 3 minutes until glossy. Spoon over the platter with chickpeas and crispy onions.",
+            "timerMin": 3
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "lentils",
+        "name": "Brown or green lentils (rinsed well)",
+        "qty": 1,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "lentils",
+            "label": "Brown or green lentils (default)",
+            "name": "Brown or green lentils (rinsed well)",
+            "mult": 1
+          },
+          {
+            "id": "puy",
+            "label": "Puy lentils",
+            "name": "Puy lentils (rinsed well)",
+            "mult": 1
+          },
+          {
+            "id": "split-brown",
+            "label": "Split brown lentils",
+            "name": "Split brown lentils (rinsed well)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "rice",
+        "name": "Egyptian short-grain or Basmati rice (rinsed)",
+        "qty": 1.5,
+        "unit": "cups",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "rice",
+            "label": "Egyptian short-grain or Basmati (default)",
+            "name": "Egyptian short-grain or Basmati rice (rinsed)",
+            "mult": 1
+          },
+          {
+            "id": "medium-grain",
+            "label": "Medium-grain rice",
+            "name": "Medium-grain rice (rinsed)",
+            "mult": 1
+          },
+          {
+            "id": "long-grain",
+            "label": "Long-grain white rice",
+            "name": "Long-grain white rice (rinsed)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "macaroni",
+        "name": "Dry elbow macaroni (uncooked)",
+        "qty": 1.5,
+        "unit": "cups",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "macaroni",
+            "label": "Dry elbow macaroni (default)",
+            "name": "Dry elbow macaroni (uncooked)",
+            "mult": 1
+          },
+          {
+            "id": "ditalini",
+            "label": "Small ditalini pasta",
+            "name": "Small ditalini pasta (uncooked)",
+            "mult": 1
+          },
+          {
+            "id": "vermicelli",
+            "label": "Broken vermicelli (sha'reya)",
+            "name": "Broken vermicelli (sha'reya)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "water",
+        "name": "Water or vegetable stock (850 ml thin liquid)",
+        "qty": 3.5,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 3.5,
+        "swaps": [
+          {
+            "id": "water",
+            "label": "Water or vegetable stock (default)",
+            "name": "Water or vegetable stock (850 ml thin liquid)",
+            "mult": 1
+          },
+          {
+            "id": "veg-broth",
+            "label": "Low-sodium vegetable broth",
+            "name": "Low-sodium vegetable broth (850 ml thin liquid)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "onions",
+        "name": "Yellow onions (thinly sliced for crispy topping)",
+        "qty": 2,
+        "unit": "large",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "onions",
+            "label": "Yellow onions (default)",
+            "name": "Yellow onions (thinly sliced)",
+            "mult": 1
+          },
+          {
+            "id": "red-onions",
+            "label": "Red onions",
+            "name": "Red onions (thinly sliced)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "oil",
+        "name": "Sunflower or olive oil",
+        "qty": 3,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "oil",
+            "label": "Sunflower or olive oil (default)",
+            "name": "Sunflower or olive oil",
+            "mult": 1
+          },
+          {
+            "id": "corn-oil",
+            "label": "Corn oil",
+            "name": "Corn oil",
+            "mult": 1
+          },
+          {
+            "id": "ghee",
+            "label": "Ghee",
+            "name": "Ghee",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "tomatoes",
+        "name": "Tinned crushed tomatoes or passata",
+        "qty": 400,
+        "unit": "g",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "tomatoes",
+            "label": "Crushed tomatoes or passata (default)",
+            "name": "Tinned crushed tomatoes or passata",
+            "mult": 1
+          },
+          {
+            "id": "puree",
+            "label": "2 tbsp tomato purée + 350 ml water",
+            "name": "Tomato purée thinned with water",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "garlic",
+        "name": "Garlic cloves (finely minced)",
+        "qty": 4,
+        "unit": "cloves",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "vinegar",
+        "name": "White vinegar (Egyptian daqqa tang)",
+        "qty": 2,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "cumin",
+        "name": "Ground cumin (divided) + ¼ tsp cayenne",
+        "qty": 1.5,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "salt",
+        "name": "Salt",
+        "qty": 1.5,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "chickpeas",
+        "name": "Cooked chickpeas (400 g tin, drained)",
+        "qty": 1,
+        "unit": "tin",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "chickpeas",
+            "label": "Cooked chickpeas (default)",
+            "name": "Cooked chickpeas (400 g tin, drained)",
+            "mult": 1
+          },
+          {
+            "id": "omit-chickpeas",
+            "label": "Omit for classic 3-carb version",
+            "name": "Chickpeas (omitted)",
+            "mult": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shorbat-adas",
+    "title": "Shorbat Adas (Red Lentil Soup)",
+    "category": "meats-stews",
+    "categoryLabel": "Meats & Stews",
+    "source": "Vidhya's Home Cooking · Egyptian Staples Report",
+    "summary": "Bright golden Middle Eastern and Egyptian red lentil soup infused with toasted cumin, turmeric, garlic, and fresh lemon juice.",
+    "baseServings": 4,
+    "fillRule": "1/2 Max (Red lentils foam when boiling)",
+    "variations": [
+      {
+        "id": "classic-soup",
+        "label": "Classic Egyptian Soup Mode",
+        "program": "Soup",
+        "mode": "High (70-80 kPa)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 10,
+        "releaseMethod": "10m Natural Release",
+        "releaseDetail": "Allow a 10-minute Natural Pressure Release so hot lentil froth does not spatter from the vent.",
+        "frozenAdjustMin": 0,
+        "frozenSummary": "Pantry lentils require no thawing; finished soup freezes well for up to 3 months.",
+        "phases": [
+          {
+            "id": "saute",
+            "label": "Saute Base",
+            "type": "prep",
+            "timerMin": 3
+          },
+          {
+            "id": "cook",
+            "label": "Soup 10m",
+            "type": "peak",
+            "timerMin": 10
+          },
+          {
+            "id": "release",
+            "label": "10m NPR",
+            "type": "peak",
+            "timerMin": 10
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Saute Base",
+            "text": "Select SAUTE on Medium (no lid). Warm olive oil or ghee, then add chopped onion, garlic, and diced carrot. Sauté for 3 minutes until fragrant and softened. Press CANCEL.",
+            "timerMin": 3
+          },
+          {
+            "phase": "Soup 10m",
+            "text": "Add rinsed red lentils, turmeric, cumin, black pepper, salt, and 4 cups (950 ml) water or stock. Stir well and scrape the bottom to ensure zero stuck bits.",
+            "timerMin": 1
+          },
+          {
+            "phase": "Soup 10m",
+            "text": "Lock the lid and set release button UP (Sealing). Press SOUP (High Pressure default), set time to 00:10, and press START.",
+            "timerMin": 10
+          },
+          {
+            "phase": "10m NPR",
+            "text": "Allow a 10-minute Natural Pressure Release so hot lentil froth does not spatter. Press Venting if steam remains, open lid, and blitz smooth with a stick blender. Stir in fresh lemon juice and garnish with herbs and toasted croutons.",
+            "timerMin": 10
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "red-lentils",
+        "name": "Red split lentils (adas asfar, rinsed)",
+        "qty": 1,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "red-lentils",
+            "label": "Red split lentils (default)",
+            "name": "Red split lentils (adas asfar, rinsed)",
+            "mult": 1
+          },
+          {
+            "id": "yellow-moong",
+            "label": "Yellow split moong lentils",
+            "name": "Yellow split moong lentils (rinsed)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "liquid",
+        "name": "Water or vegetable stock (950 ml thin liquid)",
+        "qty": 4,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 4,
+        "swaps": [
+          {
+            "id": "liquid",
+            "label": "Water or vegetable stock (default)",
+            "name": "Water or vegetable stock (950 ml thin liquid)",
+            "mult": 1
+          },
+          {
+            "id": "chicken-stock",
+            "label": "Chicken stock",
+            "name": "Chicken stock (950 ml thin liquid)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "onion",
+        "name": "Onion (roughly chopped) + 3 crushed garlic cloves",
+        "qty": 1,
+        "unit": "large",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "carrot",
+        "name": "Carrot (diced)",
+        "qty": 1,
+        "unit": "medium",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "carrot",
+            "label": "Carrot (default)",
+            "name": "Carrot (diced)",
+            "mult": 1
+          },
+          {
+            "id": "potato",
+            "label": "1 medium potato, diced",
+            "name": "Potato (diced)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "oil",
+        "name": "Olive oil or ghee",
+        "qty": 1.5,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "oil",
+            "label": "Olive oil or ghee (default)",
+            "name": "Olive oil or ghee",
+            "mult": 1
+          },
+          {
+            "id": "butter",
+            "label": "Unsalted butter",
+            "name": "Unsalted butter",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "spices",
+        "name": "Ground cumin (1 tsp), turmeric (½ tsp), pepper & salt",
+        "qty": 1.5,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "lemon",
+        "name": "Fresh lemon juice (stirred in at serving)",
+        "qty": 2,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "herbs",
+        "name": "Fresh coriander or parsley + toasted pita croutons",
+        "qty": 0.25,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "herbs",
+            "label": "Fresh coriander or parsley (default)",
+            "name": "Fresh coriander or parsley",
+            "mult": 1
+          },
+          {
+            "id": "dried-mint",
+            "label": "Dried mint",
+            "name": "Dried mint",
+            "mult": 0.5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "egyptian-foul-mudammes",
+    "title": "Egyptian Foul Mudammes (Stewed Fava Beans)",
+    "category": "meats-stews",
+    "categoryLabel": "Meats & Stews",
+    "source": "Umami Recipes · Egyptian Staples Report",
+    "summary": "No overnight soak needed—two-stage Smart Pot 2 pressure cooking transforms dried fava beans into creamy Egyptian breakfast foul.",
+    "baseServings": 6,
+    "fillRule": "1/2 Max (Dried beans expand & foam)",
+    "variations": [
+      {
+        "id": "no-soak-two-stage",
+        "label": "Two-Stage Quick-Soak & Stew",
+        "program": "Bean",
+        "mode": "High (70-80 kPa)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 35,
+        "releaseMethod": "15m Natural Release",
+        "releaseDetail": "Allow a full 15-minute Natural Pressure Release—beans foam if vented early.",
+        "frozenAdjustMin": 0,
+        "frozenSummary": "Dried fava beans require no thawing; cooked foul freezes cleanly in portioned bags.",
+        "phases": [
+          {
+            "id": "soak",
+            "label": "Quick Soak",
+            "type": "prep",
+            "timerMin": 5
+          },
+          {
+            "id": "cook",
+            "label": "Bean 35m",
+            "type": "peak",
+            "timerMin": 35
+          },
+          {
+            "id": "release",
+            "label": "15m NPR",
+            "type": "peak",
+            "timerMin": 15
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Quick Soak",
+            "text": "Add rinsed dried fava beans and 4 cups water to the inner pot (stay under 1/2-full mark). Lock lid, button UP (Sealing), select BEAN (High) for 00:05. Rest 10 minutes, press Venting, then drain and rinse beans.",
+            "timerMin": 5
+          },
+          {
+            "phase": "Bean 35m",
+            "text": "Return beans to clean pot with 4.5 cups (1100 ml) fresh water, smashed garlic, quartered tomato, cumin, and optional ¼ tsp baking soda. Do NOT add salt yet so skins stay tender. Lock lid, button UP (Sealing), select BEAN High for 00:35.",
+            "timerMin": 35
+          },
+          {
+            "phase": "15m NPR",
+            "text": "Allow a full 15-minute Natural Pressure Release—beans foam if vented early. Press Venting carefully, open lid, and test a bean: it should mash effortlessly between two fingers.",
+            "timerMin": 15
+          },
+          {
+            "phase": "15m NPR",
+            "text": "Season with salt now, gently mash half the beans in their cooking liquor, and serve warm drizzled with olive oil, lemon juice, extra cumin, tahini, diced tomato, onion, and parsley.",
+            "timerMin": 0
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "fava",
+        "name": "Dried fava beans (foul, picked over & rinsed)",
+        "qty": 2,
+        "unit": "cups",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "fava",
+            "label": "Dried fava beans (default)",
+            "name": "Dried fava beans (foul, rinsed)",
+            "mult": 1
+          },
+          {
+            "id": "split-fava",
+            "label": "Dried split fava + 2 tbsp red lentils",
+            "name": "Dried split fava + 2 tbsp red lentils",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "water",
+        "name": "Fresh water for main cook (1100 ml; plus 4 cups for soak)",
+        "qty": 4.5,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 4.5,
+        "swaps": []
+      },
+      {
+        "id": "garlic",
+        "name": "Garlic cloves (lightly smashed)",
+        "qty": 4,
+        "unit": "cloves",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "tomato",
+        "name": "Small tomato (quartered)",
+        "qty": 1,
+        "unit": "small",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "tomato",
+            "label": "Quartered tomato (default)",
+            "name": "Small tomato (quartered)",
+            "mult": 1
+          },
+          {
+            "id": "red-lentils-add",
+            "label": "2 tbsp red lentils for thicker broth",
+            "name": "Red lentils (for thicker broth)",
+            "mult": 2,
+            "unitOverride": "tbsp"
+          }
+        ]
+      },
+      {
+        "id": "cumin-soda",
+        "name": "Ground cumin (½ tsp) + optional ¼ tsp baking soda",
+        "qty": 0.5,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "salt",
+        "name": "Salt (added AFTER cooking)",
+        "qty": 1.5,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "dressing",
+        "name": "Extra-virgin olive oil & tahini (for serving)",
+        "qty": 3,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "dressing",
+            "label": "Olive oil & tahini (default)",
+            "name": "Extra-virgin olive oil & tahini",
+            "mult": 1
+          },
+          {
+            "id": "zeit-har",
+            "label": "Linseed oil (zeit har)",
+            "name": "Linseed oil (zeit har)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "lemon",
+        "name": "Fresh lemon juice + diced tomato, onion & parsley",
+        "qty": 2,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      }
+    ]
+  },
+  {
+    "id": "vegan-lebanese-pea-stew",
+    "title": "Vegan Lebanese Green Pea Stew with Vermicelli Rice",
+    "category": "meats-stews",
+    "categoryLabel": "Meats & Stews",
+    "source": "The National Smart Pot Review",
+    "summary": "A classic Lebanese vegan bazella stew—sweet green peas, carrots, tomato purée, and aromatic seven-spice—paired with Smart Pot vermicelli rice.",
+    "baseServings": 4,
+    "fillRule": "2/3 Max (Stew) · 1/2 Max (Rice)",
+    "variations": [
+      {
+        "id": "bazella-and-rice",
+        "label": "Bazella Stew + Vermicelli Rice",
+        "program": "Pressure Cook / Rice",
+        "mode": "High (8m Stew) + Rice (7m)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 8,
+        "releaseMethod": "Controlled Quick Release",
+        "releaseDetail": "Press Venting in short bursts after the 8-minute stew cycle, then cook the vermicelli rice.",
+        "frozenAdjustMin": 0,
+        "frozenSummary": "Works identically with fresh or frozen green peas—no cook-time change needed.",
+        "phases": [
+          {
+            "id": "saute",
+            "label": "Saute Base",
+            "type": "prep",
+            "timerMin": 4
+          },
+          {
+            "id": "cook",
+            "label": "Stew 8m",
+            "type": "peak",
+            "timerMin": 8
+          },
+          {
+            "id": "rice",
+            "label": "Rice 7m",
+            "type": "peak",
+            "timerMin": 7
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Saute Base",
+            "text": "Press SAUTE on Medium-High with 2 tbsp olive oil (no lid). Add garlic for 1 minute, coriander for 1 minute, then diced carrots, seven-spice, and salt for 2 minutes.",
+            "timerMin": 4
+          },
+          {
+            "phase": "Stew 8m",
+            "text": "Stir in green peas, tomato purée, and 2 cups (500 ml) warm water, scraping the base clean. Press CANCEL, lock lid, button UP (Sealing), select PRESSURE COOK High for 00:08, and press START.",
+            "timerMin": 8
+          },
+          {
+            "phase": "Stew 8m",
+            "text": "Press Venting in short bursts to release steam, transfer stew to a covered serving tureen, and wipe out the inner pot.",
+            "timerMin": 1
+          },
+          {
+            "phase": "Rice 7m",
+            "text": "Select SAUTE with 1 tbsp oil and toast ⅓ cup broken vermicelli for 3 minutes until golden. Press CANCEL, add 1 cup soaked rinsed rice, 450 ml warm water, and ½ tsp salt. Lock lid, button UP, and run RICE (or PRESSURE COOK High) for 00:07. Release, fluff, and spoon stew over the rice.",
+            "timerMin": 7
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "peas",
+        "name": "Green peas (fresh or frozen)",
+        "qty": 400,
+        "unit": "g",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "carrot",
+        "name": "Carrot (finely diced)",
+        "qty": 1,
+        "unit": "large",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "tomato-puree",
+        "name": "Tomato purée (paste)",
+        "qty": 2,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "water",
+        "name": "Warm water (500 ml thin liquid for stew)",
+        "qty": 2,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 2,
+        "swaps": [
+          {
+            "id": "water",
+            "label": "Warm water (default)",
+            "name": "Warm water (500 ml thin liquid)",
+            "mult": 1
+          },
+          {
+            "id": "veg-broth",
+            "label": "Vegetable broth",
+            "name": "Vegetable broth (500 ml thin liquid)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "garlic",
+        "name": "Garlic cloves (finely chopped)",
+        "qty": 4,
+        "unit": "cloves",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "coriander",
+        "name": "Fresh coriander (chopped)",
+        "qty": 0.33,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "coriander",
+            "label": "Fresh coriander (default)",
+            "name": "Fresh coriander (chopped)",
+            "mult": 1
+          },
+          {
+            "id": "parsley",
+            "label": "Flat-leaf parsley",
+            "name": "Flat-leaf parsley (chopped)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "baharat",
+        "name": "Lebanese seven-spice (baharat)",
+        "qty": 2,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "baharat",
+            "label": "Lebanese seven-spice (default)",
+            "name": "Lebanese seven-spice (baharat)",
+            "mult": 1
+          },
+          {
+            "id": "diy-baharat",
+            "label": "1 tsp allspice + ½ tsp cinnamon + ½ tsp cumin",
+            "name": "Allspice, cinnamon & cumin blend",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "oil",
+        "name": "Olive oil + 1.5 tsp salt",
+        "qty": 2,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "rice-side",
+        "name": "White rice (1 cup) + ⅓ cup vermicelli (for side, +450 ml water)",
+        "qty": 1,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": []
+      }
+    ]
+  },
+  {
+    "id": "fragrant-chicken-pulao",
+    "title": "Fragrant Chicken Pulao",
+    "category": "pasta-grains",
+    "categoryLabel": "Pasta & Grains",
+    "source": "SpeakingAloud Chicken Pulao Recipe",
+    "summary": "Bengali-style caramelised onion (birista) chicken pulao infused with black & green cardamom, star anise, mustard oil, ghee, cashews, and raisins.",
+    "baseServings": 3,
+    "fillRule": "1/2 Max (Basmati rice expands)",
+    "variations": [
+      {
+        "id": "bengali-pulao",
+        "label": "Caramelised Birista Pulao",
+        "program": "Pressure Cook",
+        "mode": "High (70-80 kPa)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 8,
+        "releaseMethod": "10m Natural Release",
+        "releaseDetail": "Rest 10 minutes Natural Pressure Release so Basmati grains stay separate and fluffy.",
+        "frozenAdjustMin": 6,
+        "frozenSummary": "From Frozen Chicken: Frozen bone-in chicken pieces require 14 min High Pressure (or par-cook frozen chicken first) so meat cooks through cleanly.",
+        "phases": [
+          {
+            "id": "birista",
+            "label": "Fry Birista",
+            "type": "prep",
+            "timerMin": 8
+          },
+          {
+            "id": "sear",
+            "label": "Sear Chicken",
+            "type": "prep",
+            "timerMin": 4
+          },
+          {
+            "id": "cook",
+            "label": "Pressure",
+            "type": "peak",
+            "timerMin": 8
+          },
+          {
+            "id": "release",
+            "label": "10m NPR",
+            "type": "peak",
+            "timerMin": 10
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Fry Birista",
+            "text": "Press SAUTE High (no lid). Fry cashews and raisins in 1 tbsp ghee until golden; remove and reserve. Add mustard oil, 1 tbsp ghee, and finely sliced onions; fry 7–8 minutes until deep caramelised birista brown. Reserve a third for garnish.",
+            "timerMin": 8
+          },
+          {
+            "phase": "Sear Chicken",
+            "text": "Add whole spices (bay leaf, cardamoms, cinnamon, star anise, cloves, caraway), chopped garlic, and grated ginger for 1 minute. Add chicken pieces, garam masala, pepper, and salt; sear 3 minutes. Press CANCEL.",
+            "timerMin": 4,
+            "frozenText": "FROM FROZEN CHICKEN: Bloom whole spices, garlic, and ginger for 1 min, add frozen separated chicken pieces, garam masala, pepper, and salt, and toss 2 min before deglazing."
+          },
+          {
+            "phase": "Pressure",
+            "text": "Pour in 1.75 cups (450 ml) lukewarm water, scraping the base clean. Spread drained, 20-min soaked Basmati rice evenly over the chicken without stirring deeply.",
+            "timerMin": 1
+          },
+          {
+            "phase": "Pressure",
+            "text": "Lock lid, button UP (Sealing), and run PRESSURE COOK High for 8 minutes.",
+            "timerMin": 8,
+            "frozenText": "FROM FROZEN CHICKEN: Lock lid, button UP (Sealing), and run PRESSURE COOK High for 14 minutes."
+          },
+          {
+            "phase": "10m NPR",
+            "text": "Let rest for 10 minutes Natural Pressure Release, vent remaining steam, fold gently, and garnish with fried cashews, raisins, and birista onions.",
+            "timerMin": 10
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "basmati",
+        "name": "Basmati rice (washed, soaked 20 min & drained)",
+        "qty": 1.5,
+        "unit": "cups",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "basmati",
+            "label": "Basmati rice (default)",
+            "name": "Basmati rice (soaked 20 min & drained)",
+            "mult": 1
+          },
+          {
+            "id": "sella",
+            "label": "Aged sella basmati",
+            "name": "Aged sella basmati rice (soaked 20 min)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "chicken",
+        "name": "Bone-in chicken thighs or drumsticks (patted dry)",
+        "qty": 6,
+        "unit": "pieces",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "chicken",
+            "label": "Bone-in thighs/drumsticks (default)",
+            "name": "Bone-in chicken thighs or drumsticks",
+            "mult": 1
+          },
+          {
+            "id": "boneless",
+            "label": "Boneless chicken thighs",
+            "name": "Boneless chicken thighs",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "mustard-oil",
+        "name": "Mustard oil",
+        "qty": 2,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "mustard-oil",
+            "label": "Mustard oil (default)",
+            "name": "Mustard oil",
+            "mult": 1
+          },
+          {
+            "id": "ghee-sub",
+            "label": "Ghee",
+            "name": "Ghee",
+            "mult": 1
+          },
+          {
+            "id": "sunflower",
+            "label": "Sunflower oil",
+            "name": "Sunflower oil",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "ghee",
+        "name": "Ghee (clarified butter)",
+        "qty": 2,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "onions",
+        "name": "Onions (very finely sliced for birista)",
+        "qty": 2,
+        "unit": "large",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "aromatics",
+        "name": "Garlic cloves (chopped) + 2.5 cm grated ginger",
+        "qty": 6,
+        "unit": "cloves",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "water",
+        "name": "Lukewarm water (450 ml thin liquid)",
+        "qty": 1.75,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 1.75,
+        "swaps": []
+      },
+      {
+        "id": "whole-spices",
+        "name": "Whole spices (bay leaf, black & green cardamom, cinnamon, star anise, cloves, caraway)",
+        "qty": 1,
+        "unit": "set",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "masala",
+        "name": "Biryani or garam masala + ½ tsp black pepper & salt",
+        "qty": 1.5,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "nuts",
+        "name": "Cashews & raisins (fried golden in ghee)",
+        "qty": 0.25,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "nuts",
+            "label": "Cashews & raisins (default)",
+            "name": "Cashews & raisins",
+            "mult": 1
+          },
+          {
+            "id": "almonds",
+            "label": "Slivered almonds",
+            "name": "Slivered almonds",
+            "mult": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "porcini-wild-mushroom-risotto",
+    "title": "Porcini & Wild Mushroom Risotto",
+    "category": "pasta-grains",
+    "categoryLabel": "Pasta & Grains",
+    "source": "Smart Pot 2 Pressure Risotto Protocol",
+    "summary": "Zero constant stirring—velvety Arborio risotto infused with earthy porcini soaking liquor, browned wild mushrooms, thyme, and Parmesan.",
+    "baseServings": 4,
+    "fillRule": "1/2 Max (Arborio rice & starch foam)",
+    "variations": [
+      {
+        "id": "pressure-risotto",
+        "label": "6-Min No-Stir Risotto",
+        "program": "Pressure Cook",
+        "mode": "High (70-80 kPa)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 6,
+        "releaseMethod": "Controlled Quick Release",
+        "releaseDetail": "Tap Venting in short controlled bursts immediately so Arborio rice stays al dente.",
+        "frozenAdjustMin": 0,
+        "frozenSummary": "Uses fresh/dried mushrooms and dry Arborio rice; do not rinse Arborio rice (needs surface starch).",
+        "phases": [
+          {
+            "id": "mushrooms",
+            "label": "Brown Fungi",
+            "type": "prep",
+            "timerMin": 6
+          },
+          {
+            "id": "wine",
+            "label": "Boil Wine",
+            "type": "prep",
+            "timerMin": 3
+          },
+          {
+            "id": "cook",
+            "label": "Pressure 6m",
+            "type": "peak",
+            "timerMin": 6
+          },
+          {
+            "id": "release",
+            "label": "Pulse QR",
+            "type": "peak",
+            "timerMin": 2
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Brown Fungi",
+            "text": "Steep dried porcini in 250 ml boiling water for 10 minutes; lift out, chop finely, and reserve the strained liquor. On SAUTE High (no lid), melt 1 tbsp butter with olive oil and brown sliced wild mushrooms for 5–6 minutes until golden.",
+            "timerMin": 6
+          },
+          {
+            "phase": "Boil Wine",
+            "text": "Add shallots, garlic, thyme, chopped porcini, and Arborio rice; stir 1 minute until rice edges turn translucent. Pour in white wine, scraping the pot bottom clean, and boil uncovered 2 minutes to evaporate alcohol vapour (safety rule). Press CANCEL.",
+            "timerMin": 3
+          },
+          {
+            "phase": "Pressure 6m",
+            "text": "Stir in the 250 ml strained porcini liquor, 600 ml warm stock (850 ml thin liquid total), and salt. Lock lid, button UP (Sealing), and run PRESSURE COOK High for 00:06.",
+            "timerMin": 6
+          },
+          {
+            "phase": "Pulse QR",
+            "text": "Tap Venting in short controlled bursts to release pressure immediately so rice stays al dente. Open lid and beat vigorously with remaining 1 tbsp cold butter, Parmesan, and black pepper for 60 seconds until glossy.",
+            "timerMin": 2
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "arborio",
+        "name": "Arborio or Carnaroli risotto rice (do NOT rinse)",
+        "qty": 1.5,
+        "unit": "cups",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "porcini",
+        "name": "Dried porcini mushrooms (steeped in 250 ml boiling water, strained)",
+        "qty": 20,
+        "unit": "g",
+        "isLiquid": true,
+        "liquidCups": 1,
+        "swaps": [
+          {
+            "id": "porcini",
+            "label": "Dried porcini mushrooms (default)",
+            "name": "Dried porcini mushrooms (steeped in 250 ml water)",
+            "mult": 1
+          },
+          {
+            "id": "shiitake",
+            "label": "Dried shiitake mushrooms",
+            "name": "Dried shiitake mushrooms (steeped in 250 ml water)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "mushrooms",
+        "name": "Chestnut or wild mushrooms (sliced)",
+        "qty": 300,
+        "unit": "g",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "mushrooms",
+            "label": "Chestnut or wild mushrooms (default)",
+            "name": "Chestnut or wild mushrooms (sliced)",
+            "mult": 1
+          },
+          {
+            "id": "button",
+            "label": "Button mushrooms",
+            "name": "Button mushrooms (sliced)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "stock",
+        "name": "Warm vegetable or chicken stock (600 ml + 250 ml porcini liquor)",
+        "qty": 2.5,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 2.5,
+        "swaps": [
+          {
+            "id": "stock",
+            "label": "Vegetable or chicken stock (default)",
+            "name": "Warm vegetable or chicken stock",
+            "mult": 1
+          },
+          {
+            "id": "mush-stock",
+            "label": "Mushroom stock",
+            "name": "Warm mushroom stock",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "wine",
+        "name": "Dry white wine (boiled 2 min before sealing)",
+        "qty": 0.5,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "wine",
+            "label": "Dry white wine (default)",
+            "name": "Dry white wine",
+            "mult": 1
+          },
+          {
+            "id": "no-wine",
+            "label": "125 ml extra stock + 1 tbsp lemon juice",
+            "name": "Extra stock + 1 tbsp lemon juice",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "shallots",
+        "name": "Shallots (diced) + 2 cloves garlic & 1 tsp fresh thyme",
+        "qty": 2,
+        "unit": "each",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "butter",
+        "name": "Butter (2 tbsp, divided) + 1 tbsp olive oil",
+        "qty": 2,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "butter",
+            "label": "Butter + olive oil (default)",
+            "name": "Butter + 1 tbsp olive oil",
+            "mult": 1
+          },
+          {
+            "id": "vegan-fat",
+            "label": "All olive oil + nutritional yeast (vegan)",
+            "name": "Olive oil + nutritional yeast",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "parm",
+        "name": "Finely grated Parmesan + 1 tsp salt & pepper",
+        "qty": 0.75,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "parm",
+            "label": "Grated Parmesan (default)",
+            "name": "Finely grated Parmesan",
+            "mult": 1
+          },
+          {
+            "id": "romy",
+            "label": "Aged Rumi cheese (Gibna Romy)",
+            "name": "Finely grated aged Rumi cheese",
+            "mult": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "madras-curry-chicken-fusilli",
+    "title": "Madras Curry Chicken & Whole-Wheat Fusilli",
+    "category": "pasta-grains",
+    "categoryLabel": "Pasta & Grains",
+    "source": "Smart Pot 2 Non-Stir Pasta Protocol",
+    "summary": "Hearty whole-wheat fusilli spirals coated in a spiced Madras curry chicken tomato sauce, finished with wilted spinach and cooling yoghurt.",
+    "baseServings": 4,
+    "fillRule": "1/2 Max (Pasta expands & foams)",
+    "variations": [
+      {
+        "id": "madras-fusilli",
+        "label": "One-Pot Madras Fusilli",
+        "program": "Pressure Cook",
+        "mode": "High (70-80 kPa)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 6,
+        "releaseMethod": "Controlled Quick Release",
+        "releaseDetail": "Perform Controlled Quick Release in short bursts, then wilt baby spinach and fold in yoghurt off-heat.",
+        "frozenAdjustMin": 4,
+        "frozenSummary": "From Frozen Chicken: Run 10 min total High Pressure with whole-wheat fusilli (whole-wheat spirals hold their bite well) or par-cook frozen chicken 4 min first.",
+        "phases": [
+          {
+            "id": "sear",
+            "label": "Sear & Spice",
+            "type": "prep",
+            "timerMin": 5
+          },
+          {
+            "id": "layer",
+            "label": "Deglaze/Layer",
+            "type": "prep",
+            "timerMin": 2
+          },
+          {
+            "id": "cook",
+            "label": "Pressure",
+            "type": "peak",
+            "timerMin": 6
+          },
+          {
+            "id": "release",
+            "label": "Pulse QR",
+            "type": "peak",
+            "timerMin": 3
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Sear & Spice",
+            "text": "Select SAUTE High (no lid). Soften onion, garlic, and ginger in oil for 2 minutes. Add chicken pieces, Madras curry powder, and salt; toss 3 minutes until fragrant. Press CANCEL.",
+            "timerMin": 5,
+            "frozenText": "FROM FROZEN CHICKEN: Soften onion, garlic, and ginger in oil 2 min, bloom Madras curry powder 30 sec, then add separated frozen chicken pieces and toss 1 min. Press CANCEL."
+          },
+          {
+            "phase": "Deglaze/Layer",
+            "text": "Pour 125 ml stock into the pot and scrape the base clean. Add remaining stock (2.5 cups / 600 ml total), pour in whole-wheat fusilli (press gently under liquid), and spoon chopped tomatoes over the top—DO NOT STIR.",
+            "timerMin": 2
+          },
+          {
+            "phase": "Pressure",
+            "text": "Lock lid, button UP (Sealing), and run PRESSURE COOK High for 6 minutes.",
+            "timerMin": 6,
+            "frozenText": "FROM FROZEN CHICKEN: Lock lid, button UP (Sealing), and run PRESSURE COOK High for 10 minutes."
+          },
+          {
+            "phase": "Pulse QR",
+            "text": "Perform Controlled Quick Release in bursts, open lid, stir vigorously with baby spinach until wilted, then fold in yoghurt or coconut milk off-heat.",
+            "timerMin": 3
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "chicken",
+        "name": "Boneless chicken thighs (2.5 cm pieces)",
+        "qty": 450,
+        "unit": "g",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "chicken",
+            "label": "Boneless chicken thighs (default)",
+            "name": "Boneless chicken thighs (2.5 cm pieces)",
+            "mult": 1
+          },
+          {
+            "id": "breast",
+            "label": "Chicken breast cubes",
+            "name": "Chicken breast cubes",
+            "mult": 1
+          },
+          {
+            "id": "chickpeas",
+            "label": "Tinned chickpeas (vegetarian)",
+            "name": "Tinned chickpeas (drained)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "fusilli",
+        "name": "Whole-wheat fusilli pasta (uncooked)",
+        "qty": 300,
+        "unit": "g",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "fusilli",
+            "label": "Whole-wheat fusilli (default)",
+            "name": "Whole-wheat fusilli pasta",
+            "mult": 1
+          },
+          {
+            "id": "white-pasta",
+            "label": "White penne or fusilli",
+            "name": "White penne or fusilli",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "stock",
+        "name": "Chicken stock (600 ml thin liquid)",
+        "qty": 2.5,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 2.5,
+        "swaps": [
+          {
+            "id": "stock",
+            "label": "Chicken stock (default)",
+            "name": "Chicken stock (600 ml thin liquid)",
+            "mult": 1
+          },
+          {
+            "id": "veg-stock",
+            "label": "Vegetable stock",
+            "name": "Vegetable stock (600 ml thin liquid)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "tomatoes",
+        "name": "Tin chopped tomatoes (layered on top)",
+        "qty": 400,
+        "unit": "g",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "tomatoes",
+            "label": "Chopped tomatoes (default)",
+            "name": "Tin chopped tomatoes (layered on top)",
+            "mult": 1
+          },
+          {
+            "id": "passata",
+            "label": "Tomato passata",
+            "name": "Tomato passata (layered on top)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "curry",
+        "name": "Madras curry powder",
+        "qty": 2,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "curry",
+            "label": "Madras curry powder (default)",
+            "name": "Madras curry powder",
+            "mult": 1
+          },
+          {
+            "id": "diy-curry",
+            "label": "Garam masala + turmeric + chilli",
+            "name": "Garam masala + 1 tsp turmeric + ½ tsp chilli",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "aromatics",
+        "name": "Onion (diced) + 3 cloves garlic & 1 tbsp grated ginger",
+        "qty": 1,
+        "unit": "large",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "oil",
+        "name": "Olive oil or ghee + 1 tsp salt",
+        "qty": 1,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "spinach",
+        "name": "Baby spinach (wilted in at the end)",
+        "qty": 100,
+        "unit": "g",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "yoghurt",
+        "name": "Plain Greek yoghurt or coconut milk (off-heat)",
+        "qty": 0.33,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "yoghurt",
+            "label": "Greek yoghurt or coconut milk (default)",
+            "name": "Plain Greek yoghurt or coconut milk",
+            "mult": 1
+          },
+          {
+            "id": "cream",
+            "label": "Single cream",
+            "name": "Single cream",
+            "mult": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "star-anise-lentil-velvet-soup",
+    "title": "Star Anise & Red Lentil Velvet Soup",
+    "category": "meats-stews",
+    "categoryLabel": "Meats & Stews",
+    "source": "Smart Pot 2 Soup & Spiced Pulse Protocols",
+    "summary": "Silky spiced red lentil velouté perfumed with whole star anise, fresh ginger, carrots, and a swirl of coconut cream.",
+    "baseServings": 4,
+    "fillRule": "1/2 Max (Red lentils foam when boiling)",
+    "variations": [
+      {
+        "id": "velvet-soup",
+        "label": "Star Anise Velvet Soup",
+        "program": "Soup",
+        "mode": "High (70-80 kPa)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 10,
+        "releaseMethod": "10m Natural Release",
+        "releaseDetail": "Allow 10 minutes Natural Pressure Release, remove whole star anise pods, then blend smooth.",
+        "frozenAdjustMin": 0,
+        "frozenSummary": "Dry lentils need no thawing; stir in coconut milk after pressure cooking.",
+        "phases": [
+          {
+            "id": "saute",
+            "label": "Infuse Spice",
+            "type": "prep",
+            "timerMin": 4
+          },
+          {
+            "id": "cook",
+            "label": "Soup 10m",
+            "type": "peak",
+            "timerMin": 10
+          },
+          {
+            "id": "release",
+            "label": "10m NPR",
+            "type": "peak",
+            "timerMin": 10
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Infuse Spice",
+            "text": "Press SAUTE Medium (no lid). Warm oil and toast whole star anise pods for 30 seconds until aromatic. Add onion, carrots, ginger, garlic, turmeric, and cumin; sauté 3 minutes. Press CANCEL.",
+            "timerMin": 4
+          },
+          {
+            "phase": "Soup 10m",
+            "text": "Stir in rinsed red lentils, 4.25 cups (1000 ml) vegetable stock, and salt, scraping the bottom clean. Lock lid, button UP (Sealing), select SOUP (High Pressure) for 00:10, and press START.",
+            "timerMin": 10
+          },
+          {
+            "phase": "10m NPR",
+            "text": "Allow 10 minutes Natural Pressure Release, then vent gently. Remove the 2 whole star anise pods, blitz smooth with a stick blender, and swirl in coconut milk and a squeeze of lime.",
+            "timerMin": 10
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "red-lentils",
+        "name": "Red split lentils (rinsed thoroughly)",
+        "qty": 1.25,
+        "unit": "cups",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "star-anise",
+        "name": "Whole star anise pods (removed before blending)",
+        "qty": 2,
+        "unit": "whole",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "stock",
+        "name": "Vegetable stock or water (1000 ml thin liquid)",
+        "qty": 4.25,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 4.25,
+        "swaps": []
+      },
+      {
+        "id": "carrots",
+        "name": "Carrots (sliced) + 1 chopped onion",
+        "qty": 2,
+        "unit": "medium",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "ginger",
+        "name": "Fresh ginger (grated) + 2 cloves garlic",
+        "qty": 2,
+        "unit": "cm",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "spices",
+        "name": "Ground turmeric (½ tsp) + ½ tsp cumin + 1 tsp salt",
+        "qty": 1,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "oil",
+        "name": "Coconut oil or olive oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "coconut-milk",
+        "name": "Coconut milk (stirred in at finish) + lime juice",
+        "qty": 0.5,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "coconut-milk",
+            "label": "Coconut milk (default)",
+            "name": "Coconut milk",
+            "mult": 1
+          },
+          {
+            "id": "cream",
+            "label": "Single cream",
+            "name": "Single cream",
+            "mult": 1
+          },
+          {
+            "id": "olive-lemon",
+            "label": "2 tbsp olive oil + lemon",
+            "name": "Extra-virgin olive oil + lemon juice",
+            "mult": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "white-bean-chicken-cranberry-braise",
+    "title": "White Bean Chicken Thigh & Cranberry Braise",
+    "category": "meats-stews",
+    "categoryLabel": "Meats & Stews",
+    "source": "Smart Pot 2 Poultry & Pulse Braise Protocol",
+    "summary": "Crisp-seared chicken thighs braised with creamy cannellini beans, tart dried cranberries, rosemary, and Dijon-tomato pan gravy.",
+    "baseServings": 4,
+    "fillRule": "2/3 Max (Braise)",
+    "variations": [
+      {
+        "id": "classic-braise",
+        "label": "Rosemary & Dijon Braise",
+        "program": "Pressure Cook",
+        "mode": "High (70-80 kPa)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 14,
+        "releaseMethod": "10m Natural Release",
+        "releaseDetail": "Allow a 10-minute Natural Pressure Release so thighs stay succulent and beans remain intact.",
+        "frozenAdjustMin": 6,
+        "frozenSummary": "From Frozen Chicken Thighs: Require 20 min High Pressure (+8 min pre-heat) so meat near the bone reaches safe temperature alongside softened beans.",
+        "phases": [
+          {
+            "id": "sear",
+            "label": "Sear Thighs",
+            "type": "prep",
+            "timerMin": 6
+          },
+          {
+            "id": "deglaze",
+            "label": "Deglaze",
+            "type": "prep",
+            "timerMin": 3
+          },
+          {
+            "id": "cook",
+            "label": "Pressure",
+            "type": "peak",
+            "timerMin": 14
+          },
+          {
+            "id": "release",
+            "label": "10m NPR",
+            "type": "peak",
+            "timerMin": 10
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Sear Thighs",
+            "text": "Select SAUTE High with olive oil (no lid). Sear seasoned chicken thighs 3 minutes per side until golden; remove to a plate.",
+            "timerMin": 6,
+            "frozenText": "FROM FROZEN THIGHS: Skip searing frozen thighs; go straight to sautéing onion, garlic, rosemary, and thyme."
+          },
+          {
+            "phase": "Deglaze",
+            "text": "Add sliced onion, garlic, rosemary, and thyme for 2 minutes. Stir in Dijon mustard and tomato purée, then pour in 2 cups (500 ml) chicken stock and scrape the base spotless. Press CANCEL.",
+            "timerMin": 3
+          },
+          {
+            "phase": "Pressure",
+            "text": "Add drained cannellini beans and dried cranberries, nestling chicken thighs on top. Lock lid, button UP (Sealing), and run PRESSURE COOK High for 14 minutes.",
+            "timerMin": 14,
+            "frozenText": "FROM FROZEN THIGHS: Add beans and cranberries, arrange separated frozen chicken thighs on top, lock lid, and run PRESSURE COOK High for 20 minutes."
+          },
+          {
+            "phase": "10m NPR",
+            "text": "Allow a 10-minute Natural Pressure Release so thighs stay succulent and beans remain intact. Press Venting, adjust seasoning, and serve straight from the pot.",
+            "timerMin": 10
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "thighs",
+        "name": "Bone-in or boneless chicken thighs",
+        "qty": 6,
+        "unit": "thighs",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "thighs",
+            "label": "Chicken thighs (default)",
+            "name": "Bone-in or boneless chicken thighs",
+            "mult": 1
+          },
+          {
+            "id": "drumsticks",
+            "label": "Chicken drumsticks",
+            "name": "Chicken drumsticks",
+            "mult": 1
+          },
+          {
+            "id": "turkey",
+            "label": "Turkey thighs",
+            "name": "Turkey thighs",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "beans",
+        "name": "Cannellini or butter beans (400 g tins, drained & rinsed)",
+        "qty": 2,
+        "unit": "tins",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "beans",
+            "label": "Tinned cannellini/butter beans (default)",
+            "name": "Cannellini or butter beans (400 g tins, drained)",
+            "mult": 1
+          },
+          {
+            "id": "dried-beans",
+            "label": "1 cup soaked dried white beans (cook 25m)",
+            "name": "Soaked dried white beans (increase cook to 25m)",
+            "mult": 0.5,
+            "unitOverride": "cup"
+          }
+        ]
+      },
+      {
+        "id": "cranberries",
+        "name": "Dried cranberries",
+        "qty": 0.5,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "cranberries",
+            "label": "Dried cranberries (default)",
+            "name": "Dried cranberries",
+            "mult": 1
+          },
+          {
+            "id": "apricots",
+            "label": "Chopped dried apricots",
+            "name": "Chopped dried apricots",
+            "mult": 1
+          },
+          {
+            "id": "raisins",
+            "label": "Golden raisins",
+            "name": "Golden raisins",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "stock",
+        "name": "Chicken stock (500 ml thin liquid)",
+        "qty": 2,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 2,
+        "swaps": [
+          {
+            "id": "stock",
+            "label": "Chicken stock (default)",
+            "name": "Chicken stock (500 ml thin liquid)",
+            "mult": 1
+          },
+          {
+            "id": "veg-stock",
+            "label": "Vegetable stock",
+            "name": "Vegetable stock (500 ml thin liquid)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "dijon-paste",
+        "name": "Dijon mustard (1 tbsp) + 1 tbsp tomato purée",
+        "qty": 2,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "onion",
+        "name": "Onion (sliced) + 4 cloves garlic",
+        "qty": 1,
+        "unit": "medium",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "herbs",
+        "name": "Fresh rosemary & thyme sprigs + 1 tbsp olive oil",
+        "qty": 2,
+        "unit": "sprigs",
+        "isLiquid": false,
+        "swaps": []
+      }
+    ]
+  },
+  {
+    "id": "coconut-poppy-seed-chicken-korma",
+    "title": "Velvet Coconut & Poppy-Seed Chicken Korma",
+    "category": "meats-stews",
+    "categoryLabel": "Meats & Stews",
+    "source": "NUTRICOOK · South Asian Smart Pot Korma Protocol",
+    "summary": "Silky royal-style korma thickened naturally with soaked white poppy seeds and cashews, scented with green cardamom and finished with coconut milk.",
+    "baseServings": 4,
+    "fillRule": "2/3 Max (Stir coconut milk in AFTER pressure)",
+    "variations": [
+      {
+        "id": "royal-korma",
+        "label": "Royal Poppy-Cashew Korma",
+        "program": "Pressure Cook",
+        "mode": "High (70-80 kPa)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 10,
+        "releaseMethod": "10m Natural Release",
+        "releaseDetail": "Keep poppy-cashew paste and coconut milk out until AFTER pressure cooking so nothing scorches or curdles.",
+        "frozenAdjustMin": 6,
+        "frozenSummary": "From Frozen Chicken: Frozen chicken pieces need 16 min High Pressure (+7 min pre-heat). Keep coconut milk stirred in AFTER pressure cooking.",
+        "phases": [
+          {
+            "id": "onions",
+            "label": "Brown Onions",
+            "type": "prep",
+            "timerMin": 7
+          },
+          {
+            "id": "cook",
+            "label": "Pressure",
+            "type": "peak",
+            "timerMin": 10
+          },
+          {
+            "id": "release",
+            "label": "10m NPR",
+            "type": "peak",
+            "timerMin": 10
+          },
+          {
+            "id": "finish",
+            "label": "Velvet Simmer",
+            "type": "prep",
+            "timerMin": 3
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Brown Onions",
+            "text": "Soak white poppy seeds and cashews in 80 ml warm water for 15 minutes, then blitz into a velvety smooth paste.",
+            "timerMin": 2
+          },
+          {
+            "phase": "Brown Onions",
+            "text": "Select SAUTE High with ghee (no lid). Add cardamom pods and cinnamon stick, then fry sliced onions 6–7 minutes until golden. Stir in ginger-garlic paste, coriander, cumin, white pepper, and chicken pieces; sear 2 minutes. Press CANCEL.",
+            "timerMin": 7,
+            "frozenText": "FROM FROZEN CHICKEN: Fry onions and spices 6–7 min until golden, stir in ginger-garlic and separated frozen chicken pieces for 1 min, then press CANCEL."
+          },
+          {
+            "phase": "Pressure",
+            "text": "Add 1.5 cups (375 ml) water or stock and scrape the bottom completely clean. Lock lid, button UP (Sealing), and run PRESSURE COOK High for 10 minutes (keep poppy-cashew paste and coconut milk out until after cooking).",
+            "timerMin": 10,
+            "frozenText": "FROM FROZEN CHICKEN: Add 1.5 cups (375 ml) water or stock, scrape bottom clean, lock lid, and run PRESSURE COOK High for 16 minutes."
+          },
+          {
+            "phase": "10m NPR",
+            "text": "Allow 10 minutes Natural Pressure Release, then press Venting. Switch to SAUTE Low, stir in the poppy-cashew paste and coconut milk, and simmer uncovered for 3 minutes until velvety.",
+            "timerMin": 10
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "chicken",
+        "name": "Boneless chicken thighs (4 cm pieces)",
+        "qty": 650,
+        "unit": "g",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "chicken",
+            "label": "Boneless chicken thighs (default)",
+            "name": "Boneless chicken thighs (4 cm pieces)",
+            "mult": 1
+          },
+          {
+            "id": "breast",
+            "label": "Chicken breast",
+            "name": "Chicken breast (4 cm pieces)",
+            "mult": 1
+          },
+          {
+            "id": "paneer",
+            "label": "Paneer or cauliflower florets (vegetarian)",
+            "name": "Paneer or cauliflower florets",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "poppy",
+        "name": "White poppy seeds (khus khus, soaked & blended with cashews)",
+        "qty": 2,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "poppy",
+            "label": "White poppy seeds (default)",
+            "name": "White poppy seeds (khus khus)",
+            "mult": 1
+          },
+          {
+            "id": "almonds",
+            "label": "Ground almonds",
+            "name": "Ground almonds",
+            "mult": 1
+          },
+          {
+            "id": "extra-cashews",
+            "label": "2 tbsp extra cashews",
+            "name": "Raw cashews (extra)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "cashews",
+        "name": "Raw cashews (soaked with poppy seeds)",
+        "qty": 0.25,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "water",
+        "name": "Water or chicken stock (375 ml thin liquid)",
+        "qty": 1.5,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 1.5,
+        "swaps": []
+      },
+      {
+        "id": "coconut-milk",
+        "name": "Thick coconut milk (stirred in AFTER pressure)",
+        "qty": 0.75,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "coconut-milk",
+            "label": "Thick coconut milk (default)",
+            "name": "Thick coconut milk",
+            "mult": 1
+          },
+          {
+            "id": "cream",
+            "label": "Single cream",
+            "name": "Single cream",
+            "mult": 1
+          },
+          {
+            "id": "yoghurt",
+            "label": "Whisked Greek yoghurt",
+            "name": "Whisked Greek yoghurt",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "onions",
+        "name": "Onions (finely sliced)",
+        "qty": 2,
+        "unit": "large",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "ginger-garlic",
+        "name": "Ginger-garlic paste + 2 tbsp ghee or oil",
+        "qty": 1.5,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "spices",
+        "name": "4 green cardamom, 1 cinnamon stick, 1 tsp coriander, ½ tsp cumin, ¼ tsp white pepper & salt",
+        "qty": 4,
+        "unit": "pods",
+        "isLiquid": false,
+        "swaps": []
+      }
+    ]
+  },
+  {
+    "id": "chicken-biryani",
+    "title": "Chicken Biryani",
+    "category": "pasta-grains",
+    "categoryLabel": "Pasta & Grains",
+    "source": "Master Culinary Guide · Cerita Dari Doha",
+    "summary": "Signature Smart Pot 2 layered biryani: spiced yoghurt-marinated chicken beneath aromatic soaked Basmati rice, mint, coriander, and crispy fried onions.",
+    "baseServings": 4,
+    "fillRule": "1/2 Max (Layered rice expands)",
+    "variations": [
+      {
+        "id": "layered-biryani",
+        "label": "One-Pot Layered Biryani",
+        "program": "Pressure Cook",
+        "mode": "High (70-80 kPa)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 7,
+        "releaseMethod": "10m Natural Release",
+        "releaseDetail": "Rest 10 minutes Natural Pressure Release, drizzle reserved melted ghee, and lift-and-fluff gently from the bottom.",
+        "frozenAdjustMin": 6,
+        "frozenSummary": "From Frozen Chicken: Frozen bone-in thighs need 13 min High Pressure (+8 min pre-heat) — OR par-cook frozen chicken 6 min first, then layer soaked rice for 6 min.",
+        "phases": [
+          {
+            "id": "onions",
+            "label": "Fry Onions",
+            "type": "prep",
+            "timerMin": 7
+          },
+          {
+            "id": "masala",
+            "label": "Sear Masala",
+            "type": "prep",
+            "timerMin": 3
+          },
+          {
+            "id": "cook",
+            "label": "Pressure",
+            "type": "peak",
+            "timerMin": 7
+          },
+          {
+            "id": "release",
+            "label": "10m NPR",
+            "type": "peak",
+            "timerMin": 10
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Fry Onions",
+            "text": "Press SAUTE High (no lid). Add 2 tbsp ghee, sliced onions, and lightly bruised whole spices. Fry 6–8 minutes until deep golden; lift half the onions out for garnish.",
+            "timerMin": 7
+          },
+          {
+            "phase": "Sear Masala",
+            "text": "Add ginger-garlic paste for 1 minute, reduce to SAUTE Low, and stir in chicken, biryani masala, whisked yoghurt, half the mint/coriander, and salt for 2 minutes. Press CANCEL.",
+            "timerMin": 3,
+            "frozenText": "FROM FROZEN CHICKEN: Add ginger-garlic, biryani masala, yoghurt, herbs, salt, and separated frozen chicken pieces; toss 2 min on SAUTE Low, then press CANCEL."
+          },
+          {
+            "phase": "Pressure",
+            "text": "Spread drained, 30-min soaked Basmati rice evenly over the chicken base in a single level layer—DO NOT stir the rice into the chicken. Gently pour 2.5 cups (600 ml) lukewarm water over the back of a spoon so layers stay distinct.",
+            "timerMin": 1
+          },
+          {
+            "phase": "Pressure",
+            "text": "Lock lid, button UP (Sealing), and press PRESSURE COOK High for 7 minutes (6 min al dente; 8 min softer).",
+            "timerMin": 7,
+            "frozenText": "FROM FROZEN CHICKEN: Lock lid, button UP (Sealing), and press PRESSURE COOK High for 13 minutes."
+          },
+          {
+            "phase": "10m NPR",
+            "text": "Rest 10 minutes Natural Pressure Release, vent remaining steam, drizzle reserved 1 tbsp melted ghee, top with crispy onions & herbs, and lift-and-fluff gently from the bottom.",
+            "timerMin": 10
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "basmati",
+        "name": "Basmati rice (washed, soaked 30 min & drained)",
+        "qty": 3,
+        "unit": "cups",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "basmati",
+            "label": "Basmati rice (default)",
+            "name": "Basmati rice (soaked 30 min & drained)",
+            "mult": 1
+          },
+          {
+            "id": "sella",
+            "label": "Aged sella basmati",
+            "name": "Aged sella basmati rice",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "chicken",
+        "name": "Bone-in chicken thighs & drumsticks (patted dry)",
+        "qty": 700,
+        "unit": "g",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "chicken",
+            "label": "Bone-in thighs & drumsticks (default)",
+            "name": "Bone-in chicken thighs & drumsticks",
+            "mult": 1
+          },
+          {
+            "id": "boneless",
+            "label": "Boneless chicken thighs",
+            "name": "Boneless chicken thighs",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "ghee",
+        "name": "Ghee (clarified butter, divided)",
+        "qty": 3,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "ghee",
+            "label": "Ghee (default)",
+            "name": "Ghee (divided)",
+            "mult": 1
+          },
+          {
+            "id": "oil-butter",
+            "label": "Sunflower oil + 1 tbsp butter",
+            "name": "Sunflower oil + butter",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "onions",
+        "name": "Yellow onions (thinly sliced for browning)",
+        "qty": 2,
+        "unit": "large",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "ginger-garlic",
+        "name": "Ginger-garlic paste",
+        "qty": 1.5,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "yoghurt",
+        "name": "Plain yoghurt (dahi, whisked smooth)",
+        "qty": 0.5,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "yoghurt",
+            "label": "Plain yoghurt (default)",
+            "name": "Plain yoghurt (whisked smooth)",
+            "mult": 1
+          },
+          {
+            "id": "coco-yoghurt",
+            "label": "Coconut yoghurt",
+            "name": "Coconut yoghurt",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "spices",
+        "name": "Biryani masala + whole spices (bay leaf, cardamoms, cinnamon, cloves, caraway)",
+        "qty": 2,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "water",
+        "name": "Lukewarm water or light chicken stock (600 ml thin liquid)",
+        "qty": 2.5,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 2.5,
+        "swaps": []
+      },
+      {
+        "id": "herbs",
+        "name": "Fresh mint & coriander (chopped) + 1.5 tsp salt",
+        "qty": 0.5,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": []
+      }
+    ]
+  },
+  {
+    "id": "lamb-biryani",
+    "title": "Lamb Biryani",
+    "category": "pasta-grains",
+    "categoryLabel": "Pasta & Grains",
+    "source": "Master Culinary Guide · Two-Stage Biryani Protocol",
+    "summary": "Two-stage Smart Pot 2 biryani so lamb turns butter-tender before layering saffron-kissed Basmati rice on top for a 6-minute final steam.",
+    "baseServings": 4,
+    "fillRule": "1/2 Max (During Stage 2 Rice)",
+    "variations": [
+      {
+        "id": "two-stage-lamb-biryani",
+        "label": "Two-Stage Tender Lamb & Rice",
+        "program": "Meat / Pressure Cook",
+        "mode": "High (15m Lamb -> 6m Rice)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 15,
+        "releaseMethod": "5m NPR (Lamb) -> 10m NPR (Rice)",
+        "releaseDetail": "Tenderise lamb in Stage 1 first, then layer soaked Basmati rice for Stage 2 (6 min) + 10 min NPR.",
+        "frozenAdjustMin": 9,
+        "frozenSummary": "From Frozen Lamb: Frozen bone-in lamb requires 24 min on MEAT during Stage 1 par-cooking before layering soaked Basmati rice for Stage 2 (6 min).",
+        "phases": [
+          {
+            "id": "sear",
+            "label": "Fry & Sear",
+            "type": "prep",
+            "timerMin": 8
+          },
+          {
+            "id": "cook",
+            "label": "Meat 15m",
+            "type": "peak",
+            "timerMin": 15
+          },
+          {
+            "id": "rice",
+            "label": "Rice 6m",
+            "type": "peak",
+            "timerMin": 6
+          },
+          {
+            "id": "release",
+            "label": "10m NPR",
+            "type": "peak",
+            "timerMin": 10
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Fry & Sear",
+            "text": "On SAUTE High with 2 tbsp ghee (no lid), fry sliced onions and whole spices for 7 minutes until golden; reserve a third of the onions. Add ginger-garlic, lamb cubes, biryani masala, yoghurt, and 1 tsp salt; sear 3 minutes. Press CANCEL.",
+            "timerMin": 8,
+            "frozenText": "FROM FROZEN LAMB: Fry onions and whole spices 7 min until golden, stir in ginger-garlic, biryani masala, yoghurt, salt, and frozen lamb cubes; press CANCEL."
+          },
+          {
+            "phase": "Meat 15m",
+            "text": "Stage 1: Add 1 cup (250 ml) water/stock and scrape the base clean. Lock lid, button UP (Sealing), and run MEAT High for 15 minutes. Perform a 5-min NPR then press Venting.",
+            "timerMin": 15,
+            "frozenText": "FROM FROZEN LAMB (Stage 1): Add 1 cup (250 ml) water/stock, lock lid, and run MEAT High for 24 minutes. Perform a 5-min NPR then press Venting."
+          },
+          {
+            "phase": "Rice 6m",
+            "text": "Stage 2: Open lid and pour in remaining 1.5 cups (350 ml) water/stock. Spread 30-min soaked drained Basmati rice evenly over lamb without stirring, sprinkle ½ tsp salt, mint, coriander, and drizzle saffron infusion. Lock lid, button UP, and run PRESSURE COOK High for 00:06.",
+            "timerMin": 6
+          },
+          {
+            "phase": "10m NPR",
+            "text": "Allow a 10-minute Natural Pressure Release, vent remaining steam, top with reserved crispy onions and remaining 1 tbsp ghee, and fold gently from below.",
+            "timerMin": 10
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "lamb",
+        "name": "Lamb shoulder or leg (bone-in 4 cm cubes)",
+        "qty": 750,
+        "unit": "g",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "lamb",
+            "label": "Bone-in lamb shoulder/leg (default)",
+            "name": "Lamb shoulder or leg (bone-in cubes)",
+            "mult": 1
+          },
+          {
+            "id": "goat",
+            "label": "Goat / mutton curry cuts",
+            "name": "Goat or mutton curry cuts",
+            "mult": 1
+          },
+          {
+            "id": "beef",
+            "label": "Beef chuck cubes",
+            "name": "Beef chuck cubes",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "basmati",
+        "name": "Basmati rice (washed, soaked 30 min & drained)",
+        "qty": 2.5,
+        "unit": "cups",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "ghee",
+        "name": "Ghee (divided)",
+        "qty": 3,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "onions",
+        "name": "Onions (thinly sliced)",
+        "qty": 2,
+        "unit": "large",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "ginger-garlic",
+        "name": "Ginger-garlic paste + 2 tbsp biryani masala",
+        "qty": 2,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "yoghurt",
+        "name": "Plain yoghurt (whisked smooth)",
+        "qty": 0.5,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "water",
+        "name": "Water or lamb stock (250 ml Stage 1 + 350 ml Stage 2 = 600 ml)",
+        "qty": 2.5,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 2.5,
+        "swaps": []
+      },
+      {
+        "id": "saffron",
+        "name": "Saffron threads (steeped in 2 tbsp warm milk/water)",
+        "qty": 1,
+        "unit": "pinch",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "saffron",
+            "label": "Saffron threads (default)",
+            "name": "Saffron threads (steeped)",
+            "mult": 1
+          },
+          {
+            "id": "turmeric",
+            "label": "¼ tsp ground turmeric",
+            "name": "Ground turmeric (¼ tsp)",
+            "mult": 0.25,
+            "unitOverride": "tsp"
+          }
+        ]
+      },
+      {
+        "id": "herbs",
+        "name": "Fresh mint & coriander + whole spices & 1.5 tsp salt",
+        "qty": 0.5,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": []
+      }
+    ]
+  },
+  {
+    "id": "mutton-stew",
+    "title": "Mutton Stew (Mangalorean Coconut Stew)",
+    "category": "meats-stews",
+    "categoryLabel": "Meats & Stews",
+    "source": "Ruchik Randhap Mutton Stew",
+    "summary": "Coastal Karnataka & Kerala coconut stew fragrant with freshly ground peppercorns, fennel, aniseed, mace, and star anise.",
+    "baseServings": 6,
+    "fillRule": "2/3 Max (Stir coconut milk in AFTER pressure)",
+    "variations": [
+      {
+        "id": "mangalorean-stew",
+        "label": "Two-Stage Mutton & Veg Stew",
+        "program": "Meat / Bean",
+        "mode": "High (20m Meat -> 5m Veg)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 20,
+        "releaseMethod": "Quick Release between stages",
+        "releaseDetail": "Cook mutton first (20 min), quick release, add potatoes/carrots/beans for 5 min, then simmer coconut milk uncovered.",
+        "frozenAdjustMin": 10,
+        "frozenSummary": "From Frozen Mutton: Frozen bone-in mutton needs 30 min on MEAT High Pressure before adding potatoes, carrots, and beans for the 5-minute second stage.",
+        "phases": [
+          {
+            "id": "saute",
+            "label": "Saute Onions",
+            "type": "prep",
+            "timerMin": 6
+          },
+          {
+            "id": "cook",
+            "label": "Meat 20m",
+            "type": "peak",
+            "timerMin": 20
+          },
+          {
+            "id": "veg",
+            "label": "Veg 5m",
+            "type": "peak",
+            "timerMin": 5
+          },
+          {
+            "id": "coconut",
+            "label": "Coconut 2m",
+            "type": "prep",
+            "timerMin": 2
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Saute Onions",
+            "text": "Grind all stew powder spices finely. Press SAUTE High with ghee (no lid); fry sliced onions until golden brown, then add garlic and green chillies for 30 seconds.",
+            "timerMin": 6
+          },
+          {
+            "phase": "Meat 20m",
+            "text": "Add ground stew powder, mutton, salt, and 1.5 cups (375 ml) water, scraping the base clean. Press CANCEL, lock lid, button UP (Sealing), and run MEAT High for 20 minutes.",
+            "timerMin": 20,
+            "frozenText": "FROM FROZEN MUTTON: Add ground stew powder, frozen mutton, salt, and 1.5 cups (375 ml) water; lock lid and run MEAT High for 30 minutes."
+          },
+          {
+            "phase": "Veg 5m",
+            "text": "Press Venting for Quick Release. Open lid and add potatoes, carrots, French beans, and peas. Lock lid, button UP (Sealing), and run BEAN (or PRESSURE COOK High) for 00:05.",
+            "timerMin": 5
+          },
+          {
+            "phase": "Coconut 2m",
+            "text": "Press Venting, open lid, switch to SAUTE Low, and pour in coconut milk. Bring gently to one simmer uncovered for 2 minutes (never pressure-cook coconut milk), adjust salt, and serve with appams or steamed rice.",
+            "timerMin": 2
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "mutton",
+        "name": "Mutton on the bone (curry-cut pieces)",
+        "qty": 1,
+        "unit": "kg",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "mutton",
+            "label": "Mutton on the bone (default)",
+            "name": "Mutton on the bone (curry-cut)",
+            "mult": 1
+          },
+          {
+            "id": "lamb",
+            "label": "Bone-in lamb shoulder",
+            "name": "Bone-in lamb shoulder",
+            "mult": 1
+          },
+          {
+            "id": "goat",
+            "label": "Bone-in goat",
+            "name": "Bone-in goat",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "potatoes",
+        "name": "Potatoes (peeled & cubed) + 3 small carrots",
+        "qty": 3,
+        "unit": "medium",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "beans",
+        "name": "French beans (2.5 cm pieces) + ½ cup peas",
+        "qty": 120,
+        "unit": "g",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "onions",
+        "name": "Onions (finely sliced) + 1 tbsp garlic & 2 green chillies",
+        "qty": 2,
+        "unit": "medium",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "ghee",
+        "name": "Ghee",
+        "qty": 2,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "ghee",
+            "label": "Ghee (default)",
+            "name": "Ghee",
+            "mult": 1
+          },
+          {
+            "id": "coco-oil",
+            "label": "Coconut oil",
+            "name": "Coconut oil",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "water",
+        "name": "Water (375 ml thin liquid)",
+        "qty": 1.5,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 1.5,
+        "swaps": []
+      },
+      {
+        "id": "coconut-milk",
+        "name": "Thick coconut milk (stirred in at final SAUTE)",
+        "qty": 2,
+        "unit": "cups",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "coconut-milk",
+            "label": "Thick coconut milk (default)",
+            "name": "Thick coconut milk",
+            "mult": 1
+          },
+          {
+            "id": "cream",
+            "label": "Single cream",
+            "name": "Single cream",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "stew-powder",
+        "name": "Ground stew spice powder (peppercorns, turmeric, aniseed, fennel, cloves, cardamom, cinnamon, mace, star anise)",
+        "qty": 1,
+        "unit": "batch",
+        "isLiquid": false,
+        "swaps": []
+      }
+    ]
+  },
+  {
+    "id": "chana-masala",
+    "title": "Chana Masala (Spiced Chickpeas)",
+    "category": "meats-stews",
+    "categoryLabel": "Meats & Stews",
+    "source": "Smart Pot 2 BEAN Programme Protocol",
+    "summary": "Rich North Indian chickpeas cooked from dried (no overnight soak) or tinned in a tangy ginger-tomato masala with cumin, amchoor, and garam masala.",
+    "baseServings": 4,
+    "fillRule": "1/2 Max (Dried chickpeas expand)",
+    "variations": [
+      {
+        "id": "dried-no-soak",
+        "label": "Dried Chickpeas (No Soak · 30m)",
+        "program": "Bean",
+        "mode": "High (70-80 kPa)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 30,
+        "releaseMethod": "15m Natural Release",
+        "releaseDetail": "Allow 15 minutes Natural Pressure Release so chickpea skins stay tender and do not foam.",
+        "frozenAdjustMin": 0,
+        "frozenSummary": "Pantry dried chickpeas require no thawing; finished Chana Masala freezes cleanly.",
+        "phases": [
+          {
+            "id": "saute",
+            "label": "Saute Masala",
+            "type": "prep",
+            "timerMin": 7
+          },
+          {
+            "id": "cook",
+            "label": "Bean 30m",
+            "type": "peak",
+            "timerMin": 30
+          },
+          {
+            "id": "release",
+            "label": "15m NPR",
+            "type": "peak",
+            "timerMin": 15
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Saute Masala",
+            "text": "Press SAUTE Medium with oil (no lid). Fry chopped onion 5 minutes until golden brown. Add ginger-garlic paste, green chilli, tomatoes, cumin, coriander, turmeric, and chana masala powder; cook 2 minutes until oil gleams. Press CANCEL.",
+            "timerMin": 7
+          },
+          {
+            "phase": "Bean 30m",
+            "text": "Add 3.5 cups (850 ml) water and scrape the pot bottom clean. Tip in rinsed dried chickpeas (stay under 1/2-full mark) and salt. Lock lid, button UP (Sealing), select BEAN (High Pressure) for 00:30, and press START.",
+            "timerMin": 30
+          },
+          {
+            "phase": "15m NPR",
+            "text": "Allow 15 minutes Natural Pressure Release. Vent any remaining steam, gently mash a spoonful of chickpeas to thicken the gravy, stir in amchoor (or lemon juice) and fresh coriander.",
+            "timerMin": 15
+          }
+        ]
+      },
+      {
+        "id": "tinned-express",
+        "label": "Tinned Chickpeas Express (6m)",
+        "program": "Pressure Cook",
+        "mode": "High (70-80 kPa)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 6,
+        "releaseMethod": "10m Natural Release",
+        "releaseDetail": "Use 2 drained tins of chickpeas and 1.5 cups (350 ml) water for a fast 6-minute weeknight Chana Masala.",
+        "frozenAdjustMin": 0,
+        "frozenSummary": "Uses pantry tinned chickpeas.",
+        "phases": [
+          {
+            "id": "saute",
+            "label": "Saute Masala",
+            "type": "prep",
+            "timerMin": 7
+          },
+          {
+            "id": "cook",
+            "label": "Pressure 6m",
+            "type": "peak",
+            "timerMin": 6
+          },
+          {
+            "id": "release",
+            "label": "10m NPR",
+            "type": "peak",
+            "timerMin": 10
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Saute Masala",
+            "text": "Press SAUTE Medium with oil. Fry onion 5 minutes until golden, then cook ginger-garlic, chilli, tomatoes, and spices 2 minutes. Press CANCEL.",
+            "timerMin": 7
+          },
+          {
+            "phase": "Pressure 6m",
+            "text": "Deglaze with 1.5 cups (350 ml) water (2 cups for 8L), stir in 2 drained tins of chickpeas and salt. Lock lid, button UP (Sealing), run PRESSURE COOK High for 00:06.",
+            "timerMin": 6
+          },
+          {
+            "phase": "10m NPR",
+            "text": "Allow 10 minutes Natural Pressure Release, mash a spoonful to thicken, and stir in amchoor (or lemon juice) and fresh coriander.",
+            "timerMin": 10
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "chickpeas",
+        "name": "Dried chickpeas (chana, rinsed well)",
+        "qty": 1.5,
+        "unit": "cups",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "chickpeas",
+            "label": "Dried chickpeas (default · 30m)",
+            "name": "Dried chickpeas (chana, rinsed)",
+            "mult": 1
+          },
+          {
+            "id": "tinned-chana",
+            "label": "2 tins cooked chickpeas (use Express 6m var.)",
+            "name": "Tinned cooked chickpeas (drained)",
+            "mult": 1.33,
+            "unitOverride": "tins"
+          }
+        ]
+      },
+      {
+        "id": "water",
+        "name": "Water (850 ml thin liquid for dried; 350 ml for tinned)",
+        "qty": 3.5,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 3.5,
+        "swaps": []
+      },
+      {
+        "id": "oil",
+        "name": "Sunflower oil or ghee",
+        "qty": 2,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "onion",
+        "name": "Onion (finely chopped) + 1.5 tbsp ginger-garlic & 1 green chilli",
+        "qty": 1,
+        "unit": "large",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "tomatoes",
+        "name": "Tomatoes (finely chopped or pureed)",
+        "qty": 2,
+        "unit": "medium",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "spices",
+        "name": "Chana masala (2 tsp), cumin (1 tsp), coriander (1 tsp), turmeric (½ tsp)",
+        "qty": 4.5,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "amchoor",
+        "name": "Amchoor (dried mango powder, or 1.5 tbsp lemon juice) + 1.25 tsp salt & coriander",
+        "qty": 0.75,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      }
+    ]
+  },
+  {
+    "id": "chicken-creamy-tomato-sauce",
+    "title": "Chicken in Creamy Tomato Sauce",
+    "category": "eggs-express",
+    "categoryLabel": "Eggs & Quick Meals",
+    "source": "Smart Pot 2 Non-Stir Tomato Sauce Protocol",
+    "summary": "Tender chicken simmered in a rich, velvety makhani-inspired tomato sauce layered to prevent Burn Notices and finished with butter and cream.",
+    "baseServings": 4,
+    "fillRule": "2/3 Max (Layer passata on TOP — do not stir)",
+    "variations": [
+      {
+        "id": "makhani-creamy",
+        "label": "Velvety Makhani-Style Tomato",
+        "program": "Pressure Cook",
+        "mode": "High (70-80 kPa)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 8,
+        "releaseMethod": "5m NPR + Venting",
+        "releaseDetail": "Allow 5 minutes Natural Pressure Release, then swirl in double cream, butter, honey, and fenugreek on SAUTE Low.",
+        "frozenAdjustMin": 6,
+        "frozenSummary": "From Frozen Chicken: Frozen chicken thighs/breasts require 14 min High Pressure (+7 min pre-heat). Keep cream out until after pressure cooking.",
+        "phases": [
+          {
+            "id": "saute",
+            "label": "Saute Base",
+            "type": "prep",
+            "timerMin": 4
+          },
+          {
+            "id": "cook",
+            "label": "Pressure",
+            "type": "peak",
+            "timerMin": 8
+          },
+          {
+            "id": "release",
+            "label": "5m NPR",
+            "type": "peak",
+            "timerMin": 5
+          },
+          {
+            "id": "finish",
+            "label": "Cream Swirl",
+            "type": "prep",
+            "timerMin": 2
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Saute Base",
+            "text": "Press SAUTE Medium with 1 tbsp butter (no lid). Cook onion 3 minutes until soft, then add garlic, ginger, garam masala, and paprika for 45 seconds. Press CANCEL.",
+            "timerMin": 4
+          },
+          {
+            "phase": "Pressure",
+            "text": "Pour in 1.5 cups (375 ml) chicken stock and scrape the pot bottom thoroughly. Add chicken pieces and salt into the stock, then pour tomato passata evenly over the top—DO NOT STIR so tomato sugars cannot scorch on the base.",
+            "timerMin": 1
+          },
+          {
+            "phase": "Pressure",
+            "text": "Lock lid, button UP (Sealing), and press PRESSURE COOK High for 8 minutes.",
+            "timerMin": 8,
+            "frozenText": "FROM FROZEN CHICKEN: Arrange separated frozen chicken pieces in the stock, pour passata on top without stirring, lock lid, and press PRESSURE COOK High for 14 minutes."
+          },
+          {
+            "phase": "5m NPR",
+            "text": "Allow 5 minutes Natural Pressure Release, then press Venting. Open lid, switch to SAUTE Low, stir in double cream, remaining 1 tbsp butter, honey, and crushed fenugreek leaves for 2 minutes until silky.",
+            "timerMin": 5
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "chicken",
+        "name": "Boneless skinless chicken thighs or breasts (4 cm pieces)",
+        "qty": 650,
+        "unit": "g",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "chicken",
+            "label": "Chicken thighs or breasts (default)",
+            "name": "Boneless skinless chicken thighs or breasts",
+            "mult": 1
+          },
+          {
+            "id": "paneer",
+            "label": "Paneer cubes (cook 3m)",
+            "name": "Paneer cubes (reduce cook to 3m)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "passata",
+        "name": "Tomato passata (poured on TOP without stirring)",
+        "qty": 400,
+        "unit": "g",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "passata",
+            "label": "Tomato passata (default)",
+            "name": "Tomato passata",
+            "mult": 1
+          },
+          {
+            "id": "crushed",
+            "label": "Tin crushed tomatoes blended smooth",
+            "name": "Crushed tomatoes blended smooth",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "stock",
+        "name": "Chicken stock or water (375 ml thin liquid underneath)",
+        "qty": 1.5,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 1.5,
+        "swaps": [
+          {
+            "id": "stock",
+            "label": "Chicken stock or water (default)",
+            "name": "Chicken stock or water (375 ml thin liquid)",
+            "mult": 1
+          },
+          {
+            "id": "veg-stock",
+            "label": "Vegetable stock",
+            "name": "Vegetable stock (375 ml thin liquid)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "butter",
+        "name": "Unsalted butter or ghee (divided)",
+        "qty": 2,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "aromatics",
+        "name": "Onion (diced) + 3 cloves garlic & 1 tbsp grated ginger",
+        "qty": 1,
+        "unit": "medium",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "spices",
+        "name": "Garam masala (1.5 tsp), sweet paprika (1 tsp) & dried fenugreek/basil (1 tsp)",
+        "qty": 3.5,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "cream",
+        "name": "Double cream (stirred in AFTER cooking)",
+        "qty": 0.5,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "cream",
+            "label": "Double cream (default)",
+            "name": "Double cream",
+            "mult": 1
+          },
+          {
+            "id": "coco-cream",
+            "label": "Coconut cream",
+            "name": "Coconut cream",
+            "mult": 1
+          },
+          {
+            "id": "cashew-cream",
+            "label": "Cashew cream",
+            "name": "Cashew cream",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "salt-honey",
+        "name": "Salt (1 tsp) + 1 tsp honey or sugar",
+        "qty": 1,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      }
+    ]
+  },
+  {
+    "id": "one-pot-penne-bolognese",
+    "title": "One Pot Penne Bolognese",
+    "category": "pasta-grains",
+    "categoryLabel": "Pasta & Grains",
+    "source": "T-fal One Pot Penne Bolognese",
+    "summary": "Fast, hearty penne tubes cooked directly in beef broth, boiled-off red wine, oregano, and marinara sauce with zero extra washing up.",
+    "baseServings": 4,
+    "fillRule": "1/2 Max (Penne expands & foams)",
+    "variations": [
+      {
+        "id": "penne-bolognese",
+        "label": "5-Min Penne Bolognese",
+        "program": "Pressure Cook",
+        "mode": "High (70-80 kPa)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 5,
+        "releaseMethod": "Controlled Quick Release",
+        "releaseDetail": "Perform a Controlled Quick Release in short bursts, stir well, and rest uncovered 4 minutes to thicken.",
+        "frozenAdjustMin": 0,
+        "frozenSummary": "From Frozen Beef Mince: Steam frozen meat block on trivet with ½ cup (125 ml) water for 5 min High Pressure + QR, drain, crumble & brown on SAUTE, then continue.",
+        "phases": [
+          {
+            "id": "saute",
+            "label": "Brown & Wine",
+            "type": "prep",
+            "timerMin": 6
+          },
+          {
+            "id": "cook",
+            "label": "Pressure 5m",
+            "type": "peak",
+            "timerMin": 5
+          },
+          {
+            "id": "rest",
+            "label": "Rest 4m",
+            "type": "prep",
+            "timerMin": 4
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Brown & Wine",
+            "text": "Press SAUTE Medium with olive oil (no lid). Cook onion and garlic 2 minutes, add beef mince, oregano, salt, and pepper, and brown 3–4 minutes. Pour in red wine, scrape the base clean, and boil uncovered for 2 minutes to burn off alcohol vapour. Press CANCEL.",
+            "timerMin": 6,
+            "frozenText": "FROM FROZEN BEEF: First pressure-steam frozen mince on trivet with 125 ml water for 5 min + QR, drain, then brown crumbled beef with onion, garlic, oregano, and boil off red wine 2 min on SAUTE. Press CANCEL."
+          },
+          {
+            "phase": "Pressure 5m",
+            "text": "Pour in 1.5 cups (375 ml) beef broth. Add dry penne pasta and press gently so tubes sit in the broth. Spoon marinara evenly on top—do not stir into the bottom.",
+            "timerMin": 1
+          },
+          {
+            "phase": "Pressure 5m",
+            "text": "Lock lid, button UP (Sealing), and press PRESSURE COOK High for 00:05.",
+            "timerMin": 5
+          },
+          {
+            "phase": "Rest 4m",
+            "text": "Perform a Controlled Quick Release in short bursts, stir well, let rest uncovered 4 minutes to thicken, and serve with Parmesan.",
+            "timerMin": 4
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "oil",
+        "name": "Olive oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "onion",
+        "name": "Onion (finely chopped) + 1 minced garlic clove",
+        "qty": 1,
+        "unit": "medium",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "beef",
+        "name": "Lean beef mince (½ lb)",
+        "qty": 250,
+        "unit": "g",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "beef",
+            "label": "Lean beef mince (default)",
+            "name": "Lean beef mince",
+            "mult": 1
+          },
+          {
+            "id": "turkey",
+            "label": "Turkey mince",
+            "name": "Turkey mince",
+            "mult": 1
+          },
+          {
+            "id": "lentils",
+            "label": "Cooked brown lentils (vegetarian)",
+            "name": "Cooked brown lentils",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "marinara",
+        "name": "Marinara or pasta sauce (500 ml, layered on top)",
+        "qty": 2,
+        "unit": "cups",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "broth",
+        "name": "Beef broth (375 ml thin liquid)",
+        "qty": 1.5,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 1.5,
+        "swaps": [
+          {
+            "id": "broth",
+            "label": "Beef broth (default)",
+            "name": "Beef broth (375 ml thin liquid)",
+            "mult": 1
+          },
+          {
+            "id": "chicken-broth",
+            "label": "Chicken broth",
+            "name": "Chicken broth (375 ml thin liquid)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "wine",
+        "name": "Red wine (125 ml; boiled 2 min before sealing)",
+        "qty": 0.5,
+        "unit": "cup",
+        "isLiquid": true,
+        "liquidCups": 0.5,
+        "swaps": [
+          {
+            "id": "wine",
+            "label": "Red wine (default)",
+            "name": "Red wine (boiled 2 min)",
+            "mult": 1
+          },
+          {
+            "id": "no-wine",
+            "label": "Beef broth + 1 tbsp balsamic",
+            "name": "Extra beef broth + 1 tbsp balsamic",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "oregano",
+        "name": "Dried oregano + salt & black pepper",
+        "qty": 1.5,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "penne",
+        "name": "Dry penne pasta (approx. 300 g)",
+        "qty": 3,
+        "unit": "cups",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "penne",
+            "label": "Dry penne pasta (default)",
+            "name": "Dry penne pasta",
+            "mult": 1
+          },
+          {
+            "id": "rigatoni",
+            "label": "Rigatoni",
+            "name": "Dry rigatoni pasta",
+            "mult": 1
+          },
+          {
+            "id": "gf-penne",
+            "label": "Gluten-free penne",
+            "name": "Gluten-free penne",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "parm",
+        "name": "Grated Parmesan cheese (garnish)",
+        "qty": 0.5,
+        "unit": "cup",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "parm",
+            "label": "Grated Parmesan (default)",
+            "name": "Grated Parmesan cheese",
+            "mult": 1
+          },
+          {
+            "id": "romy",
+            "label": "Aged Rumi cheese (Gibna Romy)",
+            "name": "Grated aged Rumi cheese",
+            "mult": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "easy-homemade-tomato-sauce",
+    "title": "Easy Homemade Tomato Sauce",
+    "category": "eggs-express",
+    "categoryLabel": "Eggs & Quick Meals",
+    "source": "Smart Pot 2 Burn-Safe Tomato Reduction",
+    "summary": "A versatile batch-cook marinara and Egyptian-style salsah base using thin stock underneath tinned plum tomatoes so it never triggers a Burn Notice.",
+    "baseServings": 6,
+    "fillRule": "2/3 Max (Thin liquid floor underneath tomatoes)",
+    "variations": [
+      {
+        "id": "burn-safe-marinara",
+        "label": "Burn-Safe Batch Marinara",
+        "program": "Pressure Cook",
+        "mode": "High (70-80 kPa)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 10,
+        "releaseMethod": "10m Natural Release",
+        "releaseDetail": "Allow 10 minutes Natural Pressure Release, blend smooth, and optionally simmer 5 min on SAUTE Low to thicken.",
+        "frozenAdjustMin": 0,
+        "frozenSummary": "Freezes brilliantly in jars or freezer bags for future pasta nights.",
+        "phases": [
+          {
+            "id": "saute",
+            "label": "Saute Base",
+            "type": "prep",
+            "timerMin": 4
+          },
+          {
+            "id": "cook",
+            "label": "Pressure 10m",
+            "type": "peak",
+            "timerMin": 10
+          },
+          {
+            "id": "release",
+            "label": "10m NPR",
+            "type": "peak",
+            "timerMin": 10
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Saute Base",
+            "text": "Press SAUTE Medium with olive oil (no lid). Soften onion and garlic for 3–4 minutes until fragrant (do not brown garlic). Press CANCEL.",
+            "timerMin": 4
+          },
+          {
+            "phase": "Pressure 10m",
+            "text": "Pour 1.5 cups (350 ml) water or vegetable stock into the pot first to form a thin liquid floor. Add plum tomatoes (with juices), tomato purée, oregano, basil, sugar, salt, and pepper on top without stirring to the bottom.",
+            "timerMin": 1
+          },
+          {
+            "phase": "Pressure 10m",
+            "text": "Lock lid, button UP (Sealing), and run PRESSURE COOK High for 00:10.",
+            "timerMin": 10
+          },
+          {
+            "phase": "10m NPR",
+            "text": "Allow 10 minutes Natural Pressure Release, press Venting, and blend smooth. Optionally simmer 5 minutes on SAUTE Low to thicken further.",
+            "timerMin": 10
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "plum-tomatoes",
+        "name": "2 tins whole plum tomatoes (with juices, layered on top)",
+        "qty": 800,
+        "unit": "g",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "plum-tomatoes",
+            "label": "Tinned whole plum tomatoes (default)",
+            "name": "Tinned whole plum tomatoes (with juices)",
+            "mult": 1
+          },
+          {
+            "id": "fresh-tomatoes",
+            "label": "800 g ripe fresh tomatoes, quartered",
+            "name": "Ripe fresh tomatoes (quartered)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "stock",
+        "name": "Vegetable stock or water (350 ml thin liquid at bottom)",
+        "qty": 1.5,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 1.5,
+        "swaps": []
+      },
+      {
+        "id": "oil",
+        "name": "Extra-virgin olive oil",
+        "qty": 3,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "onion",
+        "name": "Onion (halved or diced) + 5 lightly smashed garlic cloves",
+        "qty": 1,
+        "unit": "medium",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "puree",
+        "name": "Tomato purée (paste)",
+        "qty": 2,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": []
+      },
+      {
+        "id": "herbs",
+        "name": "Dried oregano & basil + 1 tsp salt, 1 tsp sugar & ¼ tsp pepper",
+        "qty": 1.5,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      }
+    ]
+  },
+  {
+    "id": "basic-smart-pot-rice",
+    "title": "Basic Smart Pot Rice",
+    "category": "pasta-grains",
+    "categoryLabel": "Pasta & Grains",
+    "source": "Smart Pot 2 User Guide · Master Culinary Guide",
+    "summary": "Foolproof, separate, fluffy white Basmati or long-grain rice cooked using the Smart Pot 2's dedicated Low-Pressure RICE programme.",
+    "baseServings": 4,
+    "fillRule": "1/2 Max (Rice expands)",
+    "variations": [
+      {
+        "id": "rice-low-pressure",
+        "label": "Dedicated RICE Mode (1:1.25 Ratio)",
+        "program": "Rice",
+        "mode": "Low Pressure (40-50 kPa)",
+        "valve": "UP · Sealing",
+        "cookMinutes": 10,
+        "releaseMethod": "10m Natural Release",
+        "releaseDetail": "Do not skip the 10-minute Natural Pressure Release—it finishes steam absorption so grains stay separate.",
+        "frozenAdjustMin": 0,
+        "frozenSummary": "Dry pantry rice requires no thawing.",
+        "phases": [
+          {
+            "id": "rinse",
+            "label": "Rinse Rice",
+            "type": "prep",
+            "timerMin": 3
+          },
+          {
+            "id": "cook",
+            "label": "Rice 10m",
+            "type": "peak",
+            "timerMin": 10
+          },
+          {
+            "id": "release",
+            "label": "10m NPR",
+            "type": "peak",
+            "timerMin": 10
+          }
+        ],
+        "steps": [
+          {
+            "phase": "Rinse Rice",
+            "text": "Swirl the rice in cold water and drain 3–4 times until the water is mostly clear to remove excess surface starch.",
+            "timerMin": 3
+          },
+          {
+            "phase": "Rice 10m",
+            "text": "Add rinsed rice, 2.5 cups (600 ml) cold water, oil or butter, and salt to the inner pot. Stir gently once so no grains cling high up the sides.",
+            "timerMin": 1
+          },
+          {
+            "phase": "Rice 10m",
+            "text": "Lock Smart Lid and set release button UP (Sealing). Select RICE (defaults to Low Pressure to avoid overcooking tender grains; confirm 00:10) and press START.",
+            "timerMin": 10
+          },
+          {
+            "phase": "10m NPR",
+            "text": "Let the rice rest for 10 minutes Natural Pressure Release after the cycle ends. Press Venting if needed, open lid, and fluff with a fork.",
+            "timerMin": 10
+          }
+        ]
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "rice",
+        "name": "White Basmati or long-grain rice (rinsed until clear)",
+        "qty": 2,
+        "unit": "cups",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "rice",
+            "label": "White Basmati / long-grain (default)",
+            "name": "White Basmati or long-grain rice",
+            "mult": 1
+          },
+          {
+            "id": "jasmine",
+            "label": "Jasmine rice (1:1 ratio)",
+            "name": "Jasmine rice",
+            "mult": 1
+          },
+          {
+            "id": "brown",
+            "label": "Brown Basmati (use Pressure Cook High 20m)",
+            "name": "Brown Basmati rice (cook 20m High)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "water",
+        "name": "Cold water or light stock (600 ml thin liquid · 1:1.25 ratio)",
+        "qty": 2.5,
+        "unit": "cups",
+        "isLiquid": true,
+        "liquidCups": 2.5,
+        "swaps": [
+          {
+            "id": "water",
+            "label": "Cold water or light stock (default)",
+            "name": "Cold water or light stock (600 ml)",
+            "mult": 1
+          },
+          {
+            "id": "chicken-stock",
+            "label": "Chicken stock",
+            "name": "Chicken stock (600 ml)",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "fat",
+        "name": "Olive oil or butter (prevents sticking)",
+        "qty": 1,
+        "unit": "tbsp",
+        "isLiquid": false,
+        "swaps": [
+          {
+            "id": "fat",
+            "label": "Olive oil or butter (default)",
+            "name": "Olive oil or butter",
+            "mult": 1
+          },
+          {
+            "id": "ghee",
+            "label": "Ghee",
+            "name": "Ghee",
+            "mult": 1
+          }
+        ]
+      },
+      {
+        "id": "salt",
+        "name": "Fine sea salt",
+        "qty": 0.75,
+        "unit": "tsp",
+        "isLiquid": false,
+        "swaps": []
+      }
+    ]
+  }
+]
