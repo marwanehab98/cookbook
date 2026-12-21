@@ -1034,15 +1034,15 @@
     "title": "Classic Two-Stage Braised Beef Stew",
     "category": "meats-stews",
     "categoryLabel": "Meats & Stews",
-    "source": "Master Culinary & Engineering Guide",
+    "source": "Fast Classic Beef Stew (YouTube) · Smart Pot 2 User Guide",
     "sources": [
       {
-        "label": "Simply Happy Foodie",
-        "url": "https://www.simplyhappyfoodie.com/sandys-instant-pot-beef-stew/"
+        "label": "Fast Classic Beef Stew (YouTube)",
+        "url": "https://www.youtube.com/watch?v=wNMA0gUcMI0"
       },
       {
-        "label": "Smart Pot 2 User Guide",
-        "url": "https://manuals.plus/m/cb45f42358dcd7bdb1198289fc5a0de7ba706012252ff85111906d28acf7bd8f"
+        "label": "Nutricook Smart Pot 2 User Guide",
+        "url": "https://manuals.plus/m/e8941d268cdb9df4a2b409ed11bf84225ad7f346b9bb482083ebfb831dee505a"
       }
     ],
     "summary": "Uses 115–120°C collagen hydrolysis (30m) plus a separate 10m vegetable phase so beef is fall-apart tender and potatoes keep their shape.",
@@ -1427,8 +1427,8 @@
         "url": "http://nutricookindia.com/receipes.html"
       },
       {
-        "label": "Smart Pot 2 User Guide",
-        "url": "https://manuals.plus/m/cb45f42358dcd7bdb1198289fc5a0de7ba706012252ff85111906d28acf7bd8f"
+        "label": "Nutricook Smart Pot 2 User Guide",
+        "url": "https://manuals.plus/m/e8941d268cdb9df4a2b409ed11bf84225ad7f346b9bb482083ebfb831dee505a"
       }
     ],
     "summary": "Temper mustard seeds & curry leaves in coconut oil, simmer spiced onion-tomato masala, and fold in pressure-cooked quartered eggs.",
@@ -1613,7 +1613,7 @@
     "sources": [
       {
         "label": "Nutricook Smart Pot 2 User Guide",
-        "url": "https://manuals.plus/m/cb45f42358dcd7bdb1198289fc5a0de7ba706012252ff85111906d28acf7bd8f"
+        "url": "https://manuals.plus/m/e8941d268cdb9df4a2b409ed11bf84225ad7f346b9bb482083ebfb831dee505a"
       }
     ],
     "summary": "Official 15-minute calibration run for first-time Smart Pot 2 users to verify seal integrity, float valve rise, and Quick Release venting.",
@@ -3548,8 +3548,8 @@
     "source": "Smart Pot 2 Poultry & Pulse Braise Protocol",
     "sources": [
       {
-        "label": "Groupe SEB NutriCook Guide",
-        "url": "https://dam.groupeseb.com/m/c23a74a6e7274af4/original/15004136578-IFU.pdf"
+        "label": "IFU Nutricook SEB TEFAL 9L (Groupe SEB)",
+        "url": "https://dam.groupeseb.com/m/ce22f9f56c58ad7f/original/0004135696-IFU.pdf"
       }
     ],
     "summary": "Crisp-seared chicken thighs braised with creamy cannellini beans, tart dried cranberries, rosemary, and Dijon-tomato pan gravy.",
@@ -3953,11 +3953,11 @@
     "title": "Chicken Biryani",
     "category": "pasta-grains",
     "categoryLabel": "Pasta & Grains",
-    "source": "Master Culinary Guide · Cerita Dari Doha",
+    "source": "Nutricook Chicken Biryani (YouTube) · Nutricook Recipes",
     "sources": [
       {
-        "label": "Cerita Dari Doha",
-        "url": "https://www.youtube.com/c/CeritaDariDoha"
+        "label": "Nutricook Chicken Biryani (YouTube)",
+        "url": "https://www.youtube.com/watch?v=SHcDn_Pb5Uw"
       },
       {
         "label": "Nutricook Recipes",
@@ -4169,11 +4169,11 @@
     "title": "Lamb Biryani",
     "category": "pasta-grains",
     "categoryLabel": "Pasta & Grains",
-    "source": "Master Culinary Guide · Two-Stage Biryani Protocol",
+    "source": "Nutricook Lamb Biryani (YouTube) · Two-Stage Biryani Protocol",
     "sources": [
       {
-        "label": "Cerita Dari Doha",
-        "url": "https://www.youtube.com/c/CeritaDariDoha"
+        "label": "Nutricook Lamb Biryani (YouTube)",
+        "url": "https://www.youtube.com/watch?v=7Dtz-J4gZlQ"
       }
     ],
     "summary": "Two-stage Smart Pot 2 biryani so lamb turns butter-tender before layering saffron-kissed Basmati rice on top for a 6-minute final steam.",
@@ -4548,11 +4548,15 @@
     "title": "Chana Masala (Spiced Chickpeas)",
     "category": "meats-stews",
     "categoryLabel": "Meats & Stews",
-    "source": "Smart Pot 2 BEAN Programme Protocol",
+    "source": "Quick and easy Chana Masala in a Nutricook (YouTube) · Smart Pot 2 User Guide",
     "sources": [
       {
+        "label": "Quick and easy Chana Masala in a Nutricook (YouTube)",
+        "url": "https://www.youtube.com/watch?v=URXb2uulTwE"
+      },
+      {
         "label": "Nutricook Smart Pot 2 User Guide",
-        "url": "https://manuals.plus/m/cb45f42358dcd7bdb1198289fc5a0de7ba706012252ff85111906d28acf7bd8f"
+        "url": "https://manuals.plus/m/e8941d268cdb9df4a2b409ed11bf84225ad7f346b9bb482083ebfb831dee505a"
       }
     ],
     "summary": "Rich North Indian chickpeas cooked from dried (no overnight soak) or tinned in a tangy ginger-tomato masala with cumin, amchoor, and garam masala.",
@@ -4737,11 +4741,11 @@
     "title": "Chicken in Creamy Tomato Sauce",
     "category": "eggs-express",
     "categoryLabel": "Eggs & Quick Meals",
-    "source": "Smart Pot 2 Non-Stir Tomato Sauce Protocol",
+    "source": "Cuddles and Crumbs · Smart Pot 2 Non-Stir Tomato Sauce Protocol",
     "sources": [
       {
-        "label": "Simply Happy Foodie",
-        "url": "https://www.simplyhappyfoodie.com/instant-pot-butter-chicken/"
+        "label": "Cuddles and Crumbs",
+        "url": "https://cuddlesandcrumbs.com/2021/06/28/chicken-in-creamy-tomato-sauce/"
       }
     ],
     "summary": "Tender chicken simmered in a rich, velvety makhani-inspired tomato sauce layered to prevent Burn Notices and finished with butter and cream.",
@@ -5167,11 +5171,11 @@
     "title": "Easy Homemade Tomato Sauce",
     "category": "eggs-express",
     "categoryLabel": "Eggs & Quick Meals",
-    "source": "Smart Pot 2 Burn-Safe Tomato Reduction",
+    "source": "Nutricook Smart Pot Recipe (Manuals.plus) · Burn-Safe Tomato Reduction",
     "sources": [
       {
-        "label": "Simply Happy Foodie",
-        "url": "https://www.simplyhappyfoodie.com/instant-pot-marinara-fresh-tomato-sauce/"
+        "label": "Nutricook Easy Homemade Tomato Sauce (Manuals.plus)",
+        "url": "https://manuals.plus/video/d744ef79f5c2d620d6556b96ad0efd43a02da1a8d08a3a23ee00e29a8d48097b"
       }
     ],
     "summary": "A versatile batch-cook marinara and Egyptian-style salsah base using thin stock underneath tinned plum tomatoes so it never triggers a Burn Notice.",
@@ -5303,15 +5307,15 @@
     "title": "Basic Smart Pot Rice",
     "category": "pasta-grains",
     "categoryLabel": "Pasta & Grains",
-    "source": "Smart Pot 2 User Guide · Master Culinary Guide",
+    "source": "Trying Nutricook: How to Cook Rice (YouTube) · Smart Pot 2 User Guide",
     "sources": [
       {
-        "label": "Nutricook Smart Pot 2 User Guide",
-        "url": "https://manuals.plus/m/cb45f42358dcd7bdb1198289fc5a0de7ba706012252ff85111906d28acf7bd8f"
+        "label": "Trying Nutricook: How to Cook Rice (YouTube)",
+        "url": "https://www.youtube.com/watch?v=1TJx1z16ajY"
       },
       {
-        "label": "Simply Happy Foodie",
-        "url": "https://www.simplyhappyfoodie.com/instant-pot-white-rice/"
+        "label": "Nutricook Smart Pot 2 User Guide",
+        "url": "https://manuals.plus/m/e8941d268cdb9df4a2b409ed11bf84225ad7f346b9bb482083ebfb831dee505a"
       }
     ],
     "summary": "Foolproof, separate, fluffy white Basmati or long-grain rice cooked using the Smart Pot 2's dedicated Low-Pressure RICE programme.",

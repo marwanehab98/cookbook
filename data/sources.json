@@ -1,14 +1,8 @@
 [
   {
     "id": "nutricook-smart-pot-2-user-guide",
-    "label": "Nutricook Smart Pot 2 User Guide (NC-SP208K / SP204K)",
-    "url": "https://manuals.plus/m/cb45f42358dcd7bdb1198289fc5a0de7ba706012252ff85111906d28acf7bd8f",
-    "type": "manual"
-  },
-  {
-    "id": "nutricook-official-smart-pot",
-    "label": "Nutricook Official — Smart Pot Series",
-    "url": "https://nutricookworld.com/collections/smart-pot",
+    "label": "Nutricook Smart Pot 2 User Guide — Manuals.plus",
+    "url": "https://manuals.plus/m/e8941d268cdb9df4a2b409ed11bf84225ad7f346b9bb482083ebfb831dee505a",
     "type": "manual"
   },
   {
@@ -19,8 +13,8 @@
   },
   {
     "id": "groupe-seb-nutricook-ifu",
-    "label": "Groupe SEB NutriCook Instructions for Use (IFU)",
-    "url": "https://dam.groupeseb.com/m/c23a74a6e7274af4/original/15004136578-IFU.pdf",
+    "label": "IFU Nutricook SEB TEFAL 9L — Groupe SEB",
+    "url": "https://dam.groupeseb.com/m/ce22f9f56c58ad7f/original/0004135696-IFU.pdf",
     "type": "manual"
   },
   {
@@ -66,9 +60,9 @@
     "type": "recipe"
   },
   {
-    "id": "simply-happy-foodie-beef-stew",
-    "label": "Simply Happy Foodie — Instant Pot Beef Stew",
-    "url": "https://www.simplyhappyfoodie.com/sandys-instant-pot-beef-stew/",
+    "id": "youtube-fast-classic-beef-stew",
+    "label": "YouTube — Fast Classic Beef Stew Pressure Cooker Cooking Guide Step By Step",
+    "url": "https://www.youtube.com/watch?v=wNMA0gUcMI0",
     "type": "recipe"
   },
   {
@@ -108,9 +102,15 @@
     "type": "recipe"
   },
   {
-    "id": "cerita-dari-doha-smart-pot-biryani",
-    "label": "Cerita Dari Doha — Nutricook Smart Pot Biryani Series",
-    "url": "https://www.youtube.com/c/CeritaDariDoha",
+    "id": "youtube-nutricook-chicken-biryani",
+    "label": "YouTube — Nutricook: How to Cook Super Easy Chicken Biryani with Smart Pot 10 in 1",
+    "url": "https://www.youtube.com/watch?v=SHcDn_Pb5Uw",
+    "type": "recipe"
+  },
+  {
+    "id": "youtube-nutricook-lamb-biryani",
+    "label": "YouTube — Nutricook: Lamb Biryani",
+    "url": "https://www.youtube.com/watch?v=7Dtz-J4gZlQ",
     "type": "recipe"
   },
   {
@@ -120,9 +120,9 @@
     "type": "recipe"
   },
   {
-    "id": "simply-happy-foodie-butter-chicken",
-    "label": "Simply Happy Foodie — Instant Pot Creamy Tomato / Butter Chicken",
-    "url": "https://www.simplyhappyfoodie.com/instant-pot-butter-chicken/",
+    "id": "cuddles-and-crumbs-creamy-tomato-chicken",
+    "label": "Cuddles and Crumbs — Chicken in Creamy Tomato Sauce",
+    "url": "https://cuddlesandcrumbs.com/2021/06/28/chicken-in-creamy-tomato-sauce/",
     "type": "recipe"
   },
   {
@@ -132,15 +132,21 @@
     "type": "recipe"
   },
   {
-    "id": "simply-happy-foodie-marinara",
-    "label": "Simply Happy Foodie — Instant Pot Marinara Tomato Sauce",
-    "url": "https://www.simplyhappyfoodie.com/instant-pot-marinara-fresh-tomato-sauce/",
+    "id": "manuals-plus-nutricook-tomato-sauce",
+    "label": "Manuals.plus — Nutricook Smart Pot Recipe: Easy Homemade Tomato Sauce in a Pressure Cooker",
+    "url": "https://manuals.plus/video/d744ef79f5c2d620d6556b96ad0efd43a02da1a8d08a3a23ee00e29a8d48097b",
     "type": "recipe"
   },
   {
-    "id": "simply-happy-foodie-white-rice",
-    "label": "Simply Happy Foodie — Instant Pot White Rice",
-    "url": "https://www.simplyhappyfoodie.com/instant-pot-white-rice/",
+    "id": "youtube-trying-nutricook-rice",
+    "label": "YouTube — Trying Nutricook: Episode 1 How to cook rice using smart pot",
+    "url": "https://www.youtube.com/watch?v=1TJx1z16ajY",
+    "type": "recipe"
+  },
+  {
+    "id": "youtube-nutricook-chana-masala",
+    "label": "YouTube — Quick and easy Chana Masala in a Nutricook",
+    "url": "https://www.youtube.com/watch?v=URXb2uulTwE",
     "type": "recipe"
   }
 ]
