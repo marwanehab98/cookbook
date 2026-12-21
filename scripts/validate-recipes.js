@@ -7,6 +7,7 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const RECIPES_PATH = path.join(ROOT, 'data', 'recipes.json');
 const HARDWARE_PATH = path.join(ROOT, 'data', 'hardware.json');
+const SOURCES_PATH = path.join(ROOT, 'data', 'sources.json');
 
 const CATEGORY_LABELS = {
   'pasta-grains': 'Pasta & Grains',
@@ -15,6 +16,7 @@ const CATEGORY_LABELS = {
   'setup': 'Setup & Calibration'
 };
 
+const ALLOWED_SOURCE_TYPES = new Set(['manual', 'recipe', 'recipe-collection', 'guide']);
 const REQUIRED_TROUBLESHOOT_KEYS = ['burn', 'deglaze', 'seal', 'release'];
 const KEBAB_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
@@ -32,8 +34,19 @@ function isFiniteNumber(v) {
   return typeof v === 'number' && Number.isFinite(v);
 }
 
+function isValidHttpUrl(v) {
+  if (!isNonEmptyString(v)) return false;
+  try {
+    const parsed = new URL(v.trim());
+    return parsed.protocol === 'http:' || parsed.protocol === 'https:';
+  } catch (err) {
+    return false;
+  }
+}
+
 let recipes;
 let hardware;
+let sources;
 
 try {
   recipes = JSON.parse(fs.readFileSync(RECIPES_PATH, 'utf8'));
@@ -47,6 +60,45 @@ try {
 } catch (err) {
   console.error(`Failed to read/parse data/hardware.json: ${err.message}`);
   process.exit(1);
+}
+
+try {
+  sources = JSON.parse(fs.readFileSync(SOURCES_PATH, 'utf8'));
+} catch (err) {
+  console.error(`Failed to read/parse data/sources.json: ${err.message}`);
+  process.exit(1);
+}
+
+if (!Array.isArray(sources) || sources.length === 0) {
+  fail('data/sources.json must be a non-empty array.');
+} else {
+  const seenSourceIds = new Set();
+  const seenSourceUrls = new Set();
+  sources.forEach((src, sIdx) => {
+    const sLabel = src && src.id ? `source "${src.id}"` : `sources[${sIdx}]`;
+    if (!src || typeof src !== 'object' || Array.isArray(src)) {
+      fail(`${sLabel}: must be an object.`);
+      return;
+    }
+    if (!isNonEmptyString(src.id) || !KEBAB_RE.test(src.id)) {
+      fail(`${sLabel}: id must be a non-empty kebab-case string.`);
+    } else if (seenSourceIds.has(src.id)) {
+      fail(`${sLabel}: duplicate source id "${src.id}".`);
+    } else {
+      seenSourceIds.add(src.id);
+    }
+    if (!isNonEmptyString(src.label)) fail(`${sLabel}: missing non-empty label.`);
+    if (!isValidHttpUrl(src.url)) {
+      fail(`${sLabel}: url "${src.url}" must be a valid http:// or https:// URL.`);
+    } else if (seenSourceUrls.has(src.url)) {
+      fail(`${sLabel}: duplicate source url "${src.url}".`);
+    } else {
+      seenSourceUrls.add(src.url);
+    }
+    if (!ALLOWED_SOURCE_TYPES.has(src.type)) {
+      fail(`${sLabel}: invalid type "${src.type}". Allowed: ${Array.from(ALLOWED_SOURCE_TYPES).join(', ')}.`);
+    }
+  });
 }
 
 if (!Array.isArray(recipes) || recipes.length === 0) {
@@ -77,6 +129,22 @@ if (!Array.isArray(recipes) || recipes.length === 0) {
     }
 
     if (!isNonEmptyString(recipe.source)) fail(`${label}: missing non-empty source.`);
+    if (!Array.isArray(recipe.sources) || recipe.sources.length === 0) {
+      fail(`${label}: sources must be a non-empty array of { label, url? } objects.`);
+    } else {
+      recipe.sources.forEach((s, srcIdx) => {
+        const srcLabel = `${label}.sources[${srcIdx}]`;
+        if (!s || typeof s !== 'object' || Array.isArray(s)) {
+          fail(`${srcLabel}: must be an object.`);
+          return;
+        }
+        if (!isNonEmptyString(s.label)) fail(`${srcLabel}: missing non-empty label.`);
+        if (s.url !== undefined && !isValidHttpUrl(s.url)) {
+          fail(`${srcLabel}: url "${s.url}" must be a valid http:// or https:// URL when provided.`);
+        }
+      });
+    }
+
     if (!isNonEmptyString(recipe.summary)) fail(`${label}: missing non-empty summary.`);
     if (!isFiniteNumber(recipe.baseServings) || recipe.baseServings < 1) {
       fail(`${label}: baseServings must be a number >= 1.`);
@@ -193,5 +261,4 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-const presetCount = hardware.presets.length;
-console.log(`Validation passed: ${recipes.length} recipes and ${presetCount} presets OK.`);
+console.log(`Validation passed: ${recipes.length} recipes, ${sources.length} source URLs, and ${hardware.presets.length} presets OK.`);

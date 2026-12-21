@@ -4,23 +4,27 @@
 let RECIPES = [];
 let SMARTPOT_PRESETS = [];
 let TROUBLESHOOT_TOPICS = {};
+let SOURCES_REGISTRY = [];
 const STORAGE_KEY = `nutricook_smartpot2_cookbook_v1`;
 
 async function loadCookbookData() {
-  const [recipesRes, hardwareRes] = await Promise.all([
+  const [recipesRes, hardwareRes, sourcesRes] = await Promise.all([
     fetch(`./data/recipes.json`, { cache: `no-cache` }),
-    fetch(`./data/hardware.json`, { cache: `no-cache` })
+    fetch(`./data/hardware.json`, { cache: `no-cache` }),
+    fetch(`./data/sources.json`, { cache: `no-cache` }).catch(function () { return null; })
   ]);
   if (!recipesRes.ok || !hardwareRes.ok) {
     throw new Error(`HTTP error loading cookbook data (${recipesRes.status}, ${hardwareRes.status})`);
   }
   const recipesData = await recipesRes.json();
   const hardwareData = await hardwareRes.json();
+  const sourcesData = (sourcesRes && sourcesRes.ok) ? await sourcesRes.json() : [];
   RECIPES = Array.isArray(recipesData) ? recipesData : [];
   SMARTPOT_PRESETS = (hardwareData && Array.isArray(hardwareData.presets)) ? hardwareData.presets : [];
   TROUBLESHOOT_TOPICS = (hardwareData && hardwareData.troubleshootTopics && typeof hardwareData.troubleshootTopics === `object`)
     ? hardwareData.troubleshootTopics
     : {};
+  SOURCES_REGISTRY = Array.isArray(sourcesData) ? sourcesData : [];
 }
 
 // =========================================================================
@@ -164,6 +168,121 @@ function refreshIcons() {
   }
 }
 
+function sanitizeExternalUrl(rawUrl) {
+  if (typeof rawUrl !== `string` || !rawUrl.trim()) return null;
+  try {
+    const parsed = new URL(rawUrl.trim());
+    if (parsed.protocol === `http:` || parsed.protocol === `https:`) {
+      return parsed.href;
+    }
+  } catch (err) {
+    // Reject invalid or non-HTTP(S) URLs
+  }
+  return null;
+}
+
+function populateRecipeSources(containerEl, recipe, includePrefix) {
+  if (!containerEl || !recipe) return;
+  containerEl.textContent = ``;
+  containerEl.classList.add(`source-links-wrap`);
+
+  if (includePrefix) {
+    const prefix = document.createElement(`span`);
+    prefix.className = `mono-label`;
+    prefix.textContent = `Original Source:`;
+    containerEl.appendChild(prefix);
+  }
+
+  const entries = Array.isArray(recipe.sources) && recipe.sources.length > 0
+    ? recipe.sources
+    : (recipe.source ? [{ label: recipe.source }] : []);
+
+  entries.forEach(function (src) {
+    if (!src || !src.label) return;
+    const safeHref = sanitizeExternalUrl(src.url);
+    if (safeHref) {
+      const link = document.createElement(`a`);
+      link.className = `source-link`;
+      link.href = safeHref;
+      link.target = `_blank`;
+      link.rel = `noopener noreferrer`;
+      link.setAttribute(`aria-label`, `${src.label} — original source for ${recipe.title} (opens in new tab)`);
+      const labelSpan = document.createElement(`span`);
+      labelSpan.textContent = src.label;
+      const arrowSpan = document.createElement(`span`);
+      arrowSpan.setAttribute(`aria-hidden`, `true`);
+      arrowSpan.textContent = `↗`;
+      link.appendChild(labelSpan);
+      link.appendChild(arrowSpan);
+      containerEl.appendChild(link);
+    } else {
+      const tag = document.createElement(`span`);
+      tag.className = `mono-label`;
+      tag.style.textTransform = `none`;
+      tag.style.letterSpacing = `0`;
+      tag.textContent = src.label;
+      containerEl.appendChild(tag);
+    }
+  });
+}
+
+function renderSourcesFooter() {
+  const wrap = document.getElementById(`sources-directory-wrap`);
+  if (!wrap) return;
+  wrap.textContent = ``;
+
+  const seenUrls = new Set();
+  const combined = [];
+
+  SOURCES_REGISTRY.forEach(function (item) {
+    if (!item || !item.label) return;
+    const safeHref = sanitizeExternalUrl(item.url);
+    if (safeHref) {
+      if (seenUrls.has(safeHref)) return;
+      seenUrls.add(safeHref);
+      combined.push({ label: item.label, url: safeHref });
+    }
+  });
+
+  RECIPES.forEach(function (r) {
+    if (!Array.isArray(r.sources)) return;
+    r.sources.forEach(function (src) {
+      if (!src || !src.label) return;
+      const safeHref = sanitizeExternalUrl(src.url);
+      if (safeHref && !seenUrls.has(safeHref)) {
+        seenUrls.add(safeHref);
+        combined.push({ label: `${src.label} (${r.title})`, url: safeHref });
+      }
+    });
+  });
+
+  if (combined.length === 0) return;
+
+  const list = document.createElement(`ul`);
+  list.className = `sources-directory`;
+  list.setAttribute(`role`, `list`);
+
+  combined.forEach(function (entry) {
+    const li = document.createElement(`li`);
+    const link = document.createElement(`a`);
+    link.className = `source-link`;
+    link.href = entry.url;
+    link.target = `_blank`;
+    link.rel = `noopener noreferrer`;
+    const labelSpan = document.createElement(`span`);
+    labelSpan.textContent = entry.label;
+    const arrowSpan = document.createElement(`span`);
+    arrowSpan.setAttribute(`aria-hidden`, `true`);
+    arrowSpan.textContent = `↗`;
+    link.appendChild(labelSpan);
+    link.appendChild(arrowSpan);
+    li.appendChild(link);
+    list.appendChild(li);
+  });
+
+  wrap.appendChild(list);
+}
+
 // =========================================================================
 // 5. RECIPE BROWSER RENDER & FILTERS
 // =========================================================================
@@ -192,7 +311,10 @@ function renderRecipeGrid() {
     const catMatch = appState.categoryFilter === `all` || r.category === appState.categoryFilter;
     if (!catMatch) return false;
     if (!appState.searchQuery) return true;
-    const hay = `${r.title} ${r.summary} ${r.source} ${r.ingredients.map(function (i) { return i.name; }).join(` `)}`.toLowerCase();
+    const extraSources = Array.isArray(r.sources)
+      ? r.sources.map(function (s) { return `${s.label || ``} ${s.url || ``}`; }).join(` `)
+      : ``;
+    const hay = `${r.title} ${r.summary} ${r.source} ${extraSources} ${r.ingredients.map(function (i) { return i.name; }).join(` `)}`.toLowerCase();
     return hay.indexOf(appState.searchQuery) !== -1;
   });
 
@@ -217,6 +339,7 @@ function renderRecipeGrid() {
           <span class="badge badge-ochre">${primaryVar.program} · ${primaryVar.cookMinutes}m</span>
           <span class="badge badge-neutral">${r.variations.length} variation${r.variations.length > 1 ? `s` : ``}</span>
         </div>
+        <div class="recipe-card-sources" data-recipe-sources="${r.id}"></div>
         <div class="recipe-card-meta">
           <button type="button" class="btn btn-sm ${isActive ? `btn-primary` : `btn-secondary`}" style="width: 100%;" onclick="selectRecipe('${r.id}')">
             ${isActive ? `Active in Workbench` : `Open in Workbench`}
@@ -225,6 +348,11 @@ function renderRecipeGrid() {
       </article>
     `;
   }).join(``);
+
+  filtered.forEach(function (r) {
+    const srcWrap = grid.querySelector(`[data-recipe-sources="${r.id}"]`);
+    if (srcWrap) populateRecipeSources(srcWrap, r, false);
+  });
 }
 
 function clearRecipeFilters() {
@@ -356,7 +484,7 @@ function renderWorkbench() {
   const sumEl = document.getElementById(`wb-recipe-summary`);
   const potBadge = document.getElementById(`wb-pot-badge`);
   if (catBadge) catBadge.textContent = recipe.categoryLabel;
-  if (srcBadge) srcBadge.textContent = `Source: ${recipe.source}`;
+  if (srcBadge) populateRecipeSources(srcBadge, recipe, true);
   if (titleEl) titleEl.textContent = recipe.title;
   if (sumEl) sumEl.textContent = recipe.summary;
   if (potBadge) potBadge.textContent = `${appState.potSize} Pot`;
@@ -991,6 +1119,14 @@ function exportActiveRecipeTxt() {
   let out = `NUTRICOOK SMART POT 2 (${appState.potSize}) — SCALED RECIPE\n`;
   out += `==========================================================\n`;
   out += `${recipe.title} (${variation.label})\n`;
+  if (Array.isArray(recipe.sources) && recipe.sources.length > 0) {
+    const formattedSources = recipe.sources.map(function (s) {
+      return s.url ? `${s.label} (${s.url})` : s.label;
+    }).join(` | `);
+    out += `Original Source: ${formattedSources}\n`;
+  } else if (recipe.source) {
+    out += `Original Source: ${recipe.source}\n`;
+  }
   out += `Scale: ${appState.scale}x (${people} People) | State: ${appState.isFrozen ? `From Frozen` : `Thawed / Fresh`}\n`;
   out += `Program: ${variation.program} | Mode: ${variation.mode} | Valve: ${variation.valve}\n`;
   out += `Cook Time: ${variation.cookMinutes + (appState.isFrozen ? variation.frozenAdjustMin : 0)} min | Release: ${variation.releaseMethod}\n\n`;
@@ -1091,6 +1227,7 @@ async function initApp() {
   setTroubleshootTopic(appState.troubleshootTopic || `burn`);
   renderMarketList();
   renderControlExplorer();
+  renderSourcesFooter();
   refreshIcons();
 
   if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {

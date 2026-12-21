@@ -1,10 +1,31 @@
-# Recipe JSON Schema Reference
+# Recipe & Source JSON Schema Reference
 
-All recipes live in [`data/recipes.json`](data/recipes.json) as a JSON array. Validate every edit with:
+All recipes live in [`data/recipes.json`](data/recipes.json) and the master source URL registry lives in [`data/sources.json`](data/sources.json). Validate every edit with:
 
 ```bash
 node scripts/validate-recipes.js
 ```
+
+## Source Registry (`data/sources.json`)
+
+Every external recipe URL, manual, or guide used in the cookbook should have an entry in `data/sources.json`:
+
+```json
+{
+  "id": "example-chickpea-stew-blog",
+  "label": "Author / Site — Original Recipe Title",
+  "url": "https://example.com/spiced-chickpea-stew/",
+  "type": "recipe"
+}
+```
+
+Allowed `type` values: `"recipe"`, `"recipe-collection"`, `"manual"`, `"guide"`.
+
+## Per-Recipe Source Attribution (`source` & `sources`)
+
+Every recipe in `data/recipes.json` MUST include both:
+- `source`: concise text credit (used for search and plain-text summaries).
+- `sources`: non-empty array of `{ "label": "...", "url": "https://..." }` objects. Every item with an `http://` or `https://` `url` renders automatically as a clickable external link on the recipe card, in the Workbench header, in `.txt` exports, and in the Grounded Source Material footer. (`url` may be omitted only for offline notes without a web URL.)
 
 ## Valid Categories (`category` → `categoryLabel`)
 
@@ -48,7 +69,13 @@ Only thin water-based liquids (`water`, `broth`, `stock`) should set `isLiquid: 
   "title": "Spiced Chickpea Tomato Stew",
   "category": "meats-stews",
   "categoryLabel": "Meats & Stews",
-  "source": "Author / Blog Name or URL",
+  "source": "Author / Site Name",
+  "sources": [
+    {
+      "label": "Author / Site Name",
+      "url": "https://example.com/spiced-chickpea-stew/"
+    }
+  ],
   "summary": "One-sentence description shown on the recipe card and workbench header.",
   "baseServings": 4,
   "fillRule": "2/3 Max (Non-foaming stew)",
@@ -138,6 +165,6 @@ Only thin water-based liquids (`water`, `broth`, `stock`) should set `isLiquid: 
 
 ## Notes
 
-- Every recipe `id` must be unique kebab-case (`a-z`, `0-9`, hyphens).
+- Every recipe `id` and source `id` must be unique kebab-case (`a-z`, `0-9`, hyphens).
 - In `swaps`, include the default ingredient as the first entry with `id` matching the parent ingredient's `id`. Optional fields `mult` (default `1`) and `unitOverride` adjust the scaled quantity when swapped.
 - Optional `frozenText` on a step replaces `text` when the user toggles **From Frozen** in the Workbench.

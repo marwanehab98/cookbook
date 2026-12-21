@@ -8,9 +8,18 @@ These files are **LOCKED**:
 - `app.js`
 - `data/hardware.json`
 
-When adding, updating, or removing recipes (from URLs, PDFs, photos, Gemini Notebook notes, or pasted text), **ONLY edit `data/recipes.json`**. Do NOT modify HTML, CSS, JavaScript, or hardware reference files unless the user explicitly requests a UI, layout, feature, or hardware-reference change.
+When adding, updating, or removing recipes or source links (from URLs, PDFs, photos, Gemini Notebook notes, or pasted text), **ONLY edit `data/recipes.json` and `data/sources.json`**. Do NOT modify HTML, CSS, JavaScript, or hardware reference files unless the user explicitly requests a UI, layout, feature, or hardware-reference change.
 
-## 2. Nutricook Smart Pot 2 (NC-SP208K) Adaptation Rules
+## 2. Recipe URL & Source Attribution Rule (Mandatory)
+
+Whenever the user gives a URL containing a recipe (or asks to add/update source URLs):
+1. Read/extract the recipe and site/author title from the provided URL.
+2. Add the URL to [`data/sources.json`](data/sources.json) (`id`, `label`, `url`, `type: "recipe"`) if that URL is not already listed.
+3. Add the adapted recipe to [`data/recipes.json`](data/recipes.json) with **both**:
+   - `source`: human-readable site/author credit string, and
+   - `sources`: `[{ "label": "<Site or Recipe Source>", "url": "<exact URL>" }]` so the app renders clickable links to the original source on the recipe card, in the Workbench header, in `.txt` exports, and in the footer directory.
+
+## 3. Nutricook Smart Pot 2 (NC-SP208K) Adaptation Rules
 
 Always adapt incoming recipes to the Nutricook Smart Pot 2 using these mandatory rules (also read `RECIPE_SCHEMA.md`):
 
@@ -20,14 +29,14 @@ Always adapt incoming recipes to the Nutricook Smart Pot 2 using these mandatory
 4. **Exact Console Presets & Venting:** Use exact Smart Pot 2 preset names: `Pressure Cook`, `Soup`, `Meat`, `Bean`, `Rice` (Low `40-50 kPa`), `Oatmeal`, `Steam`, `Sauté`, `Slow Cook`, `Yogurt`, `Sous Vide`. Pressure programs use `UP · Sealing`; `Slow Cook`/`Yogurt`/`Sous Vide` use `DOWN · Venting`; `Sauté` uses `NO LID ALLOWED`.
 5. **Variations, Frozen Support & Swaps:** Include practical `variations` when relevant (e.g., stovetop-adapted vs. express), include `frozenAdjustMin`, `frozenSummary`, and per-step `frozenText` for **Thawed vs. From Frozen** cooking, and populate practical `swaps` on key ingredients (default entry first).
 
-## 3. Mandatory Validation & Publish Workflow
+## 4. Mandatory Validation & Publish Workflow
 
-After editing `data/recipes.json`:
+After editing `data/recipes.json` and `data/sources.json`:
 
-1. Ensure the entry follows `RECIPE_SCHEMA.md` (unique kebab-case `id`, valid `category` + matching `categoryLabel`, positive `qty`, `source` credit).
+1. Ensure entries follow `RECIPE_SCHEMA.md` (unique kebab-case `id`, valid `category` + matching `categoryLabel`, positive `qty`, `source` + `sources` with valid `http(s)` URLs).
 2. Run:
    ```bash
    node scripts/validate-recipes.js
    ```
    Fix any reported errors before committing.
-3. Commit **only** `data/recipes.json` (plus any files the user explicitly asked to change) and push to `origin main` so GitHub Pages updates automatically.
+3. Commit **only** `data/recipes.json` and `data/sources.json` (plus any files the user explicitly asked to change) and push to `origin main` so GitHub Pages updates automatically.

@@ -5,6 +5,20 @@
     "category": "pasta-grains",
     "categoryLabel": "Pasta & Grains",
     "source": "Frieda Loves Bread · $5 Dinners · r/EatCheapAndHealthy",
+    "sources": [
+      {
+        "label": "Frieda Loves Bread",
+        "url": "https://www.friedalovesbread.com/2016/09/pressure-cooker-one-pot-meat-spaghetti.html"
+      },
+      {
+        "label": "$5 Dinners",
+        "url": "https://www.5dollardinners.com/instant-pot-spaghetti/"
+      },
+      {
+        "label": "r/EatCheapAndHealthy",
+        "url": "https://www.reddit.com/r/EatCheapAndHealthy/comments/y4nbyn/15minute_one_pot_spaghetti_instant_pot_or_stovetop/"
+      }
+    ],
     "summary": "Crisscrossed spaghetti pressure-cooked right in seasoned broth with layered marinara on top to prevent scorching.",
     "baseServings": 4,
     "fillRule": "1/2 Max (Pasta expands & foams)",
@@ -279,6 +293,12 @@
     "category": "pasta-grains",
     "categoryLabel": "Pasta & Grains",
     "source": "Addicted to Tahini · Research Report",
+    "sources": [
+      {
+        "label": "Addicted to Tahini",
+        "url": "https://addictedtotahini.com/instant-pot-lebanese-vermicelli-rice/"
+      }
+    ],
     "summary": "Toasted golden vermicelli pasta simmered with fragrant soaked Basmati rice, olive oil, parsley, and toasted nuts.",
     "baseServings": 4,
     "fillRule": "1/2 Max (Rice expands)",
@@ -546,6 +566,12 @@
     "category": "pasta-grains",
     "categoryLabel": "Pasta & Grains",
     "source": "Paint The Kitchen Red · Research Report",
+    "sources": [
+      {
+        "label": "Paint The Kitchen Red",
+        "url": "https://www.paintthekitchenred.com/instant-pot-mujadara-rice-and-lentils/"
+      }
+    ],
     "summary": "Budget-friendly Middle Eastern comfort dish combining brown lentils, rice, cumin, coriander, cinnamon, and deeply caramelized onions.",
     "baseServings": 4,
     "fillRule": "1/2 Max (Lentils & rice expand)",
@@ -778,6 +804,16 @@
     "category": "eggs-express",
     "categoryLabel": "Eggs & Quick Meals",
     "source": "Green Healthy Cooking · NutriCook Cookbook",
+    "sources": [
+      {
+        "label": "Green Healthy Cooking",
+        "url": "https://greenhealthycooking.com/instant-pot-chicken-and-rice/"
+      },
+      {
+        "label": "Nutricook Cookbook",
+        "url": "http://nutricookindia.com/receipes.html"
+      }
+    ],
     "summary": "Juicy chicken and fluffy seasoned rice cooked in one stainless pot with aromatics, bell peppers, carrots, and bright lime-herb finish.",
     "baseServings": 4,
     "fillRule": "1/2 Max (Rice expands)",
@@ -999,6 +1035,16 @@
     "category": "meats-stews",
     "categoryLabel": "Meats & Stews",
     "source": "Master Culinary & Engineering Guide",
+    "sources": [
+      {
+        "label": "Simply Happy Foodie",
+        "url": "https://www.simplyhappyfoodie.com/sandys-instant-pot-beef-stew/"
+      },
+      {
+        "label": "Smart Pot 2 User Guide",
+        "url": "https://manuals.plus/m/cb45f42358dcd7bdb1198289fc5a0de7ba706012252ff85111906d28acf7bd8f"
+      }
+    ],
     "summary": "Uses 115–120°C collagen hydrolysis (30m) plus a separate 10m vegetable phase so beef is fall-apart tender and potatoes keep their shape.",
     "baseServings": 6,
     "fillRule": "2/3 Max (Standard stew line)",
@@ -1230,6 +1276,12 @@
     "category": "meats-stews",
     "categoryLabel": "Meats & Stews",
     "source": "Anna Cooking Concept · Master Culinary Guide",
+    "sources": [
+      {
+        "label": "Anna Cooking Concept",
+        "url": "https://annacookingconcept.com/smart-pot-cherry-citrus-braised-lamb-shanks/"
+      }
+    ],
     "summary": "Fall-off-the-bone lamb shanks braised in tart cherry and bright citrus juices under 70–80 kPa pressure in under an hour.",
     "baseServings": 4,
     "fillRule": "2/3 Max (Meat braise)",
@@ -1369,6 +1421,16 @@
     "category": "eggs-express",
     "categoryLabel": "Eggs & Quick Meals",
     "source": "NUTRICOOK Source Excerpt · Smart Pot User Guide",
+    "sources": [
+      {
+        "label": "Nutricook Recipes",
+        "url": "http://nutricookindia.com/receipes.html"
+      },
+      {
+        "label": "Smart Pot 2 User Guide",
+        "url": "https://manuals.plus/m/cb45f42358dcd7bdb1198289fc5a0de7ba706012252ff85111906d28acf7bd8f"
+      }
+    ],
     "summary": "Temper mustard seeds & curry leaves in coconut oil, simmer spiced onion-tomato masala, and fold in pressure-cooked quartered eggs.",
     "baseServings": 3,
     "fillRule": "2/3 Max (or Steam Rack)",
@@ -1548,6 +1610,12 @@
     "category": "setup",
     "categoryLabel": "Setup & Calibration",
     "source": "Nutricook Smart Pot 2 User Guide",
+    "sources": [
+      {
+        "label": "Nutricook Smart Pot 2 User Guide",
+        "url": "https://manuals.plus/m/cb45f42358dcd7bdb1198289fc5a0de7ba706012252ff85111906d28acf7bd8f"
+      }
+    ],
     "summary": "Official 15-minute calibration run for first-time Smart Pot 2 users to verify seal integrity, float valve rise, and Quick Release venting.",
     "baseServings": 1,
     "fillRule": "Water Test (3 cups / 750 ml)",
@@ -1631,6 +1699,12 @@
     "category": "eggs-express",
     "categoryLabel": "Eggs & Quick Meals",
     "source": "NUTRICOOK Source Excerpt · Sauté Open-Pot",
+    "sources": [
+      {
+        "label": "Nutricook Recipes (Rava Pakora)",
+        "url": "http://nutricookindia.com/receipes.html"
+      }
+    ],
     "summary": "Spiced semolina (rava) and curd batter with green chillies, curry leaves, and onions fried crisp in open-pot Sauté mode (never under pressure!).",
     "baseServings": 4,
     "fillRule": "OPEN LID ONLY (Never fry under pressure)",
@@ -1745,6 +1819,12 @@
     "category": "pasta-grains",
     "categoryLabel": "Pasta & Grains",
     "source": "Happily Hafsa · Egyptian Pantry Research Report",
+    "sources": [
+      {
+        "label": "Happily Hafsa",
+        "url": "https://www.happilyhafsa.com/instantpotkoshari/"
+      }
+    ],
     "summary": "Egypt's beloved comfort dish—brown lentils, rice, elbow macaroni, and tangy garlic-vinegar tomato sauce—layer-cooked in one pot.",
     "baseServings": 6,
     "fillRule": "1/2 Max (Lentils, rice & macaroni expand)",
@@ -2055,6 +2135,12 @@
     "category": "meats-stews",
     "categoryLabel": "Meats & Stews",
     "source": "Vidhya's Home Cooking · Egyptian Staples Report",
+    "sources": [
+      {
+        "label": "Vidhya's Home Cooking",
+        "url": "https://www.vidhyashomecooking.com/instant-pot-shorbat-adas-adis-soup-middle-eastern-lentil-soup/"
+      }
+    ],
     "summary": "Bright golden Middle Eastern and Egyptian red lentil soup infused with toasted cumin, turmeric, garlic, and fresh lemon juice.",
     "baseServings": 4,
     "fillRule": "1/2 Max (Red lentils foam when boiling)",
@@ -2253,6 +2339,12 @@
     "category": "meats-stews",
     "categoryLabel": "Meats & Stews",
     "source": "Umami Recipes · Egyptian Staples Report",
+    "sources": [
+      {
+        "label": "Umami Recipes",
+        "url": "https://www.umami.recipes/recipe/ARCpjTsJirnNbzuzlymA"
+      }
+    ],
     "summary": "No overnight soak needed—two-stage Smart Pot 2 pressure cooking transforms dried fava beans into creamy Egyptian breakfast foul.",
     "baseServings": 6,
     "fillRule": "1/2 Max (Dried beans expand & foam)",
@@ -2426,6 +2518,12 @@
     "category": "meats-stews",
     "categoryLabel": "Meats & Stews",
     "source": "The National Smart Pot Review",
+    "sources": [
+      {
+        "label": "The National Smart Pot Review",
+        "url": "https://www.thenationalnews.com/lifestyle/food/review-why-the-nutricook-smart-pot-is-a-smart-move-for-your-kitchen-1.883651"
+      }
+    ],
     "summary": "A classic Lebanese vegan bazella stew—sweet green peas, carrots, tomato purée, and aromatic seven-spice—paired with Smart Pot vermicelli rice.",
     "baseServings": 4,
     "fillRule": "2/3 Max (Stew) · 1/2 Max (Rice)",
@@ -2606,6 +2704,12 @@
     "category": "pasta-grains",
     "categoryLabel": "Pasta & Grains",
     "source": "SpeakingAloud Chicken Pulao Recipe",
+    "sources": [
+      {
+        "label": "SpeakingAloud",
+        "url": "https://speakingaloud.in/chicken-pulao-recipe/"
+      }
+    ],
     "summary": "Bengali-style caramelised onion (birista) chicken pulao infused with black & green cardamom, star anise, mustard oil, ghee, cashews, and raisins.",
     "baseServings": 3,
     "fillRule": "1/2 Max (Basmati rice expands)",
@@ -2826,6 +2930,12 @@
     "category": "pasta-grains",
     "categoryLabel": "Pasta & Grains",
     "source": "Smart Pot 2 Pressure Risotto Protocol",
+    "sources": [
+      {
+        "label": "Groupe SEB / T-fal Multicook Guide",
+        "url": "https://dam.groupeseb.com/m/6ff7b36b74cf4dbb/original/T-fal_Multicook_-_Grains_1520008054_RB_LR-pdf.pdf"
+      }
+    ],
     "summary": "Zero constant stirring—velvety Arborio risotto infused with earthy porcini soaking liquor, browned wild mushrooms, thyme, and Parmesan.",
     "baseServings": 4,
     "fillRule": "1/2 Max (Arborio rice & starch foam)",
@@ -3044,6 +3154,12 @@
     "category": "pasta-grains",
     "categoryLabel": "Pasta & Grains",
     "source": "Smart Pot 2 Non-Stir Pasta Protocol",
+    "sources": [
+      {
+        "label": "Groupe SEB / T-fal Multicook Guide",
+        "url": "https://dam.groupeseb.com/m/6ff7b36b74cf4dbb/original/T-fal_Multicook_-_Grains_1520008054_RB_LR-pdf.pdf"
+      }
+    ],
     "summary": "Hearty whole-wheat fusilli spirals coated in a spiced Madras curry chicken tomato sauce, finished with wilted spinach and cooling yoghurt.",
     "baseServings": 4,
     "fillRule": "1/2 Max (Pasta expands & foams)",
@@ -3277,6 +3393,12 @@
     "category": "meats-stews",
     "categoryLabel": "Meats & Stews",
     "source": "Smart Pot 2 Soup & Spiced Pulse Protocols",
+    "sources": [
+      {
+        "label": "Groupe SEB / T-fal Multicook Guide",
+        "url": "https://dam.groupeseb.com/m/6ff7b36b74cf4dbb/original/T-fal_Multicook_-_Grains_1520008054_RB_LR-pdf.pdf"
+      }
+    ],
     "summary": "Silky spiced red lentil velouté perfumed with whole star anise, fresh ginger, carrots, and a swirl of coconut cream.",
     "baseServings": 4,
     "fillRule": "1/2 Max (Red lentils foam when boiling)",
@@ -3424,6 +3546,12 @@
     "category": "meats-stews",
     "categoryLabel": "Meats & Stews",
     "source": "Smart Pot 2 Poultry & Pulse Braise Protocol",
+    "sources": [
+      {
+        "label": "Groupe SEB NutriCook Guide",
+        "url": "https://dam.groupeseb.com/m/c23a74a6e7274af4/original/15004136578-IFU.pdf"
+      }
+    ],
     "summary": "Crisp-seared chicken thighs braised with creamy cannellini beans, tart dried cranberries, rosemary, and Dijon-tomato pan gravy.",
     "baseServings": 4,
     "fillRule": "2/3 Max (Braise)",
@@ -3622,6 +3750,12 @@
     "category": "meats-stews",
     "categoryLabel": "Meats & Stews",
     "source": "NUTRICOOK · South Asian Smart Pot Korma Protocol",
+    "sources": [
+      {
+        "label": "Nutricook Recipes (Chicken Korma)",
+        "url": "http://nutricookindia.com/receipes.html"
+      }
+    ],
     "summary": "Silky royal-style korma thickened naturally with soaked white poppy seeds and cashews, scented with green cardamom and finished with coconut milk.",
     "baseServings": 4,
     "fillRule": "2/3 Max (Stir coconut milk in AFTER pressure)",
@@ -3820,6 +3954,16 @@
     "category": "pasta-grains",
     "categoryLabel": "Pasta & Grains",
     "source": "Master Culinary Guide · Cerita Dari Doha",
+    "sources": [
+      {
+        "label": "Cerita Dari Doha",
+        "url": "https://www.youtube.com/c/CeritaDariDoha"
+      },
+      {
+        "label": "Nutricook Recipes",
+        "url": "http://nutricookindia.com/receipes.html"
+      }
+    ],
     "summary": "Signature Smart Pot 2 layered biryani: spiced yoghurt-marinated chicken beneath aromatic soaked Basmati rice, mint, coriander, and crispy fried onions.",
     "baseServings": 4,
     "fillRule": "1/2 Max (Layered rice expands)",
@@ -4026,6 +4170,12 @@
     "category": "pasta-grains",
     "categoryLabel": "Pasta & Grains",
     "source": "Master Culinary Guide · Two-Stage Biryani Protocol",
+    "sources": [
+      {
+        "label": "Cerita Dari Doha",
+        "url": "https://www.youtube.com/c/CeritaDariDoha"
+      }
+    ],
     "summary": "Two-stage Smart Pot 2 biryani so lamb turns butter-tender before layering saffron-kissed Basmati rice on top for a 6-minute final steam.",
     "baseServings": 4,
     "fillRule": "1/2 Max (During Stage 2 Rice)",
@@ -4208,6 +4358,12 @@
     "category": "meats-stews",
     "categoryLabel": "Meats & Stews",
     "source": "Ruchik Randhap Mutton Stew",
+    "sources": [
+      {
+        "label": "Ruchik Randhap",
+        "url": "https://www.ruchikrandhap.com/mutton-stew-nutricook-instantpot/"
+      }
+    ],
     "summary": "Coastal Karnataka & Kerala coconut stew fragrant with freshly ground peppercorns, fennel, aniseed, mace, and star anise.",
     "baseServings": 6,
     "fillRule": "2/3 Max (Stir coconut milk in AFTER pressure)",
@@ -4393,6 +4549,12 @@
     "category": "meats-stews",
     "categoryLabel": "Meats & Stews",
     "source": "Smart Pot 2 BEAN Programme Protocol",
+    "sources": [
+      {
+        "label": "Nutricook Smart Pot 2 User Guide",
+        "url": "https://manuals.plus/m/cb45f42358dcd7bdb1198289fc5a0de7ba706012252ff85111906d28acf7bd8f"
+      }
+    ],
     "summary": "Rich North Indian chickpeas cooked from dried (no overnight soak) or tinned in a tangy ginger-tomato masala with cumin, amchoor, and garam masala.",
     "baseServings": 4,
     "fillRule": "1/2 Max (Dried chickpeas expand)",
@@ -4576,6 +4738,12 @@
     "category": "eggs-express",
     "categoryLabel": "Eggs & Quick Meals",
     "source": "Smart Pot 2 Non-Stir Tomato Sauce Protocol",
+    "sources": [
+      {
+        "label": "Simply Happy Foodie",
+        "url": "https://www.simplyhappyfoodie.com/instant-pot-butter-chicken/"
+      }
+    ],
     "summary": "Tender chicken simmered in a rich, velvety makhani-inspired tomato sauce layered to prevent Burn Notices and finished with butter and cream.",
     "baseServings": 4,
     "fillRule": "2/3 Max (Layer passata on TOP — do not stir)",
@@ -4774,6 +4942,12 @@
     "category": "pasta-grains",
     "categoryLabel": "Pasta & Grains",
     "source": "T-fal One Pot Penne Bolognese",
+    "sources": [
+      {
+        "label": "T-fal Recipe",
+        "url": "https://www.services.t-fal.ca/Recipes/One-Pot-Penne-Bolognese/r/238781"
+      }
+    ],
     "summary": "Fast, hearty penne tubes cooked directly in beef broth, boiled-off red wine, oregano, and marinara sauce with zero extra washing up.",
     "baseServings": 4,
     "fillRule": "1/2 Max (Penne expands & foams)",
@@ -4994,6 +5168,12 @@
     "category": "eggs-express",
     "categoryLabel": "Eggs & Quick Meals",
     "source": "Smart Pot 2 Burn-Safe Tomato Reduction",
+    "sources": [
+      {
+        "label": "Simply Happy Foodie",
+        "url": "https://www.simplyhappyfoodie.com/instant-pot-marinara-fresh-tomato-sauce/"
+      }
+    ],
     "summary": "A versatile batch-cook marinara and Egyptian-style salsah base using thin stock underneath tinned plum tomatoes so it never triggers a Burn Notice.",
     "baseServings": 6,
     "fillRule": "2/3 Max (Thin liquid floor underneath tomatoes)",
@@ -5124,6 +5304,16 @@
     "category": "pasta-grains",
     "categoryLabel": "Pasta & Grains",
     "source": "Smart Pot 2 User Guide · Master Culinary Guide",
+    "sources": [
+      {
+        "label": "Nutricook Smart Pot 2 User Guide",
+        "url": "https://manuals.plus/m/cb45f42358dcd7bdb1198289fc5a0de7ba706012252ff85111906d28acf7bd8f"
+      },
+      {
+        "label": "Simply Happy Foodie",
+        "url": "https://www.simplyhappyfoodie.com/instant-pot-white-rice/"
+      }
+    ],
     "summary": "Foolproof, separate, fluffy white Basmati or long-grain rice cooked using the Smart Pot 2's dedicated Low-Pressure RICE programme.",
     "baseServings": 4,
     "fillRule": "1/2 Max (Rice expands)",
